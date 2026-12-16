@@ -38,7 +38,7 @@ npm run dev             # http://localhost:3000
 
 In `.env`:
 
-- **`DATABASE_URL` / `DATABASE_URL_UNPOOLED`:** the pooled and direct connection strings of `rama-staging`. Copy them from Vercel → Storage → the Neon database, or from the Neon console under Connect.
+- **`DATABASE_URL` / `DATABASE_URL_UNPOOLED`:** the pooled and direct connection strings of `rama-staging`. This repo is linked to that Neon project (`neon.ts`), so `neon env pull` fills them in. Install the CLI with `npm i -g neon`, then run `neon login` once. You can also copy them from Vercel → Storage → the Neon database.
 - **`BETTER_AUTH_URL`:** `http://localhost:3000`.
 - **`BETTER_AUTH_SECRET`:** a secret just for your PC. Make one with `node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"`.
 - **`RAMA_DEV_LOGIN`:** `1`. The login page then offers "Sign in as…" for everyone with access and for the `SUPERADMIN_EMAILS` people, so you don't need Google on your PC.

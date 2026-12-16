@@ -25,3 +25,4 @@ npm-debug.log*
 
 # live deploy: which build folder is live (see ecosystem.config.cjs)
 .deploy-active
+.neon
