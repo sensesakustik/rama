@@ -1,0 +1,503 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 4294,
+      "height": 1426,
+      "panel_type": "Sculpt Panel",
+      "color": "Almond",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 677,
+          "height": 302,
+          "left": 1200,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 721,
+          "height": 642,
+          "left": 0,
+          "bottom": 665
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Almond"
+    },
+    {
+      "reference": "W2",
+      "width": 7321,
+      "height": 4130,
+      "panel_type": "Fabric Panel",
+      "color": "Almond",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 827,
+          "height": 2078,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Almond"
+    },
+    {
+      "reference": "W3",
+      "width": 5781,
+      "height": 5509,
+      "panel_type": "Sculpt Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1266,
+          "height": 2202,
+          "left": 961,
+          "bottom": 887
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 11612,
+      "height": 5331,
+      "panel_type": "Print Panel",
+      "color": "Ivory",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 114,
+          "height": 840,
+          "left": 0,
+          "bottom": 1558
+        },
+        {
+          "name": "Opening 2",
+          "width": 224,
+          "height": 2110,
+          "left": 5116,
+          "bottom": 1914
+        },
+        {
+          "name": "Opening 3",
+          "width": 424,
+          "height": 1099,
+          "left": 7106,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 3220,
+      "height": 3937,
+      "panel_type": "Plain Panel",
+      "color": "Ivory",
+      "sheet_width": 994,
+      "sheet_height": 3047,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 6140,
+      "height": 3000,
+      "panel_type": "Sculpt Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W7",
+      "width": 6375,
+      "height": 4154,
+      "panel_type": "Fabric Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 296,
+          "height": 632,
+          "left": 0,
+          "bottom": 2230
+        },
+        {
+          "name": "Opening 2",
+          "width": 649,
+          "height": 1358,
+          "left": 5391,
+          "bottom": 2168
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W8",
+      "width": 12329,
+      "height": 4250,
+      "panel_type": "Fabric Panel",
+      "color": "Almond",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2377,
+          "height": 1083,
+          "left": 0,
+          "bottom": 1262
+        },
+        {
+          "name": "Opening 2",
+          "width": 1751,
+          "height": 2101,
+          "left": 4365,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Almond"
+    },
+    {
+      "reference": "W9",
+      "width": 1965,
+      "height": 1548,
+      "panel_type": "Plain Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 661,
+          "height": 1195,
+          "left": 0,
+          "bottom": 233
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W10",
+      "width": 11973,
+      "height": 490,
+      "panel_type": "Plain Panel",
+      "color": "Tropical",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 111,
+          "height": 317,
+          "left": 1395,
+          "bottom": 5
+        },
+        {
+          "name": "Opening 2",
+          "width": 608,
+          "height": 191,
+          "left": 0,
+          "bottom": 9
+        },
+        {
+          "name": "Opening 3",
+          "width": 1482,
+          "height": 243,
+          "left": 3278,
+          "bottom": 66
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Tropical"
+    },
+    {
+      "reference": "W11",
+      "width": 5738,
+      "height": 3862,
+      "panel_type": "Sculpt Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1860,
+          "height": 870,
+          "left": 0,
+          "bottom": 2011
+        },
+        {
+          "name": "Opening 2",
+          "width": 1695,
+          "height": 1459,
+          "left": 3053,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 142,
+          "height": 853,
+          "left": 4141,
+          "bottom": 1996
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W12",
+      "width": 9390,
+      "height": 3485,
+      "panel_type": "Sculpt Panel",
+      "color": "Almond",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 148,
+          "height": 1933,
+          "left": 0,
+          "bottom": 1388
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Almond"
+    },
+    {
+      "reference": "W13",
+      "width": 10336,
+      "height": 1347,
+      "panel_type": "Plain Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2352,
+          "height": 997,
+          "left": 0,
+          "bottom": 41
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W14",
+      "width": 10380,
+      "height": 4543,
+      "panel_type": "Sculpt Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 945,
+          "height": 491,
+          "left": 3600,
+          "bottom": 3213
+        },
+        {
+          "name": "Opening 2",
+          "width": 310,
+          "height": 556,
+          "left": 1826,
+          "bottom": 2302
+        },
+        {
+          "name": "Opening 3",
+          "width": 1745,
+          "height": 1001,
+          "left": 2380,
+          "bottom": 278
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {},
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Project Series",
+      "colorline_name": "Almond"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Project Series",
+      "colorline_name": "Tropical"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_color_mappings": []
+}

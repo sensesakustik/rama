@@ -1,0 +1,412 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 12252,
+      "height": 3632,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 574,
+          "height": 1609,
+          "left": 2536,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 180,
+          "height": 1956,
+          "left": 8400,
+          "bottom": 702
+        },
+        {
+          "name": "Opening 3",
+          "width": 252,
+          "height": 2024,
+          "left": 0,
+          "bottom": 1379
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W2",
+      "width": 5740,
+      "height": 1497,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2084,
+          "height": 891,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W3",
+      "width": 3110,
+      "height": 5785,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1355,
+          "height": 1106,
+          "left": 0,
+          "bottom": 1425
+        },
+        {
+          "name": "Opening 2",
+          "width": 250,
+          "height": 2228,
+          "left": 2400,
+          "bottom": 3038
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 2809,
+      "height": 4902,
+      "panel_type": "Cara Fusion",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "E | Midnight | 502",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 1287,
+      "height": 3069,
+      "panel_type": "Cara Meraki",
+      "color": "Sky",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 201,
+          "height": 1133,
+          "left": 1076,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sky"
+    },
+    {
+      "reference": "W6",
+      "width": 9671,
+      "height": 4206,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 615,
+          "height": 196,
+          "left": 5343,
+          "bottom": 3488
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Midnight | 502",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W7",
+      "width": 1689,
+      "height": 1829,
+      "panel_type": "Cara Meraki",
+      "color": "Sky",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 676,
+          "height": 359,
+          "left": 311,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1656,
+          "height": 1017,
+          "left": 1,
+          "bottom": 660
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Midnight | 502",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sky"
+    },
+    {
+      "reference": "W8",
+      "width": 8719,
+      "height": 3334,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "E | Midnight | 502",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W9",
+      "width": 12460,
+      "height": 1862,
+      "panel_type": "Sculpt Panel",
+      "color": "Sky",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1010,
+          "height": 1102,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sky"
+    },
+    {
+      "reference": "W10",
+      "width": 2747,
+      "height": 3387,
+      "panel_type": "Cara Fusion",
+      "color": "Sky",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1314,
+          "height": 1975,
+          "left": 0,
+          "bottom": 988
+        },
+        {
+          "name": "Opening 2",
+          "width": 389,
+          "height": 1150,
+          "left": 1535,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sky"
+    },
+    {
+      "reference": "W11",
+      "width": 10532,
+      "height": 1364,
+      "panel_type": "Plain Panel",
+      "color": "Sky",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 993,
+          "height": 1152,
+          "left": 2400,
+          "bottom": 197
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sky"
+    },
+    {
+      "reference": "W12",
+      "width": 4798,
+      "height": 773,
+      "panel_type": "Cara Fika",
+      "color": "Sky",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1052,
+          "height": 708,
+          "left": 2885,
+          "bottom": 64
+        },
+        {
+          "name": "Opening 2",
+          "width": 1598,
+          "height": 246,
+          "left": 1200,
+          "bottom": 526
+        },
+        {
+          "name": "Opening 3",
+          "width": 982,
+          "height": 149,
+          "left": 0,
+          "bottom": 10
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Midnight | 502",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sky"
+    }
+  ],
+  "fabric_master": {
+    "E | Midnight | 502": 3000
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Project Series",
+      "colorline_name": "Sky"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "E | Midnight | 502",
+      "drawing_code": "F-01",
+      "project_color": "Ivory",
+      "senses_color": "Midnight"
+    }
+  ]
+}

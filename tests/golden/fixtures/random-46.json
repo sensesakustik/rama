@@ -1,0 +1,45 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 11836,
+      "height": 1061,
+      "panel_type": "Fabric Panel",
+      "color": "C MC 04",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C MC 04"
+    }
+  ],
+  "fabric_master": {
+    "Gradients | Gradients | FC 06": 1400
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Colorline Gradients",
+      "colorline_name": "C MC 04"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "drawing_code": "F-01",
+      "project_color": "Sand",
+      "senses_color": "Gradients"
+    }
+  ]
+}

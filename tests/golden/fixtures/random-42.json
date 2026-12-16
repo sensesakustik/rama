@@ -1,0 +1,45 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 11640,
+      "height": 4764,
+      "panel_type": "Cara Vista",
+      "color": "Warm",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Warm"
+    }
+  ],
+  "fabric_master": {
+    "A+ | Omega | 352": 3000
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Project Series",
+      "colorline_name": "Warm"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "A+ | Omega | 352",
+      "drawing_code": "F-01",
+      "project_color": "Client Blue",
+      "senses_color": "Omega"
+    }
+  ]
+}

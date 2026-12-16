@@ -1,0 +1,129 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 10998,
+      "height": 796,
+      "panel_type": "Plain Panel",
+      "color": "Leaf",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Leaf"
+    },
+    {
+      "reference": "W2",
+      "width": 6571,
+      "height": 3289,
+      "panel_type": "Cara Leaf",
+      "color": "Leaf",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2342,
+          "height": 345,
+          "left": 422,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Leaf"
+    },
+    {
+      "reference": "W3",
+      "width": 13201,
+      "height": 3842,
+      "panel_type": "Plain Panel",
+      "color": "Leaf",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Leaf"
+    },
+    {
+      "reference": "W4",
+      "width": 6640,
+      "height": 4247,
+      "panel_type": "Fabric Panel",
+      "color": "Leaf",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 490,
+          "height": 1354,
+          "left": 3600,
+          "bottom": 2235
+        },
+        {
+          "name": "Opening 2",
+          "width": 889,
+          "height": 217,
+          "left": 3069,
+          "bottom": 391
+        },
+        {
+          "name": "Opening 3",
+          "width": 1351,
+          "height": 906,
+          "left": 0,
+          "bottom": 3279
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Leaf"
+    }
+  ],
+  "fabric_master": {},
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Leaf"
+    }
+  ],
+  "fabric_color_mappings": []
+}

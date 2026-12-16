@@ -1,0 +1,254 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 8066,
+      "height": 3484,
+      "panel_type": "Cara Tribe",
+      "color": "Navy",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2298,
+          "height": 609,
+          "left": 359,
+          "bottom": 1901
+        },
+        {
+          "name": "Opening 2",
+          "width": 1384,
+          "height": 1407,
+          "left": 4800,
+          "bottom": 822
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-728 - Pineapple",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Navy"
+    },
+    {
+      "reference": "W2",
+      "width": 9078,
+      "height": 4794,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-728 - Pineapple",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W3",
+      "width": 6822,
+      "height": 668,
+      "panel_type": "Fabric Panel",
+      "color": "Navy",
+      "sheet_width": 1123,
+      "sheet_height": 2473,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 494,
+          "height": 345,
+          "left": 1095,
+          "bottom": 178
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-728 - Pineapple",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Navy"
+    },
+    {
+      "reference": "W4",
+      "width": 872,
+      "height": 1544,
+      "panel_type": "Plain Panel",
+      "color": "Navy",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 804,
+          "height": 1075,
+          "left": 23,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Navy"
+    },
+    {
+      "reference": "W5",
+      "width": 9700,
+      "height": 4683,
+      "panel_type": "Cara Fika",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1365,
+          "height": 1801,
+          "left": 7200,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1221,
+          "height": 756,
+          "left": 0,
+          "bottom": 3830
+        },
+        {
+          "name": "Opening 3",
+          "width": 1551,
+          "height": 2298,
+          "left": 0,
+          "bottom": 661
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 7065,
+      "height": 2884,
+      "panel_type": "Fabric Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2298,
+          "height": 1222,
+          "left": 2400,
+          "bottom": 728
+        },
+        {
+          "name": "Opening 2",
+          "width": 928,
+          "height": 368,
+          "left": 688,
+          "bottom": 633
+        },
+        {
+          "name": "Opening 3",
+          "width": 340,
+          "height": 2117,
+          "left": 0,
+          "bottom": 526
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-728 - Pineapple",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W7",
+      "width": 5753,
+      "height": 3087,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1699,
+          "height": 1771,
+          "left": 0,
+          "bottom": 166
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-728 - Pineapple",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {
+    "D | Sundance | SD-728 - Pineapple": 1450
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "series": "Project Series",
+      "colorline_name": "Navy"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_color_mappings": []
+}

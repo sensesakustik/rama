@@ -1,0 +1,570 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 13822,
+      "height": 1181,
+      "panel_type": "Print Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W2",
+      "width": 13307,
+      "height": 1106,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1903,
+          "height": 774,
+          "left": 8400,
+          "bottom": 81
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W3",
+      "width": 8232,
+      "height": 1157,
+      "panel_type": "Cara Vista",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 590,
+          "height": 1083,
+          "left": 6755,
+          "bottom": 54
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 11222,
+      "height": 6077,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1300,
+          "height": 800,
+          "left": 7200,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 3020,
+      "height": 3878,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2012,
+          "height": 559,
+          "left": 207,
+          "bottom": 2801
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Natural Linen | NL-016 - Russet",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 9481,
+      "height": 4770,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 352,
+          "height": 200,
+          "left": 0,
+          "bottom": 2407
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W7",
+      "width": 10651,
+      "height": 6411,
+      "panel_type": "Print Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W8",
+      "width": 4418,
+      "height": 6177,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W9",
+      "width": 10951,
+      "height": 4632,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 266,
+          "height": 1582,
+          "left": 1534,
+          "bottom": 1875
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Natural Linen | NL-016 - Russet",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W10",
+      "width": 670,
+      "height": 1695,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 193,
+          "height": 174,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 554,
+          "height": 362,
+          "left": 9,
+          "bottom": 636
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W11",
+      "width": 5825,
+      "height": 4070,
+      "panel_type": "Cara Fika",
+      "color": "Sand",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "D | Natural Linen | NL-016 - Russet",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W12",
+      "width": 8159,
+      "height": 3169,
+      "panel_type": "Print Panel",
+      "color": "Sand",
+      "sheet_width": 863,
+      "sheet_height": 803,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1367,
+          "height": 2380,
+          "left": 1996,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1897,
+          "height": 363,
+          "left": 0,
+          "bottom": 991
+        },
+        {
+          "name": "Opening 3",
+          "width": 807,
+          "height": 1849,
+          "left": 6619,
+          "bottom": 1003
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Natural Linen | NL-016 - Russet",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W13",
+      "width": 2140,
+      "height": 893,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "D | Natural Linen | NL-016 - Russet",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W14",
+      "width": 2582,
+      "height": 1279,
+      "panel_type": "Print Panel",
+      "color": "Sand",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1541,
+          "height": 616,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Natural Linen | NL-016 - Russet",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W15",
+      "width": 8190,
+      "height": 886,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2088,
+          "height": 332,
+          "left": 0,
+          "bottom": 170
+        },
+        {
+          "name": "Opening 2",
+          "width": 270,
+          "height": 805,
+          "left": 2153,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 2296,
+          "height": 167,
+          "left": 5679,
+          "bottom": 24
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Natural Linen | NL-016 - Russet",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W16",
+      "width": 12508,
+      "height": 4997,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2296,
+          "height": 1723,
+          "left": 0,
+          "bottom": 1607
+        },
+        {
+          "name": "Opening 2",
+          "width": 491,
+          "height": 432,
+          "left": 0,
+          "bottom": 3925
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W17",
+      "width": 8133,
+      "height": 3890,
+      "panel_type": "Print Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1352,
+          "height": 2229,
+          "left": 3995,
+          "bottom": 1260
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W18",
+      "width": 364,
+      "height": 1382,
+      "panel_type": "Cara Fusion",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 274,
+          "height": 1088,
+          "left": 47,
+          "bottom": 206
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W19",
+      "width": 2629,
+      "height": 3244,
+      "panel_type": "Cara Lagom",
+      "color": "Sand",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1546,
+          "height": 2155,
+          "left": 0,
+          "bottom": 1049
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {
+    "D | Natural Linen | NL-016 - Russet": 1500
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_color_mappings": []
+}

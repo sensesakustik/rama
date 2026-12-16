@@ -1,0 +1,596 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 4491,
+      "height": 5608,
+      "panel_type": "Print Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1891,
+          "height": 819,
+          "left": 1200,
+          "bottom": 2271
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W2",
+      "width": 7878,
+      "height": 4682,
+      "panel_type": "Cara Leaf",
+      "color": "C FC 06",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1829,
+          "height": 1819,
+          "left": 6,
+          "bottom": 2800
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 06"
+    },
+    {
+      "reference": "W3",
+      "width": 13729,
+      "height": 5486,
+      "panel_type": "Plain Panel",
+      "color": "Navy",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1880,
+          "height": 2261,
+          "left": 6418,
+          "bottom": 3142
+        },
+        {
+          "name": "Opening 2",
+          "width": 150,
+          "height": 1961,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 111,
+          "height": 1475,
+          "left": 1491,
+          "bottom": 3522
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Navy"
+    },
+    {
+      "reference": "W4",
+      "width": 3701,
+      "height": 891,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 729",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 476,
+      "height": 6436,
+      "panel_type": "Fabric Panel",
+      "color": "White",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 218,
+          "height": 2000,
+          "left": 63,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 316,
+          "height": 282,
+          "left": 0,
+          "bottom": 3187
+        },
+        {
+          "name": "Opening 3",
+          "width": 198,
+          "height": 267,
+          "left": 0,
+          "bottom": 5068
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 729",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "White"
+    },
+    {
+      "reference": "W6",
+      "width": 6487,
+      "height": 1101,
+      "panel_type": "Plain Panel",
+      "color": "Navy",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Navy"
+    },
+    {
+      "reference": "W7",
+      "width": 7016,
+      "height": 2381,
+      "panel_type": "Plain Panel",
+      "color": "Bay",
+      "sheet_width": 753,
+      "sheet_height": 897,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Bay"
+    },
+    {
+      "reference": "W8",
+      "width": 10234,
+      "height": 1644,
+      "panel_type": "Plain Panel",
+      "color": "C FC 06",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 819,
+          "height": 1503,
+          "left": 0,
+          "bottom": 64
+        },
+        {
+          "name": "Opening 2",
+          "width": 2059,
+          "height": 975,
+          "left": 5793,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 552,
+          "height": 720,
+          "left": 4485,
+          "bottom": 922
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 06"
+    },
+    {
+      "reference": "W9",
+      "width": 13071,
+      "height": 4775,
+      "panel_type": "Plain Panel",
+      "color": "C FC 06",
+      "sheet_width": 472,
+      "sheet_height": 843,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2184,
+          "height": 731,
+          "left": 3849,
+          "bottom": 1698
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 729",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 06"
+    },
+    {
+      "reference": "W10",
+      "width": 8998,
+      "height": 5663,
+      "panel_type": "Plain Panel",
+      "color": "Bay",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1260,
+          "height": 1828,
+          "left": 5997,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1054,
+          "height": 1730,
+          "left": 0,
+          "bottom": 3834
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Bay"
+    },
+    {
+      "reference": "W11",
+      "width": 13503,
+      "height": 3337,
+      "panel_type": "Plain Panel",
+      "color": "C FC 06",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 06"
+    },
+    {
+      "reference": "W12",
+      "width": 7883,
+      "height": 2598,
+      "panel_type": "Plain Panel",
+      "color": "Bay",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2242,
+          "height": 509,
+          "left": 3600,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Bay"
+    },
+    {
+      "reference": "W13",
+      "width": 469,
+      "height": 6452,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 161,
+          "height": 1132,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 150,
+          "height": 583,
+          "left": 301,
+          "bottom": 5096
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 729",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W14",
+      "width": 12051,
+      "height": 3015,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 729",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W15",
+      "width": 6840,
+      "height": 6268,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 729",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W16",
+      "width": 9869,
+      "height": 1391,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2355,
+          "height": 848,
+          "left": 5766,
+          "bottom": 204
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 729",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W17",
+      "width": 10639,
+      "height": 5610,
+      "panel_type": "Print Panel",
+      "color": "C FC 06",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1110,
+          "height": 1707,
+          "left": 0,
+          "bottom": 1708
+        },
+        {
+          "name": "Opening 2",
+          "width": 848,
+          "height": 2253,
+          "left": 6000,
+          "bottom": 2926
+        },
+        {
+          "name": "Opening 3",
+          "width": 1181,
+          "height": 944,
+          "left": 4679,
+          "bottom": 3263
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 06"
+    },
+    {
+      "reference": "W18",
+      "width": 7809,
+      "height": 1016,
+      "panel_type": "Print Panel",
+      "color": "White",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 728,
+          "height": 334,
+          "left": 1508,
+          "bottom": 536
+        },
+        {
+          "name": "Opening 2",
+          "width": 383,
+          "height": 784,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "White"
+    }
+  ],
+  "fabric_master": {
+    "E | Arno | 729": 1450
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Colorline Gradients",
+      "colorline_name": "C FC 06"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Project Series",
+      "colorline_name": "Navy"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Standard Series",
+      "colorline_name": "White"
+    },
+    {
+      "drawing_code": "D-05",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Bay"
+    }
+  ],
+  "fabric_color_mappings": []
+}

@@ -1,0 +1,496 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 13714,
+      "height": 5669,
+      "panel_type": "Plain Panel",
+      "color": "Mint",
+      "sheet_width": 898,
+      "sheet_height": 1393,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2163,
+          "height": 216,
+          "left": 0,
+          "bottom": 4929
+        },
+        {
+          "name": "Opening 2",
+          "width": 589,
+          "height": 467,
+          "left": 11118,
+          "bottom": 957
+        },
+        {
+          "name": "Opening 3",
+          "width": 1379,
+          "height": 903,
+          "left": 0,
+          "bottom": 1719
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Mint"
+    },
+    {
+      "reference": "W2",
+      "width": 11149,
+      "height": 5381,
+      "panel_type": "Fabric Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 619,
+          "height": 2101,
+          "left": 0,
+          "bottom": 2432
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-723 - Cornsilk",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W3",
+      "width": 7476,
+      "height": 3413,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1775,
+          "height": 451,
+          "left": 1574,
+          "bottom": 1997
+        },
+        {
+          "name": "Opening 2",
+          "width": 805,
+          "height": 175,
+          "left": 0,
+          "bottom": 1028
+        },
+        {
+          "name": "Opening 3",
+          "width": 1188,
+          "height": 1411,
+          "left": 5292,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 12824,
+      "height": 4967,
+      "panel_type": "Cara Tribe",
+      "color": "Terracota",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 355,
+          "height": 889,
+          "left": 4411,
+          "bottom": 1728
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "reference": "W5",
+      "width": 10088,
+      "height": 2907,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 2230,
+      "height": 5351,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 903",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W7",
+      "width": 13556,
+      "height": 1846,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 360,
+          "height": 1802,
+          "left": 12000,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W8",
+      "width": 672,
+      "height": 6147,
+      "panel_type": "Print Panel",
+      "color": "Aura",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Aura"
+    },
+    {
+      "reference": "W9",
+      "width": 11630,
+      "height": 3847,
+      "panel_type": "Plain Panel",
+      "color": "Aura",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Aura"
+    },
+    {
+      "reference": "W10",
+      "width": 2247,
+      "height": 905,
+      "panel_type": "Plain Panel",
+      "color": "Aura",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Aura"
+    },
+    {
+      "reference": "W11",
+      "width": 13202,
+      "height": 2127,
+      "panel_type": "Sculpt Panel",
+      "color": "Aura",
+      "sheet_width": 1112,
+      "sheet_height": 2910,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Aura"
+    },
+    {
+      "reference": "W12",
+      "width": 6393,
+      "height": 4611,
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 658,
+          "height": 1057,
+          "left": 3600,
+          "bottom": 1113
+        },
+        {
+          "name": "Opening 2",
+          "width": 711,
+          "height": 772,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 2034,
+          "height": 342,
+          "left": 820,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Mint"
+    },
+    {
+      "reference": "W13",
+      "width": 2912,
+      "height": 5717,
+      "panel_type": "Plain Panel",
+      "color": "Aura",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1842,
+          "height": 1275,
+          "left": 0,
+          "bottom": 4387
+        },
+        {
+          "name": "Opening 2",
+          "width": 153,
+          "height": 1144,
+          "left": 1355,
+          "bottom": 767
+        },
+        {
+          "name": "Opening 3",
+          "width": 311,
+          "height": 1509,
+          "left": 0,
+          "bottom": 2754
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 903",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Aura"
+    },
+    {
+      "reference": "W14",
+      "width": 9091,
+      "height": 1789,
+      "panel_type": "Cara Meraki",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2219,
+          "height": 1383,
+          "left": 6803,
+          "bottom": 129
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W15",
+      "width": 8564,
+      "height": 1614,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2317,
+          "height": 1063,
+          "left": 1764,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1131,
+          "height": 754,
+          "left": 0,
+          "bottom": 602
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {
+    "A+ | Soho | 903": 1500,
+    "D | Sundance | SD-723 - Cornsilk": 1500
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "Standard Series",
+      "colorline_name": "Aura"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-05",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Standard Series",
+      "colorline_name": "Mint"
+    }
+  ],
+  "fabric_color_mappings": []
+}

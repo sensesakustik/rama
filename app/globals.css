@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+
+@theme {
+  /* ── Senses Akustik brand (same values as the Senses website) ── */
+  --font-sans: var(--font-afacad), sans-serif;
+
+  --color-senses-yellow: #fecc00;
+  --color-senses-yellow-50: #ffe066;
+  --color-senses-yellow-10: #fff7cc;
+  --color-senses-black: #232026;
+  --color-senses-gray: #fbfbfb;
+  --color-senses-gray-50: #eeeeee;
+  --color-senses-gray-100: #e1e1e1;
+  --color-senses-gray-200: #c8c8c8;
+  --color-senses-gray-300: #afafaf;
+  --color-senses-gray-400: #979797;
+  --color-senses-gray-500: #808080;
+  --color-senses-gray-600: #666666;
+  --color-senses-gray-700: #4d4d4d;
+  --color-senses-gray-800: #333333;
+  --color-senses-gray-900: #1a1a1a;
+  --color-senses-teal: #94b8bd;
+
+  /* ── Feedback ── */
+  --color-ok: #187346;
+  --color-ok-bg: #e7f5ed;
+  --color-warn: #8a5a00;
+  --color-warn-bg: #fff5d7;
+  --color-danger: #b42318;
+  --color-danger-bg: #fdecea;
+
+  /* ── Drawings. Every colour is also named in a legend or label, never the only signal. ── */
+  --color-plan-panel: #fff7cc;
+  --color-plan-original: #e2edef;
+  --color-plan-original-line: #3f6f75;
+  --color-plan-reused: #fff0a6;
+  --color-plan-reused-line: #8f7200;
+  --color-plan-same: #fde3c8;
+  --color-plan-same-line: #a34c0c;
+  --color-plan-full: #f9dcdc;
+  --color-plan-full-line: #b42318;
+  --color-plan-free: #f1f1f1;
+  --color-plan-fabric: #e2edef;
+}
+
+body {
+  background-color: var(--color-senses-gray);
+  color: var(--color-senses-black);
+}
+
+/* One visible focus style for keyboard users across the app. */
+:focus-visible {
+  outline: 2px solid var(--color-senses-black);
+  outline-offset: 2px;
+}
+
+/* Numbers line up in tables and totals. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+dialog::backdrop {
+  background: rgb(35 32 38 / 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

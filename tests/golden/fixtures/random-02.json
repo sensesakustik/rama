@@ -1,0 +1,504 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 599,
+      "height": 3282,
+      "panel_type": "Cara",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 184,
+          "height": 2395,
+          "left": 0,
+          "bottom": 24
+        },
+        {
+          "name": "Opening 2",
+          "width": 345,
+          "height": 1367,
+          "left": 245,
+          "bottom": 1032
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W2",
+      "width": 12999,
+      "height": 3097,
+      "panel_type": "Plain Panel",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1028,
+          "height": 535,
+          "left": 8558,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Bedford | Rouge",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W3",
+      "width": 1508,
+      "height": 1243,
+      "panel_type": "Cara",
+      "color": "Silk",
+      "sheet_width": 425,
+      "sheet_height": 767,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W4",
+      "width": 2630,
+      "height": 597,
+      "panel_type": "Plain Panel",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 226,
+          "height": 257,
+          "left": 2258,
+          "bottom": 23
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W5",
+      "width": 13886,
+      "height": 1135,
+      "panel_type": "Print Panel",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 689,
+          "height": 798,
+          "left": 4289,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W6",
+      "width": 1720,
+      "height": 4014,
+      "panel_type": "Cara Fika",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W7",
+      "width": 11774,
+      "height": 3247,
+      "panel_type": "Cara Tribe",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W8",
+      "width": 1588,
+      "height": 2273,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "B | Bedford | Rouge",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W9",
+      "width": 11118,
+      "height": 4104,
+      "panel_type": "Cara Ribbed",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W10",
+      "width": 8752,
+      "height": 5062,
+      "panel_type": "Sculpt Panel",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 585,
+          "height": 1601,
+          "left": 2372,
+          "bottom": 78
+        },
+        {
+          "name": "Opening 2",
+          "width": 530,
+          "height": 1353,
+          "left": 3250,
+          "bottom": 1682
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W11",
+      "width": 6259,
+      "height": 2805,
+      "panel_type": "Fabric Panel",
+      "color": "Silk",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1629,
+          "height": 1704,
+          "left": 3600,
+          "bottom": 809
+        },
+        {
+          "name": "Opening 2",
+          "width": 429,
+          "height": 1470,
+          "left": 0,
+          "bottom": 50
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Bedford | Rouge",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W12",
+      "width": 2467,
+      "height": 3371,
+      "panel_type": "Sculpt Panel",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1816,
+          "height": 2115,
+          "left": 0,
+          "bottom": 1001
+        },
+        {
+          "name": "Opening 2",
+          "width": 1851,
+          "height": 445,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W13",
+      "width": 2509,
+      "height": 1753,
+      "panel_type": "Plain Panel",
+      "color": "Silk",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 576,
+          "height": 792,
+          "left": 1573,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 817,
+          "height": 258,
+          "left": 0,
+          "bottom": 1448
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W14",
+      "width": 5655,
+      "height": 5619,
+      "panel_type": "Plain Panel",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 224,
+          "height": 667,
+          "left": 0,
+          "bottom": 1635
+        },
+        {
+          "name": "Opening 2",
+          "width": 2312,
+          "height": 577,
+          "left": 0,
+          "bottom": 435
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Bedford | Rouge",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W15",
+      "width": 8521,
+      "height": 1163,
+      "panel_type": "Plain Panel",
+      "color": "Silk",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1495,
+          "height": 982,
+          "left": 0,
+          "bottom": 101
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W16",
+      "width": 3903,
+      "height": 3746,
+      "panel_type": "Print Panel",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "B | Bedford | Rouge",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    },
+    {
+      "reference": "W17",
+      "width": 12310,
+      "height": 2450,
+      "panel_type": "Cara",
+      "color": "Silk",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Silk"
+    }
+  ],
+  "fabric_master": {
+    "B | Bedford | Rouge": 3000,
+    "A | Shetland | 901": 1450
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Silk"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "B | Bedford | Rouge",
+      "drawing_code": "F-01",
+      "project_color": "Mist",
+      "senses_color": "Bedford"
+    }
+  ]
+}

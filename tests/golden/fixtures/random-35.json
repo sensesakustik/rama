@@ -1,0 +1,412 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 13506,
+      "height": 4357,
+      "panel_type": "Sculpt Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2161,
+          "height": 2372,
+          "left": 1200,
+          "bottom": 689
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Felix | Thunder",
+      "drawing_color_code": "D-04",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W2",
+      "width": 4405,
+      "height": 5076,
+      "panel_type": "Plain Panel",
+      "color": "C EM 04",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C EM 04"
+    },
+    {
+      "reference": "W3",
+      "width": 10220,
+      "height": 5353,
+      "panel_type": "Cara Opera",
+      "color": "C EM 04",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C EM 04"
+    },
+    {
+      "reference": "W4",
+      "width": 8993,
+      "height": 4438,
+      "panel_type": "Print Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 502,
+          "height": 1509,
+          "left": 4800,
+          "bottom": 1882
+        },
+        {
+          "name": "Opening 2",
+          "width": 1981,
+          "height": 522,
+          "left": 1200,
+          "bottom": 3597
+        },
+        {
+          "name": "Opening 3",
+          "width": 1966,
+          "height": 532,
+          "left": 6745,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 10106,
+      "height": 5950,
+      "panel_type": "Plain Panel",
+      "color": "C EM 04",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1108,
+          "height": 2327,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1039,
+          "height": 2327,
+          "left": 8230,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Felix | Thunder",
+      "drawing_color_code": "D-05",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C EM 04"
+    },
+    {
+      "reference": "W6",
+      "width": 12213,
+      "height": 3739,
+      "panel_type": "Print Panel",
+      "color": "Almond",
+      "sheet_width": 670,
+      "sheet_height": 1503,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 290,
+          "height": 2334,
+          "left": 2400,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Almond"
+    },
+    {
+      "reference": "W7",
+      "width": 530,
+      "height": 3148,
+      "panel_type": "Sculpt Panel",
+      "color": "Almond",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 162,
+          "height": 1356,
+          "left": 168,
+          "bottom": 59
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Almond"
+    },
+    {
+      "reference": "W8",
+      "width": 3654,
+      "height": 3042,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W9",
+      "width": 7085,
+      "height": 2193,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1329,
+          "height": 407,
+          "left": 2910,
+          "bottom": 1500
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Carrara | CR-520 - Coffee",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W10",
+      "width": 12764,
+      "height": 1753,
+      "panel_type": "Sculpt Panel",
+      "color": "Warm",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 737,
+          "height": 1423,
+          "left": 3600,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1050,
+          "height": 101,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Warm"
+    },
+    {
+      "reference": "W11",
+      "width": 6870,
+      "height": 5912,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1191,
+          "height": 844,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W12",
+      "width": 8230,
+      "height": 4004,
+      "panel_type": "Cara Lagom",
+      "color": "Raw",
+      "sheet_width": 751,
+      "sheet_height": 1429,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1305,
+          "height": 1796,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Raw"
+    }
+  ],
+  "fabric_master": {
+    "D | Carrara | CR-520 - Coffee": 1800,
+    "A+ | Brooklyn S | 800": 1500,
+    "B | Felix | Thunder": 1450
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Raw"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Almond"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Warm"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-05",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "series": "Colorline Gradients",
+      "colorline_name": "C EM 04"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "D | Carrara | CR-520 - Coffee",
+      "drawing_code": "F-01",
+      "project_color": "Graphite",
+      "senses_color": "Carrara"
+    },
+    {
+      "fabric_name": "A+ | Brooklyn S | 800",
+      "drawing_code": "F-02",
+      "project_color": "Sand",
+      "senses_color": "Brooklyn S"
+    }
+  ]
+}

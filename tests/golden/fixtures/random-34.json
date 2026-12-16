@@ -1,0 +1,372 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 4933,
+      "height": 3426,
+      "panel_type": "Print Panel",
+      "color": "Moss",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 637,
+          "height": 1705,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 380,
+          "height": 1326,
+          "left": 854,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Moss"
+    },
+    {
+      "reference": "W2",
+      "width": 1216,
+      "height": 887,
+      "panel_type": "Sculpt Panel",
+      "color": "Moss",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Moss"
+    },
+    {
+      "reference": "W3",
+      "width": 11854,
+      "height": 5335,
+      "panel_type": "Fabric Panel",
+      "color": "Peach",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Peach"
+    },
+    {
+      "reference": "W4",
+      "width": 12652,
+      "height": 1476,
+      "panel_type": "Sculpt Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 9879,
+      "height": 1712,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 530,
+      "height": 3632,
+      "panel_type": "Sculpt Panel",
+      "color": "Moss",
+      "sheet_width": 1038,
+      "sheet_height": 2620,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Moss"
+    },
+    {
+      "reference": "W7",
+      "width": 7734,
+      "height": 2085,
+      "panel_type": "Sculpt Panel",
+      "color": "Pastel",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2370,
+          "height": 1371,
+          "left": 0,
+          "bottom": 519
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Pastel"
+    },
+    {
+      "reference": "W8",
+      "width": 4180,
+      "height": 4667,
+      "panel_type": "Print Panel",
+      "color": "Pastel",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1318,
+          "height": 1546,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1336,
+          "height": 860,
+          "left": 980,
+          "bottom": 2765
+        },
+        {
+          "name": "Opening 3",
+          "width": 1058,
+          "height": 1409,
+          "left": 2095,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Pastel"
+    },
+    {
+      "reference": "W9",
+      "width": 5933,
+      "height": 4133,
+      "panel_type": "Print Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2053,
+          "height": 1822,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W10",
+      "width": 9750,
+      "height": 3047,
+      "panel_type": "Cara Lagom",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 606,
+          "height": 1605,
+          "left": 7291,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W11",
+      "width": 5985,
+      "height": 5285,
+      "panel_type": "Plain Panel",
+      "color": "Chrome",
+      "sheet_width": 405,
+      "sheet_height": 727,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1230,
+          "height": 1130,
+          "left": 0,
+          "bottom": 1239
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W12",
+      "width": 5010,
+      "height": 2026,
+      "panel_type": "Print Panel",
+      "color": "Moss",
+      "sheet_width": 731,
+      "sheet_height": 913,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2309,
+          "height": 1895,
+          "left": 0,
+          "bottom": 76
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Moss"
+    }
+  ],
+  "fabric_master": {},
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Project Series",
+      "colorline_name": "Pastel"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "series": "Standard Series",
+      "colorline_name": "Moss"
+    },
+    {
+      "drawing_code": "D-05",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Standard Series",
+      "colorline_name": "Peach"
+    }
+  ],
+  "fabric_color_mappings": []
+}

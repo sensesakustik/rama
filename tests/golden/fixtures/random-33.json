@@ -1,0 +1,262 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 4126,
+      "height": 4500,
+      "panel_type": "Fabric Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1346,
+          "height": 2373,
+          "left": 0,
+          "bottom": 450
+        },
+        {
+          "name": "Opening 2",
+          "width": 2039,
+          "height": 1566,
+          "left": 1860,
+          "bottom": 287
+        },
+        {
+          "name": "Opening 3",
+          "width": 1207,
+          "height": 420,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Buckley | Navy",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W2",
+      "width": 261,
+      "height": 1575,
+      "panel_type": "Print Panel",
+      "color": "C FC 03",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 03"
+    },
+    {
+      "reference": "W3",
+      "width": 1603,
+      "height": 6368,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 163,
+          "height": 167,
+          "left": 13,
+          "bottom": 5068
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-725 - Siesta Key",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 3462,
+      "height": 972,
+      "panel_type": "Print Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 633,
+          "height": 240,
+          "left": 1971,
+          "bottom": 331
+        },
+        {
+          "name": "Opening 2",
+          "width": 129,
+          "height": 123,
+          "left": 0,
+          "bottom": 345
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-725 - Siesta Key",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 9531,
+      "height": 2610,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 5579,
+      "height": 2269,
+      "panel_type": "Sculpt Panel",
+      "color": "C FC 03",
+      "sheet_width": 442,
+      "sheet_height": 1572,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 417,
+          "height": 2139,
+          "left": 1544,
+          "bottom": 72
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 03"
+    },
+    {
+      "reference": "W7",
+      "width": 13276,
+      "height": 4019,
+      "panel_type": "Sculpt Panel",
+      "color": "Black",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 748,
+          "height": 1246,
+          "left": 0,
+          "bottom": 671
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Black"
+    }
+  ],
+  "fabric_master": {
+    "A+ | Manhattan | 900": 1500,
+    "D | Sundance | SD-725 - Siesta Key": 1450,
+    "B | Buckley | Navy": 1500
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Standard Series",
+      "colorline_name": "Black"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Colorline Gradients",
+      "colorline_name": "C FC 03"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Isle"
+    },
+    {
+      "drawing_code": "D-05",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "series": "Project Series",
+      "colorline_name": "Mid Grey"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "D | Sundance | SD-725 - Siesta Key",
+      "drawing_code": "F-01",
+      "project_color": "Ivory",
+      "senses_color": "Sundance"
+    }
+  ]
+}

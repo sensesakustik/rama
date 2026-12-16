@@ -1,0 +1,181 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 1571,
+      "height": 1260,
+      "panel_type": "Cara Opera",
+      "color": "Soft",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1100,
+          "height": 688,
+          "left": 0,
+          "bottom": 270
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Soft"
+    },
+    {
+      "reference": "W2",
+      "width": 2555,
+      "height": 3803,
+      "panel_type": "Plain Panel",
+      "color": "Cello",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1522,
+          "height": 250,
+          "left": 0,
+          "bottom": 1809
+        },
+        {
+          "name": "Opening 2",
+          "width": 1180,
+          "height": 903,
+          "left": 0,
+          "bottom": 2650
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Cello"
+    },
+    {
+      "reference": "W3",
+      "width": 3182,
+      "height": 469,
+      "panel_type": "Cara Meraki",
+      "color": "Soft",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Soft"
+    },
+    {
+      "reference": "W4",
+      "width": 12817,
+      "height": 3649,
+      "panel_type": "Plain Panel",
+      "color": "Ocean",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Ocean"
+    },
+    {
+      "reference": "W5",
+      "width": 2920,
+      "height": 479,
+      "panel_type": "Print Panel",
+      "color": "Soft",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Soft"
+    }
+  ],
+  "fabric_master": {
+    "A | Tweed | 402": 1800,
+    "A+ | Soho | 811": 1450,
+    "Gradients | Gradients | OM 03": 3000
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "series": "Standard Series",
+      "colorline_name": "Cello"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Soft"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Colorline Gradients",
+      "colorline_name": "C MC 04"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Project Series",
+      "colorline_name": "Ocean"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "A | Tweed | 402",
+      "drawing_code": "F-01",
+      "project_color": "Walnut",
+      "senses_color": "Tweed"
+    },
+    {
+      "fabric_name": "A+ | Soho | 811",
+      "drawing_code": "F-02",
+      "project_color": "Sand",
+      "senses_color": "Soho"
+    }
+  ]
+}

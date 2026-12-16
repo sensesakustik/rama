@@ -1,0 +1,145 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 3581,
+      "height": 2065,
+      "panel_type": "Cara",
+      "color": "Concrete",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 938,
+          "height": 472,
+          "left": 0,
+          "bottom": 44
+        },
+        {
+          "name": "Opening 2",
+          "width": 1484,
+          "height": 235,
+          "left": 1200,
+          "bottom": 984
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Concrete"
+    },
+    {
+      "reference": "W2",
+      "width": 12434,
+      "height": 3229,
+      "panel_type": "Plain Panel",
+      "color": "Concrete",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Concrete"
+    },
+    {
+      "reference": "W3",
+      "width": 2100,
+      "height": 6490,
+      "panel_type": "Plain Panel",
+      "color": "Concrete",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 613,
+          "height": 1995,
+          "left": 1207,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 286,
+          "height": 953,
+          "left": 0,
+          "bottom": 2970
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Concrete"
+    }
+  ],
+  "fabric_master": {
+    "D | Sundance | SD-706 - October": 1500
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "series": "Project Series",
+      "colorline_name": "Burgundy"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "series": "Standard Series",
+      "colorline_name": "Concrete"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Cosmic"
+    },
+    {
+      "drawing_code": "D-05",
+      "thickness": "9",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Cosmic"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "D | Sundance | SD-706 - October",
+      "drawing_code": "F-01",
+      "project_color": "Client Blue",
+      "senses_color": "Sundance"
+    }
+  ]
+}

@@ -1,0 +1,735 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 1640,
+      "height": 3771,
+      "panel_type": "Plain Panel",
+      "color": "Clay",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 434,
+          "height": 310,
+          "left": 350,
+          "bottom": 3341
+        },
+        {
+          "name": "Opening 2",
+          "width": 1468,
+          "height": 2023,
+          "left": 122,
+          "bottom": 62
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Clay"
+    },
+    {
+      "reference": "W2",
+      "width": 11189,
+      "height": 2838,
+      "panel_type": "Sculpt Panel",
+      "color": "Clay",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2148,
+          "height": 834,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1849,
+          "height": 278,
+          "left": 2400,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Clay"
+    },
+    {
+      "reference": "W3",
+      "width": 10585,
+      "height": 6246,
+      "panel_type": "Fabric Panel",
+      "color": "Clay",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1254,
+          "height": 1966,
+          "left": 0,
+          "bottom": 3807
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 701",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Clay"
+    },
+    {
+      "reference": "W4",
+      "width": 12776,
+      "height": 3099,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 701",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 9104,
+      "height": 4425,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 701",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 8378,
+      "height": 4210,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1548,
+          "height": 1175,
+          "left": 3644,
+          "bottom": 664
+        },
+        {
+          "name": "Opening 2",
+          "width": 288,
+          "height": 1239,
+          "left": 7732,
+          "bottom": 2622
+        },
+        {
+          "name": "Opening 3",
+          "width": 976,
+          "height": 1267,
+          "left": 0,
+          "bottom": 15
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Felix | Taupe",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W7",
+      "width": 9323,
+      "height": 4971,
+      "panel_type": "Plain Panel",
+      "color": "C FC 02",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 480,
+          "height": 1757,
+          "left": 3260,
+          "bottom": 2613
+        },
+        {
+          "name": "Opening 2",
+          "width": 170,
+          "height": 736,
+          "left": 0,
+          "bottom": 3403
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    },
+    {
+      "reference": "W8",
+      "width": 10342,
+      "height": 5306,
+      "panel_type": "Sculpt Panel",
+      "color": "C BP 03",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W9",
+      "width": 11398,
+      "height": 1041,
+      "panel_type": "Fabric Panel",
+      "color": "Soft",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 820,
+          "height": 130,
+          "left": 7200,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Felix | Taupe",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Soft"
+    },
+    {
+      "reference": "W10",
+      "width": 6053,
+      "height": 3302,
+      "panel_type": "Plain Panel",
+      "color": "C BP 03",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 700,
+          "height": 2152,
+          "left": 1329,
+          "bottom": 796
+        },
+        {
+          "name": "Opening 2",
+          "width": 1123,
+          "height": 1984,
+          "left": 0,
+          "bottom": 1101
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W11",
+      "width": 9224,
+      "height": 4972,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 169,
+          "height": 1419,
+          "left": 5912,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Felix | Taupe",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W12",
+      "width": 6843,
+      "height": 5440,
+      "panel_type": "Print Panel",
+      "color": "Clay",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 233,
+          "height": 1650,
+          "left": 3472,
+          "bottom": 2697
+        },
+        {
+          "name": "Opening 2",
+          "width": 1655,
+          "height": 2117,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 1301,
+          "height": 2014,
+          "left": 2915,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Felix | Taupe",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Clay"
+    },
+    {
+      "reference": "W13",
+      "width": 11461,
+      "height": 1144,
+      "panel_type": "Print Panel",
+      "color": "C BP 03",
+      "sheet_width": 1098,
+      "sheet_height": 2348,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 394,
+          "height": 364,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W14",
+      "width": 9868,
+      "height": 2167,
+      "panel_type": "Plain Panel",
+      "color": "Soft",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1834,
+          "height": 1394,
+          "left": 6554,
+          "bottom": 671
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Soft"
+    },
+    {
+      "reference": "W15",
+      "width": 8105,
+      "height": 5216,
+      "panel_type": "Fabric Panel",
+      "color": "C FC 02",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 701",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    },
+    {
+      "reference": "W16",
+      "width": 9882,
+      "height": 3426,
+      "panel_type": "Print Panel",
+      "color": "Clay",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2295,
+          "height": 1581,
+          "left": 527,
+          "bottom": 545
+        },
+        {
+          "name": "Opening 2",
+          "width": 2315,
+          "height": 1903,
+          "left": 6000,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Clay"
+    },
+    {
+      "reference": "W17",
+      "width": 6349,
+      "height": 3050,
+      "panel_type": "Print Panel",
+      "color": "Clay",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1983,
+          "height": 391,
+          "left": 0,
+          "bottom": 1320
+        },
+        {
+          "name": "Opening 2",
+          "width": 681,
+          "height": 1315,
+          "left": 2722,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Clay"
+    },
+    {
+      "reference": "W18",
+      "width": 1635,
+      "height": 5819,
+      "panel_type": "Cara Opera",
+      "color": "Soft",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 577,
+          "height": 868,
+          "left": 0,
+          "bottom": 1737
+        },
+        {
+          "name": "Opening 2",
+          "width": 1622,
+          "height": 1370,
+          "left": 7,
+          "bottom": 3209
+        },
+        {
+          "name": "Opening 3",
+          "width": 1361,
+          "height": 1491,
+          "left": 181,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Soft"
+    },
+    {
+      "reference": "W19",
+      "width": 7045,
+      "height": 5028,
+      "panel_type": "Cara Ribbed",
+      "color": "C BP 03",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W20",
+      "width": 2746,
+      "height": 2026,
+      "panel_type": "Fabric Panel",
+      "color": "C BP 03",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 481,
+          "height": 2010,
+          "left": 0,
+          "bottom": 12
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Felix | Taupe",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W21",
+      "width": 13116,
+      "height": 2258,
+      "panel_type": "Plain Panel",
+      "color": "C BP 03",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 336,
+          "height": 1885,
+          "left": 4800,
+          "bottom": 196
+        },
+        {
+          "name": "Opening 2",
+          "width": 2337,
+          "height": 2238,
+          "left": 9202,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 701",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W22",
+      "width": 1340,
+      "height": 4623,
+      "panel_type": "Fabric Panel",
+      "color": "Clay",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 934,
+          "height": 1246,
+          "left": 263,
+          "bottom": 330
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 701",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Clay"
+    }
+  ],
+  "fabric_master": {
+    "A | Quartz | 701": 1450,
+    "B | Felix | Taupe": 1400
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "series": "Project Series",
+      "colorline_name": "Soft"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Clay"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "A | Quartz | 701",
+      "drawing_code": "F-01",
+      "project_color": "Graphite",
+      "senses_color": "Quartz"
+    }
+  ]
+}

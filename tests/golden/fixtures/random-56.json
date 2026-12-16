@@ -1,0 +1,244 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 11840,
+      "height": 3453,
+      "panel_type": "Cara Fika",
+      "color": "C FC 01",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 839,
+          "height": 878,
+          "left": 2212,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 242,
+          "height": 1611,
+          "left": 8400,
+          "bottom": 1077
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 01"
+    },
+    {
+      "reference": "W2",
+      "width": 8566,
+      "height": 4106,
+      "panel_type": "Plain Panel",
+      "color": "C FC 01",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 01"
+    },
+    {
+      "reference": "W3",
+      "width": 2462,
+      "height": 5074,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 139,
+          "height": 633,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Natural Linen | NL-007 - Burnt Orange",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 10600,
+      "height": 6405,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "D | Natural Linen | NL-007 - Burnt Orange",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 825,
+      "height": 616,
+      "panel_type": "Plain Panel",
+      "color": "Soft",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "D | Natural Linen | NL-007 - Burnt Orange",
+      "drawing_color_code": "D-03",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Soft"
+    },
+    {
+      "reference": "W6",
+      "width": 6782,
+      "height": 6213,
+      "panel_type": "Plain Panel",
+      "color": "C FC 01",
+      "sheet_width": 637,
+      "sheet_height": 1449,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 01"
+    },
+    {
+      "reference": "W7",
+      "width": 11874,
+      "height": 1187,
+      "panel_type": "Sculpt Panel",
+      "color": "Soft",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "D | Natural Linen | NL-007 - Burnt Orange",
+      "drawing_color_code": "D-03",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Soft"
+    },
+    {
+      "reference": "W8",
+      "width": 13991,
+      "height": 6025,
+      "panel_type": "Plain Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1097,
+          "height": 353,
+          "left": 8383,
+          "bottom": 3102
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {
+    "D | Natural Linen | NL-007 - Burnt Orange": 1400
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Colorline Gradients",
+      "colorline_name": "C FC 01"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "series": "Project Series",
+      "colorline_name": "Soft"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Colorline Gradients",
+      "colorline_name": "C MC 02"
+    },
+    {
+      "drawing_code": "D-05",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_color_mappings": []
+}

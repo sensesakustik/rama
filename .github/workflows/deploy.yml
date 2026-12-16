@@ -1,0 +1,41 @@
+name: Deploy to EC2
+
+# main is the live app (rama.sensesakustik.com): every push to it deploys to the EC2 server.
+# staging is deployed by Vercel on its own.
+on:
+  push:
+    branches: [main]
+
+# One deploy at a time; a newer push waits for the running one instead of building alongside it.
+concurrency:
+  group: deploy-live
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.EC2_HOST }}
+          username: ubuntu
+          key: ${{ secrets.EC2_SSH_KEY }}
+          # Stop at the first failing command, so a broken pull or build never
+          # gets restarted into the live app.
+          script_stop: true
+          # No downtime: the new version is built into the folder that isn't live
+          # (.next-a / .next-b), then PM2 reloads onto it, starting the new copy
+          # before stopping the old one. See ecosystem.config.cjs.
+          script: |
+            cd /home/ubuntu/rama
+            git checkout main
+            git pull --ff-only origin main
+            npm ci
+            npx prisma migrate deploy
+            if [ "$(cat .deploy-active 2>/dev/null)" = ".next-a" ]; then NEXT_BUILD=.next-b; else NEXT_BUILD=.next-a; fi
+            rm -rf "$NEXT_BUILD"
+            NEXT_DIST_DIR="$NEXT_BUILD" npm run build
+            echo "$NEXT_BUILD" > .deploy-active
+            if pm2 describe rama | grep -q cluster_mode; then pm2 reload ecosystem.config.cjs --update-env; else pm2 delete rama || true; pm2 start ecosystem.config.cjs; fi
+            pm2 save

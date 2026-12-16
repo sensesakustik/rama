@@ -1,0 +1,347 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 8746,
+      "height": 377,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W2",
+      "width": 12072,
+      "height": 1606,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1546,
+          "height": 564,
+          "left": 2674,
+          "bottom": 343
+        },
+        {
+          "name": "Opening 2",
+          "width": 1325,
+          "height": 1264,
+          "left": 0,
+          "bottom": 16
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W3",
+      "width": 13147,
+      "height": 4205,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 6451,
+      "height": 758,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2114,
+          "height": 590,
+          "left": 2400,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 727",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 10048,
+      "height": 5906,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 212,
+          "height": 541,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 1502,
+      "height": 6142,
+      "panel_type": "Print Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 636,
+          "height": 2076,
+          "left": 696,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 473,
+          "height": 115,
+          "left": 0,
+          "bottom": 4341
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W7",
+      "width": 7532,
+      "height": 5875,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W8",
+      "width": 5693,
+      "height": 6463,
+      "panel_type": "Cara Vista",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 369,
+          "height": 512,
+          "left": 0,
+          "bottom": 2023
+        },
+        {
+          "name": "Opening 2",
+          "width": 2179,
+          "height": 1528,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W9",
+      "width": 10616,
+      "height": 2154,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2037,
+          "height": 317,
+          "left": 8519,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1346,
+          "height": 461,
+          "left": 0,
+          "bottom": 912
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 727",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W10",
+      "width": 2168,
+      "height": 522,
+      "panel_type": "Fabric Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1312,
+          "height": 456,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 727",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W11",
+      "width": 4762,
+      "height": 1386,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 174,
+          "height": 1254,
+          "left": 4034,
+          "bottom": 37
+        },
+        {
+          "name": "Opening 2",
+          "width": 1524,
+          "height": 876,
+          "left": 809,
+          "bottom": 48
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {
+    "E | Arno | 727": 1400
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_color_mappings": []
+}

@@ -1,0 +1,189 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 12148,
+      "height": 4192,
+      "panel_type": "Cara Leaf",
+      "color": "Beige",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 828,
+          "height": 319,
+          "left": 0,
+          "bottom": 106
+        },
+        {
+          "name": "Opening 2",
+          "width": 2120,
+          "height": 1717,
+          "left": 0,
+          "bottom": 552
+        },
+        {
+          "name": "Opening 3",
+          "width": 1745,
+          "height": 1843,
+          "left": 4583,
+          "bottom": 58
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Elton | Silver",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Beige"
+    },
+    {
+      "reference": "W2",
+      "width": 12460,
+      "height": 1195,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 449,
+          "height": 1183,
+          "left": 0,
+          "bottom": 3
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Elton | Silver",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W3",
+      "width": 4671,
+      "height": 4741,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1119,
+          "height": 1234,
+          "left": 1545,
+          "bottom": 3309
+        },
+        {
+          "name": "Opening 2",
+          "width": 1307,
+          "height": 1906,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 839,
+          "height": 2020,
+          "left": 0,
+          "bottom": 2243
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Elton | Silver",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 13627,
+      "height": 3963,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1708,
+          "height": 1560,
+          "left": 0,
+          "bottom": 631
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {
+    "B | Elton | Silver": 1450
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "Standard Series",
+      "colorline_name": "Beige"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "series": "Colorline Gradients",
+      "colorline_name": "C MC 02"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Terracota"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "B | Elton | Silver",
+      "drawing_code": "F-01",
+      "project_color": "Mist",
+      "senses_color": "Elton"
+    }
+  ]
+}

@@ -1,0 +1,5768 @@
+{
+  "rows": [
+    {
+      "identity": "Ground Floor / Studio / W1",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "widths": [
+        600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 207
+      ],
+      "heights": [600, 600, 600, 600, 85],
+      "panel_count": 110,
+      "piece_rects": [
+        [0, 0, 600, 600, false, 360000],
+        [0, 600, 600, 600, false, 360000],
+        [0, 1200, 600, 600, false, 360000],
+        [0, 1800, 600, 600, false, 360000],
+        [0, 2400, 600, 85, false, 51000],
+        [600, 0, 600, 600, false, 360000],
+        [600, 600, 600, 600, false, 360000],
+        [600, 1200, 600, 600, false, 360000],
+        [600, 1800, 600, 600, false, 360000],
+        [600, 2400, 600, 85, false, 51000],
+        [1200, 0, 600, 600, false, 360000],
+        [1200, 600, 600, 600, false, 360000],
+        [1200, 1200, 600, 600, false, 360000],
+        [1200, 1800, 600, 600, false, 360000],
+        [1200, 2400, 600, 85, false, 51000],
+        [1800, 0, 600, 600, false, 360000],
+        [1800, 600, 600, 600, false, 360000],
+        [1800, 1200, 600, 600, false, 360000],
+        [1800, 1800, 600, 600, false, 360000],
+        [1800, 2400, 600, 85, false, 51000],
+        [2400, 0, 600, 600, false, 360000],
+        [2400, 600, 600, 600, false, 360000],
+        [2400, 1200, 600, 600, false, 360000],
+        [2400, 1800, 600, 600, false, 360000],
+        [2400, 2400, 600, 85, false, 51000],
+        [3000, 0, 600, 600, false, 360000],
+        [3000, 600, 600, 600, false, 360000],
+        [3000, 1200, 600, 600, false, 360000],
+        [3000, 1800, 600, 600, false, 360000],
+        [3000, 2400, 600, 85, false, 51000],
+        [3600, 0, 600, 600, false, 360000],
+        [3600, 600, 600, 600, false, 360000],
+        [3600, 1200, 600, 600, false, 360000],
+        [3600, 1800, 600, 600, false, 360000],
+        [3600, 2400, 600, 85, false, 51000],
+        [4200, 0, 600, 600, false, 360000],
+        [4200, 600, 600, 600, false, 360000],
+        [4200, 1200, 600, 600, false, 360000],
+        [4200, 1800, 600, 600, false, 360000],
+        [4200, 2400, 600, 85, false, 51000],
+        [4800, 0, 600, 600, false, 360000],
+        [4800, 600, 600, 600, false, 360000],
+        [4800, 1200, 600, 600, false, 360000],
+        [4800, 1800, 600, 600, false, 360000],
+        [4800, 2400, 600, 85, false, 51000],
+        [5400, 0, 600, 600, false, 360000],
+        [5400, 600, 600, 600, false, 360000],
+        [5400, 1200, 600, 600, false, 360000],
+        [5400, 1800, 600, 600, false, 360000],
+        [5400, 2400, 600, 85, false, 51000],
+        [6000, 0, 600, 600, false, 360000],
+        [6000, 600, 600, 600, false, 360000],
+        [6000, 1200, 600, 600, false, 360000],
+        [6000, 1800, 600, 600, false, 360000],
+        [6000, 2400, 600, 85, false, 51000],
+        [6600, 0, 600, 600, false, 360000],
+        [6600, 600, 600, 600, false, 360000],
+        [6600, 1200, 600, 600, false, 360000],
+        [6600, 1800, 600, 600, false, 360000],
+        [6600, 2400, 600, 85, false, 51000],
+        [7200, 0, 600, 600, false, 360000],
+        [7200, 600, 600, 600, false, 360000],
+        [7200, 1200, 600, 600, false, 360000],
+        [7200, 1800, 600, 600, false, 360000],
+        [7200, 2400, 600, 85, false, 51000],
+        [7800, 0, 600, 600, false, 360000],
+        [7800, 600, 600, 600, false, 360000],
+        [7800, 1200, 600, 600, false, 360000],
+        [7800, 1800, 600, 600, false, 360000],
+        [7800, 2400, 600, 85, false, 51000],
+        [8400, 0, 600, 600, false, 360000],
+        [8400, 600, 600, 600, false, 360000],
+        [8400, 1200, 600, 600, false, 360000],
+        [8400, 1800, 600, 600, false, 360000],
+        [8400, 2400, 600, 85, false, 51000],
+        [9000, 0, 600, 600, false, 360000],
+        [9000, 600, 600, 600, false, 360000],
+        [9000, 1200, 600, 600, false, 360000],
+        [9000, 1800, 600, 600, false, 360000],
+        [9000, 2400, 600, 85, false, 51000],
+        [9600, 0, 600, 600, false, 360000],
+        [9600, 600, 600, 600, false, 360000],
+        [9600, 1200, 600, 600, false, 360000],
+        [9600, 1800, 600, 600, false, 360000],
+        [9600, 2400, 600, 85, false, 51000],
+        [10200, 0, 600, 600, false, 360000],
+        [10200, 600, 600, 600, false, 360000],
+        [10200, 1200, 600, 600, false, 360000],
+        [10200, 1800, 600, 600, false, 360000],
+        [10200, 2400, 600, 85, false, 51000],
+        [10800, 0, 600, 600, false, 360000],
+        [10800, 600, 600, 600, false, 360000],
+        [10800, 1200, 600, 600, false, 360000],
+        [10800, 1800, 600, 600, false, 360000],
+        [10800, 2400, 600, 85, false, 51000],
+        [11400, 0, 600, 600, false, 360000],
+        [11400, 600, 600, 600, false, 360000],
+        [11400, 1200, 600, 600, false, 360000],
+        [11400, 1800, 600, 600, false, 360000],
+        [11400, 2400, 600, 85, false, 51000],
+        [12000, 0, 600, 600, false, 360000],
+        [12000, 600, 600, 600, false, 360000],
+        [12000, 1200, 600, 600, false, 360000],
+        [12000, 1800, 600, 600, false, 360000],
+        [12000, 2400, 600, 85, false, 51000],
+        [12600, 0, 207, 600, false, 124200],
+        [12600, 600, 207, 600, false, 124200],
+        [12600, 1200, 207, 600, false, 124200],
+        [12600, 1800, 207, 600, false, 124200],
+        [12600, 2400, 207, 85, false, 17595]
+      ],
+      "piece_sizes": [
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 600],
+        [600, 85],
+        [207, 600],
+        [207, 600],
+        [207, 600],
+        [207, 600],
+        [207, 85]
+      ],
+      "deductions": [],
+      "deduction_area": 0.0,
+      "gross_area": 342.56570075640155,
+      "laid_area": 342.56570075640155,
+      "sheet_area": 3.8750077500155005,
+      "wall_sheet_count": 90,
+      "reuse_count": 20,
+      "full_sheet_cut_count": 0,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "First Floor / Boardroom / W2",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "widths": [1200, 1200, 1200, 1200, 1200, 1108],
+      "heights": [900, 900, 900, 900, 900, 900, 900, 31],
+      "panel_count": 48,
+      "piece_rects": [
+        [0, 0, 1200, 900, false, 1080000],
+        [0, 900, 1200, 900, false, 1080000],
+        [0, 1800, 1200, 900, false, 1080000],
+        [0, 2700, 1200, 900, false, 1080000],
+        [0, 3600, 1200, 900, false, 1080000],
+        [0, 4500, 1200, 900, false, 1080000],
+        [0, 5400, 1200, 900, false, 1080000],
+        [0, 6300, 1200, 31, false, 37200],
+        [1200, 0, 1200, 900, false, 1080000],
+        [1200, 900, 1200, 900, false, 1080000],
+        [1200, 1800, 1200, 900, false, 1080000],
+        [1200, 2700, 1200, 900, false, 1080000],
+        [1200, 3600, 1200, 900, false, 1080000],
+        [1200, 4500, 1200, 900, false, 1080000],
+        [1200, 5400, 1200, 900, false, 1080000],
+        [1200, 6300, 1200, 31, false, 37200],
+        [2400, 0, 1200, 900, false, 1080000],
+        [2400, 900, 1200, 900, false, 1080000],
+        [2400, 1800, 1200, 900, false, 1080000],
+        [2400, 2700, 1200, 900, false, 1080000],
+        [2400, 3600, 1200, 900, false, 1080000],
+        [2400, 4500, 1200, 900, false, 1080000],
+        [2400, 5400, 1200, 900, false, 1080000],
+        [2400, 6300, 1200, 31, false, 37200],
+        [3600, 0, 1200, 900, false, 1080000],
+        [3600, 900, 1200, 900, false, 1080000],
+        [3600, 1800, 1200, 900, false, 1080000],
+        [3600, 2700, 1200, 900, false, 1080000],
+        [3600, 3600, 1200, 900, false, 1080000],
+        [3600, 4500, 1200, 900, false, 1080000],
+        [3600, 5400, 1200, 900, false, 1080000],
+        [3600, 6300, 1200, 31, false, 37200],
+        [4800, 0, 1200, 900, false, 1080000],
+        [4800, 900, 1200, 900, false, 1080000],
+        [4800, 1800, 1200, 900, false, 1080000],
+        [4800, 2700, 1200, 900, false, 1080000],
+        [4800, 3600, 1200, 900, false, 1080000],
+        [4800, 4500, 1200, 900, false, 1080000],
+        [4800, 5400, 1200, 900, false, 1080000],
+        [4800, 6300, 1200, 31, false, 37200],
+        [6000, 0, 1108, 900, false, 997200],
+        [6000, 900, 1108, 900, false, 997200],
+        [6000, 1800, 1108, 900, false, 997200],
+        [6000, 2700, 1108, 900, false, 997200],
+        [6000, 3600, 1108, 900, false, 997200],
+        [6000, 4500, 1108, 900, false, 997200],
+        [6000, 5400, 1108, 900, false, 997200],
+        [6000, 6300, 1108, 31, false, 34348]
+      ],
+      "piece_sizes": [
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 31],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 31],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 31],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 31],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 900],
+        [1200, 31],
+        [1108, 900],
+        [1108, 900],
+        [1108, 900],
+        [1108, 900],
+        [1108, 900],
+        [1108, 900],
+        [1108, 900],
+        [1108, 31]
+      ],
+      "deductions": [],
+      "deduction_area": 0.0,
+      "gross_area": 484.38402015692924,
+      "laid_area": 484.38402015692924,
+      "sheet_area": 11.625023250046501,
+      "wall_sheet_count": 48,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 0,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "Ground Floor / Lobby / W3",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "widths": [1194, 1194, 1194, 1194, 1193, 1193, 1193],
+      "heights": [994],
+      "panel_count": 7,
+      "piece_rects": [
+        [0, 0, 1194, 994, true, 863370],
+        [1194, 0, 1194, 994, true, 841504],
+        [2388, 0, 1194, 994, false, 1186836],
+        [3582, 0, 1194, 994, false, 1186836],
+        [4776, 0, 1193, 994, false, 1185842],
+        [5969, 0, 1193, 994, false, 1185842],
+        [7162, 0, 1193, 994, false, 1185842]
+      ],
+      "piece_sizes": [
+        [1194, 994],
+        [1194, 994],
+        [1194, 994],
+        [1194, 994],
+        [1193, 994],
+        [1193, 994],
+        [1193, 994]
+      ],
+      "deductions": [{ "name": "Opening 1", "width": 887, "height": 754, "left": 765, "bottom": 0 }],
+      "deduction_area": 7.198881758874629,
+      "gross_area": 89.39287670242008,
+      "laid_area": 82.19399494354545,
+      "sheet_area": 39.921190953493024,
+      "wall_sheet_count": 4,
+      "reuse_count": 3,
+      "full_sheet_cut_count": 2,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "Ground Floor / Studio / W4",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "widths": [710],
+      "heights": [900, 393],
+      "panel_count": 2,
+      "piece_rects": [
+        [634, 0, 76, 900, false, 68400],
+        [0, 900, 710, 393, true, 52692]
+      ],
+      "piece_sizes": [
+        [76, 900],
+        [710, 393]
+      ],
+      "deductions": [{ "name": "Opening 1", "width": 634, "height": 1257, "left": 0, "bottom": 0 }],
+      "deduction_area": 8.578169239671814,
+      "gross_area": 9.881592679852027,
+      "laid_area": 1.3034234401802127,
+      "sheet_area": 11.625023250046501,
+      "wall_sheet_count": 2,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 1,
+      "custom_panel_count": null
+    }
+  ],
+  "groups": [
+    {
+      "key_repr": "('Dark Beige', 'Plain Panel', (600, 600), '12')",
+      "sheets": 90,
+      "raw_area": 348.75069750139505,
+      "laid_area": 342.56570075640155,
+      "wall_refs": "Ground Floor / Studio / W1",
+      "thickness": "12",
+      "reuse_enabled": true,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 3,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 4,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 4,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 5,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 5,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 6,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 6,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 7,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 7,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 8,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 8,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 9,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 9,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 10,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 10,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 11,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 11,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 12,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 12,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 13,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 13,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 14,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 14,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 15,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 15,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 16,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 16,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 17,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 17,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 18,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 18,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 19,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 19,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 20,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 20,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 21,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 21,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 22,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 22,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 23,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 23,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 24,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 24,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 25,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 25,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 26,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 26,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 27,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 27,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 28,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 28,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 29,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 29,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 30,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 30,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 31,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 31,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 32,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 32,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 33,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 33,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 34,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 34,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 35,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 35,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 36,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 36,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 37,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 37,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 38,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 38,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 39,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 39,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 40,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 40,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 41,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 41,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 42,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 42,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 43,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 43,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 44,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 44,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 45,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 45,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 46,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 46,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 47,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 47,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 48,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 48,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 49,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 49,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 50,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 50,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 51,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 51,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 52,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 52,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 53,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 53,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 54,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 54,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 55,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 55,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 56,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 56,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 57,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 57,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 58,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 58,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 59,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 59,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 60,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 60,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 61,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 61,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 62,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 62,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 63,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 63,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 64,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 64,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 65,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 65,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 66,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 66,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 67,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 67,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 68,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 68,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 69,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 69,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 70,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 70,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 71,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 71,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 72,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 72,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 73,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 73,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 74,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 74,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 75,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 75,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 76,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 76,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 77,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 77,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 78,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 78,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 79,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 79,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 80,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 80,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 81,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 81,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 82,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 82,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 83,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 83,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 84,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 84,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 85,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 85,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "207 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 207,
+              "height": 600
+            },
+            {
+              "sheet": 85,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "207 x 600",
+              "status": "Offcut reused within same wall",
+              "x": 207,
+              "y": 0,
+              "width": 207,
+              "height": 600
+            }
+          ],
+          "free": [[414, 0, 186, 600]],
+          "utilization_pct": 69.0
+        },
+        {
+          "sheet_no": 86,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 86,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "207 x 600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 207,
+              "height": 600
+            },
+            {
+              "sheet": 86,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "207 x 600",
+              "status": "Offcut reused within same wall",
+              "x": 207,
+              "y": 0,
+              "width": 207,
+              "height": 600
+            }
+          ],
+          "free": [[414, 0, 186, 600]],
+          "utilization_pct": 69.0
+        },
+        {
+          "sheet_no": 87,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 87,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 87,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 85,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 87,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 170,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 87,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 255,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 87,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 340,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 87,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 425,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 87,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 510,
+              "width": 600,
+              "height": 85
+            }
+          ],
+          "free": [[0, 595, 600, 5]],
+          "utilization_pct": 99.16666666666667
+        },
+        {
+          "sheet_no": 88,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 88,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 88,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 85,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 88,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 170,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 88,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 255,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 88,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 340,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 88,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 425,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 88,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 510,
+              "width": 600,
+              "height": 85
+            }
+          ],
+          "free": [[0, 595, 600, 5]],
+          "utilization_pct": 99.16666666666667
+        },
+        {
+          "sheet_no": 89,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 89,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 89,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 85,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 89,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 170,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 89,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 255,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 89,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 340,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 89,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 425,
+              "width": 600,
+              "height": 85
+            },
+            {
+              "sheet": 89,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "600 x 85",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 510,
+              "width": 600,
+              "height": 85
+            }
+          ],
+          "free": [[0, 595, 600, 5]],
+          "utilization_pct": 99.16666666666667
+        },
+        {
+          "sheet_no": 90,
+          "width": 600,
+          "height": 600,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 90,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "207 x 85",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 207,
+              "height": 85
+            }
+          ],
+          "free": [
+            [207, 0, 393, 85],
+            [0, 85, 600, 515]
+          ],
+          "utilization_pct": 4.8875
+        }
+      ]
+    },
+    {
+      "key_repr": "('Graphite', 'Plain Panel', (1220, 3040), '9')",
+      "sheets": 2,
+      "raw_area": 79.84238190698605,
+      "laid_area": 63.84288393576787,
+      "wall_refs": "Ground Floor / Lobby / W3",
+      "thickness": "9",
+      "reuse_enabled": true,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Lobby / W3",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / W3",
+              "destination_wall": "Ground Floor / Lobby / W3",
+              "panel_size": "1194 x 994",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1194,
+              "height": 994
+            },
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / W3",
+              "destination_wall": "Ground Floor / Lobby / W3",
+              "panel_size": "1194 x 994",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 994,
+              "width": 1194,
+              "height": 994
+            },
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / W3",
+              "destination_wall": "Ground Floor / Lobby / W3",
+              "panel_size": "1193 x 994",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 1988,
+              "width": 1193,
+              "height": 994
+            }
+          ],
+          "free": [
+            [1194, 0, 26, 1988],
+            [1193, 1988, 27, 994],
+            [0, 2982, 1220, 58]
+          ],
+          "utilization_pct": 95.97481665228645
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Lobby / W3",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Lobby / W3",
+              "destination_wall": "Ground Floor / Lobby / W3",
+              "panel_size": "1193 x 994",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1193,
+              "height": 994
+            },
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Lobby / W3",
+              "destination_wall": "Ground Floor / Lobby / W3",
+              "panel_size": "1193 x 994",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 994,
+              "width": 1193,
+              "height": 994
+            }
+          ],
+          "free": [
+            [1193, 0, 27, 1988],
+            [0, 1988, 1220, 1052]
+          ],
+          "utilization_pct": 63.94747627264884
+        }
+      ]
+    },
+    {
+      "key_repr": "('Dark Beige', 'Cara Fusion', (1200, 900), '12', 'Direct allocation')",
+      "sheets": 48,
+      "raw_area": 558.0011160022325,
+      "laid_area": 484.3840201569293,
+      "wall_refs": "First Floor / Boardroom / W2",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 3,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 4,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 4,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 5,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 5,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 6,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 6,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 7,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 7,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 8,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 8,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 31",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 31
+            }
+          ],
+          "free": [[0, 31, 1200, 869]],
+          "utilization_pct": 3.4444444444444446
+        },
+        {
+          "sheet_no": 9,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 9,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 10,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 10,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 11,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 11,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 12,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 12,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 13,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 13,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 14,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 14,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 15,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 15,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 16,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 16,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 31",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 31
+            }
+          ],
+          "free": [[0, 31, 1200, 869]],
+          "utilization_pct": 3.4444444444444446
+        },
+        {
+          "sheet_no": 17,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 17,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 18,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 18,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 19,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 19,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 20,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 20,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 21,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 21,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 22,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 22,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 23,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 23,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 24,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 24,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 31",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 31
+            }
+          ],
+          "free": [[0, 31, 1200, 869]],
+          "utilization_pct": 3.4444444444444446
+        },
+        {
+          "sheet_no": 25,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 25,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 26,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 26,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 27,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 27,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 28,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 28,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 29,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 29,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 30,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 30,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 31,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 31,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 32,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 32,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 31",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 31
+            }
+          ],
+          "free": [[0, 31, 1200, 869]],
+          "utilization_pct": 3.4444444444444446
+        },
+        {
+          "sheet_no": 33,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 33,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 34,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 34,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 35,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 35,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 36,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 36,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 37,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 37,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 38,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 38,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 39,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 39,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 40,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 40,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1200 x 31",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 31
+            }
+          ],
+          "free": [[0, 31, 1200, 869]],
+          "utilization_pct": 3.4444444444444446
+        },
+        {
+          "sheet_no": 41,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 41,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1108 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1108,
+              "height": 900
+            }
+          ],
+          "free": [[1108, 0, 92, 900]],
+          "utilization_pct": 92.33333333333333
+        },
+        {
+          "sheet_no": 42,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 42,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1108 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1108,
+              "height": 900
+            }
+          ],
+          "free": [[1108, 0, 92, 900]],
+          "utilization_pct": 92.33333333333333
+        },
+        {
+          "sheet_no": 43,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 43,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1108 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1108,
+              "height": 900
+            }
+          ],
+          "free": [[1108, 0, 92, 900]],
+          "utilization_pct": 92.33333333333333
+        },
+        {
+          "sheet_no": 44,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 44,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1108 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1108,
+              "height": 900
+            }
+          ],
+          "free": [[1108, 0, 92, 900]],
+          "utilization_pct": 92.33333333333333
+        },
+        {
+          "sheet_no": 45,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 45,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1108 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1108,
+              "height": 900
+            }
+          ],
+          "free": [[1108, 0, 92, 900]],
+          "utilization_pct": 92.33333333333333
+        },
+        {
+          "sheet_no": 46,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 46,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1108 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1108,
+              "height": 900
+            }
+          ],
+          "free": [[1108, 0, 92, 900]],
+          "utilization_pct": 92.33333333333333
+        },
+        {
+          "sheet_no": 47,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 47,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1108 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1108,
+              "height": 900
+            }
+          ],
+          "free": [[1108, 0, 92, 900]],
+          "utilization_pct": 92.33333333333333
+        },
+        {
+          "sheet_no": 48,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W2",
+          "placed": [
+            {
+              "sheet": 48,
+              "source_wall": "First Floor / Boardroom / W2",
+              "destination_wall": "First Floor / Boardroom / W2",
+              "panel_size": "1108 x 31",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1108,
+              "height": 31
+            }
+          ],
+          "free": [
+            [1108, 0, 92, 31],
+            [0, 31, 1200, 869]
+          ],
+          "utilization_pct": 3.1803703703703703
+        }
+      ]
+    },
+    {
+      "key_repr": "('Dark Beige', 'Cara Tribe', (1200, 900), '12', 'Direct allocation')",
+      "sheets": 1,
+      "raw_area": 11.625023250046501,
+      "laid_area": 0.7362514725029451,
+      "wall_refs": "Ground Floor / Studio / W4",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1200,
+          "height": 900,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "76 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 76,
+              "height": 900
+            }
+          ],
+          "free": [[76, 0, 1124, 900]],
+          "utilization_pct": 6.333333333333334
+        }
+      ]
+    },
+    {
+      "key_repr": "('Graphite', 'Plain Panel', (1220, 3040), '9', 'Full-sheet deduction cuts')",
+      "sheets": 2,
+      "raw_area": 79.84238190698605,
+      "laid_area": 18.351111007777572,
+      "wall_refs": "Ground Floor / Lobby / W3",
+      "thickness": "9",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Lobby / W3",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / W3",
+              "destination_wall": "Ground Floor / Lobby / W3",
+              "panel_size": "1194 x 994 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 3040
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Lobby / W3",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Lobby / W3",
+              "destination_wall": "Ground Floor / Lobby / W3",
+              "panel_size": "1194 x 994 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 3040
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    },
+    {
+      "key_repr": "('Dark Beige', 'Cara Tribe', (1200, 900), '12', 'Full-sheet deduction cuts')",
+      "sheets": 1,
+      "raw_area": 11.625023250046501,
+      "laid_area": 0.5671719676772687,
+      "wall_refs": "Ground Floor / Studio / W4",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1200,
+          "height": 900,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "710 x 393 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    }
+  ],
+  "cut_plan_order": [
+    "('Dark Beige', 'Cara Fusion', (1200, 900), '12', 'Direct allocation')",
+    "('Dark Beige', 'Cara Tribe', (1200, 900), '12', 'Direct allocation')",
+    "('Dark Beige', 'Cara Tribe', (1200, 900), '12', 'Full-sheet deduction cuts')",
+    "('Dark Beige', 'Plain Panel', (600, 600), '12')",
+    "('Graphite', 'Plain Panel', (1220, 3040), '9')",
+    "('Graphite', 'Plain Panel', (1220, 3040), '9', 'Full-sheet deduction cuts')"
+  ],
+  "by_size": [
+    { "size": [600, 600], "sheets": 90, "raw_area": 348.75069750139505, "laid_area": 342.56570075640155 },
+    { "size": [1220, 3040], "sheets": 4, "raw_area": 159.6847638139721, "laid_area": 82.19399494354545 },
+    { "size": [1200, 900], "sheets": 50, "raw_area": 581.2511625023255, "laid_area": 485.6874435971095 }
+  ],
+  "total_sheets": 144,
+  "total_raw_area": 1089.6866238176926,
+  "total_laid_area": 910.4471392970564,
+  "reuse_log": [
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 1,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 2,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 3,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 4,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 5,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 6,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 7,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 8,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 9,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 10,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 11,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 12,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 13,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 14,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 15,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 16,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 17,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 18,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 19,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 20,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 21,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 22,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 23,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 24,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 25,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 26,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 27,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 28,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 29,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 30,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 31,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 32,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 33,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 34,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 35,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 36,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 37,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 38,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 39,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 40,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 41,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 42,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 43,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 44,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 45,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 46,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 47,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 48,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 49,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 50,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 51,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 52,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 53,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 54,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 55,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 56,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 57,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 58,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 59,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 60,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 61,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 62,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 63,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 64,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 65,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 66,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 67,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 68,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 69,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 70,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 71,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 72,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 73,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 74,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 75,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 76,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 77,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 78,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 79,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 80,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 81,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 82,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 83,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 84,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 85,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "207 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 207,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 85,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "207 x 600",
+      "status": "Offcut reused within same wall",
+      "x": 207,
+      "y": 0,
+      "width": 207,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 86,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "207 x 600",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 207,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 86,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "207 x 600",
+      "status": "Offcut reused within same wall",
+      "x": 207,
+      "y": 0,
+      "width": 207,
+      "height": 600
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 87,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 87,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 85,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 87,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 170,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 87,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 255,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 87,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 340,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 87,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 425,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 87,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 510,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 88,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 88,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 85,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 88,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 170,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 88,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 255,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 88,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 340,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 88,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 425,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 88,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 510,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 89,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 89,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 85,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 89,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 170,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 89,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 255,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 89,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 340,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 89,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 425,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 89,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "600 x 85",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 510,
+      "width": 600,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "thickness": "12",
+      "raw_size": "600 x 600",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 90,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "207 x 85",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 207,
+      "height": 85
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "thickness": "9",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 1,
+      "source_wall": "Ground Floor / Lobby / W3",
+      "destination_wall": "Ground Floor / Lobby / W3",
+      "panel_size": "1194 x 994",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1194,
+      "height": 994
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "thickness": "9",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 1,
+      "source_wall": "Ground Floor / Lobby / W3",
+      "destination_wall": "Ground Floor / Lobby / W3",
+      "panel_size": "1194 x 994",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 994,
+      "width": 1194,
+      "height": 994
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "thickness": "9",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 1,
+      "source_wall": "Ground Floor / Lobby / W3",
+      "destination_wall": "Ground Floor / Lobby / W3",
+      "panel_size": "1193 x 994",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 1988,
+      "width": 1193,
+      "height": 994
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "thickness": "9",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 2,
+      "source_wall": "Ground Floor / Lobby / W3",
+      "destination_wall": "Ground Floor / Lobby / W3",
+      "panel_size": "1193 x 994",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1193,
+      "height": 994
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "thickness": "9",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 2,
+      "source_wall": "Ground Floor / Lobby / W3",
+      "destination_wall": "Ground Floor / Lobby / W3",
+      "panel_size": "1193 x 994",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 994,
+      "width": 1193,
+      "height": 994
+    }
+  ],
+  "fabric_summary": [],
+  "fabric_details": [],
+  "sales_rows": [
+    [1, "Cara Fusion", "D-01", "1200 x 900", "12", 45.001, 51.84, 0.152],
+    [2, "Cara Tribe", "D-01", "1200 x 900", "12", 0.121, 2.16, 16.8377],
+    [3, "Plain Panel", "D-01", "600 x 600", "12", 31.825, 32.4, 0.0181],
+    [4, "Plain Panel", "D-02", "1220 x 3040", "9", 7.636, 14.835, 0.9428]
+  ],
+  "purchase_rows": [
+    [1, "Colorline", "Graphite", "", "1220 x 3040", "9", "Sheets", 4.0, 5],
+    [2, "Colorline", "Ivory", "Dark Beige", "1200 x 900", "12", "Sheets", 50.0, 53],
+    [3, "Colorline", "Ivory", "Dark Beige", "600 x 600", "12", "Sheets", 90.0, 95]
+  ]
+}

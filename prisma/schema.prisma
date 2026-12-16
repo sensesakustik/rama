@@ -1,0 +1,158 @@
+// RAMA database. Two parts:
+//  1. Login (User, Session, Account, Verification): managed by Better Auth. Don't rename fields.
+//  2. RAMA (Member, Project, Activity): who may use RAMA, their projects, and what they did.
+// A Google sign-in only proves who someone is; a Member row decides whether they get in.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ─── Login (Better Auth) ─────────────────────────────────────────────────────
+
+model User {
+  id            String    @id
+  name          String
+  email         String    @unique
+  emailVerified Boolean   @default(false)
+  image         String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  sessions      Session[]
+  accounts      Account[]
+
+  @@map("user")
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime
+  token     String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  @@index([userId])
+  @@map("account")
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([identifier])
+  @@map("verification")
+}
+
+// ─── RAMA ────────────────────────────────────────────────────────────────────
+
+/// What a person may do in RAMA.
+enum Role {
+  SUPER_ADMIN /// manage people and access, plus everything an estimator can do
+  ESTIMATOR /// create, edit and export projects
+  VIEWER /// open projects and download reports, no editing
+}
+
+/// Which team a person works in. Information only; access comes from Role.
+enum Team {
+  DESIGN
+  SALES
+  PRODUCTION
+  OTHER
+}
+
+enum MemberStatus {
+  ACTIVE
+  SUSPENDED
+}
+
+/// Someone allowed to use RAMA. Added by a Super Admin before their first sign-in.
+model Member {
+  id           String       @id @default(cuid())
+  /// Lowercase company email; matched against the Google account at sign-in.
+  email        String       @unique
+  name         String       @default("")
+  role         Role         @default(ESTIMATOR)
+  team         Team         @default(OTHER)
+  status       MemberStatus @default(ACTIVE)
+  lastSignInAt DateTime?
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+  addedById    String?
+  addedBy      Member?      @relation("AddedBy", fields: [addedById], references: [id], onDelete: SetNull)
+  added        Member[]     @relation("AddedBy")
+
+  projectsCreated Project[]  @relation("ProjectCreatedBy")
+  projectsUpdated Project[]  @relation("ProjectUpdatedBy")
+  activity        Activity[]
+}
+
+model Project {
+  id          String    @id @default(cuid())
+  name        String
+  location    String    @default("")
+  /// Floors, rooms, walls and the colour/fabric masters (lib/project-schema.ts), in the desktop app's file format.
+  doc         Json
+  /// Counts saves; a save based on an older version is refused, so two people can't overwrite each other.
+  version     Int       @default(1)
+  wallCount   Int       @default(0)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  /// Set when deleted. Kept for a while so a mistake can be undone from the database.
+  deletedAt   DateTime?
+  createdById String
+  createdBy   Member    @relation("ProjectCreatedBy", fields: [createdById], references: [id])
+  updatedById String
+  updatedBy   Member    @relation("ProjectUpdatedBy", fields: [updatedById], references: [id])
+  activity    Activity[]
+
+  @@index([deletedAt, updatedAt])
+}
+
+/// Audit trail: sign-ins, access changes, project changes and exports.
+model Activity {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+  /// e.g. "auth.sign_in", "member.suspended", "project.saved", "project.exported"
+  action    String
+  /// One readable line, e.g. "Suspended access for Priya Nair".
+  summary   String
+  actorId   String?
+  actor     Member?  @relation(fields: [actorId], references: [id], onDelete: SetNull)
+  projectId String?
+  project   Project? @relation(fields: [projectId], references: [id], onDelete: SetNull)
+
+  @@index([createdAt])
+  @@index([projectId, createdAt])
+}

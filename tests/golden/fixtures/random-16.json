@@ -1,0 +1,518 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 4380,
+      "height": 3742,
+      "panel_type": "Print Panel",
+      "color": "Neon",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 805,
+          "height": 1300,
+          "left": 2370,
+          "bottom": 25
+        },
+        {
+          "name": "Opening 2",
+          "width": 2075,
+          "height": 153,
+          "left": 0,
+          "bottom": 1945
+        },
+        {
+          "name": "Opening 3",
+          "width": 1960,
+          "height": 420,
+          "left": 0,
+          "bottom": 2896
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Neon"
+    },
+    {
+      "reference": "W2",
+      "width": 8524,
+      "height": 5776,
+      "panel_type": "Fabric Panel",
+      "color": "Neon",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 481,
+          "height": 2318,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 565,
+          "height": 297,
+          "left": 7200,
+          "bottom": 5229
+        },
+        {
+          "name": "Opening 3",
+          "width": 1690,
+          "height": 1767,
+          "left": 316,
+          "bottom": 3619
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 300",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Neon"
+    },
+    {
+      "reference": "W3",
+      "width": 1842,
+      "height": 2068,
+      "panel_type": "Sculpt Panel",
+      "color": "Olive",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 988,
+          "height": 389,
+          "left": 0,
+          "bottom": 268
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Olive"
+    },
+    {
+      "reference": "W4",
+      "width": 10934,
+      "height": 3794,
+      "panel_type": "Plain Panel",
+      "color": "Neon",
+      "sheet_width": 899,
+      "sheet_height": 1847,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Neon"
+    },
+    {
+      "reference": "W5",
+      "width": 9808,
+      "height": 3920,
+      "panel_type": "Plain Panel",
+      "color": "Tan",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1383,
+          "height": 338,
+          "left": 7575,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 2277,
+          "height": 802,
+          "left": 0,
+          "bottom": 1648
+        },
+        {
+          "name": "Opening 3",
+          "width": 933,
+          "height": 327,
+          "left": 4411,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 300",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Tan"
+    },
+    {
+      "reference": "W6",
+      "width": 13228,
+      "height": 4483,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2070,
+          "height": 1530,
+          "left": 7200,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 300",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W7",
+      "width": 2695,
+      "height": 611,
+      "panel_type": "Plain Panel",
+      "color": "Tan",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Tan"
+    },
+    {
+      "reference": "W8",
+      "width": 7712,
+      "height": 945,
+      "panel_type": "Cara Brick",
+      "color": "Tan",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Tan"
+    },
+    {
+      "reference": "W9",
+      "width": 6867,
+      "height": 2421,
+      "panel_type": "Sculpt Panel",
+      "color": "Tan",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1906,
+          "height": 1632,
+          "left": 3547,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 100,
+          "height": 786,
+          "left": 1597,
+          "bottom": 602
+        },
+        {
+          "name": "Opening 3",
+          "width": 1787,
+          "height": 207,
+          "left": 960,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Tan"
+    },
+    {
+      "reference": "W10",
+      "width": 4785,
+      "height": 4911,
+      "panel_type": "Cara Meraki",
+      "color": "Tan",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 274,
+          "height": 1319,
+          "left": 2483,
+          "bottom": 1819
+        },
+        {
+          "name": "Opening 2",
+          "width": 570,
+          "height": 1470,
+          "left": 2400,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 300",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Tan"
+    },
+    {
+      "reference": "W11",
+      "width": 13237,
+      "height": 3730,
+      "panel_type": "Cara Brick",
+      "color": "Olive",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 542,
+          "height": 1194,
+          "left": 12525,
+          "bottom": 695
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Olive"
+    },
+    {
+      "reference": "W12",
+      "width": 796,
+      "height": 4665,
+      "panel_type": "Cara Ribbed",
+      "color": "Tan",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 375,
+          "height": 899,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 167,
+          "height": 1139,
+          "left": 429,
+          "bottom": 1718
+        },
+        {
+          "name": "Opening 3",
+          "width": 461,
+          "height": 399,
+          "left": 14,
+          "bottom": 1180
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 300",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Tan"
+    },
+    {
+      "reference": "W13",
+      "width": 12962,
+      "height": 2964,
+      "panel_type": "Fabric Panel",
+      "color": "Olive",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "B | Elton | Midnight",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Olive"
+    },
+    {
+      "reference": "W14",
+      "width": 6815,
+      "height": 4479,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 464,
+          "height": 2265,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 796,
+          "height": 1177,
+          "left": 1795,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Elton | Midnight",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W15",
+      "width": 4144,
+      "height": 2686,
+      "panel_type": "Print Panel",
+      "color": "Neon",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Neon"
+    }
+  ],
+  "fabric_master": {
+    "A | Quartz | 300": 1400,
+    "B | Elton | Midnight": 3000
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "series": "Project Series",
+      "colorline_name": "Olive"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Project Series",
+      "colorline_name": "Neon"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Standard Series",
+      "colorline_name": "Tan"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "B | Elton | Midnight",
+      "drawing_code": "F-01",
+      "project_color": "Graphite",
+      "senses_color": "Elton"
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 3172,
+      "height": 4328,
+      "panel_type": "Print Panel",
+      "color": "Navy",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Navy"
+    },
+    {
+      "reference": "W2",
+      "width": 6992,
+      "height": 3346,
+      "panel_type": "Cara Fusion",
+      "color": "Terracota",
+      "sheet_width": 906,
+      "sheet_height": 1649,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1993,
+          "height": 2179,
+          "left": 3600,
+          "bottom": 173
+        },
+        {
+          "name": "Opening 2",
+          "width": 786,
+          "height": 827,
+          "left": 0,
+          "bottom": 1776
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "reference": "W3",
+      "width": 1543,
+      "height": 1110,
+      "panel_type": "Print Panel",
+      "color": "Terracota",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 402,
+          "height": 891,
+          "left": 371,
+          "bottom": 163
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "reference": "W4",
+      "width": 5046,
+      "height": 579,
+      "panel_type": "Plain Panel",
+      "color": "C SW 01",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1784,
+          "height": 292,
+          "left": 762,
+          "bottom": 102
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C SW 01"
+    },
+    {
+      "reference": "W5",
+      "width": 5237,
+      "height": 2789,
+      "panel_type": "Cara Vista",
+      "color": "Navy",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Navy"
+    },
+    {
+      "reference": "W6",
+      "width": 6087,
+      "height": 1466,
+      "panel_type": "Sculpt Panel",
+      "color": "Terracota",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1807,
+          "height": 1417,
+          "left": 0,
+          "bottom": 32
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "reference": "W7",
+      "width": 10071,
+      "height": 6433,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 703",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W8",
+      "width": 8851,
+      "height": 5014,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "Gradients | Gradients | MC 05",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W9",
+      "width": 6543,
+      "height": 1190,
+      "panel_type": "Plain Panel",
+      "color": "Navy",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1798,
+          "height": 108,
+          "left": 217,
+          "bottom": 360
+        },
+        {
+          "name": "Opening 2",
+          "width": 155,
+          "height": 968,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 1495,
+          "height": 902,
+          "left": 4147,
+          "bottom": 4
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Navy"
+    },
+    {
+      "reference": "W10",
+      "width": 12146,
+      "height": 5205,
+      "panel_type": "Plain Panel",
+      "color": "Terracota",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 970,
+          "height": 1489,
+          "left": 0,
+          "bottom": 2182
+        },
+        {
+          "name": "Opening 2",
+          "width": 1797,
+          "height": 1447,
+          "left": 1200,
+          "bottom": 1537
+        },
+        {
+          "name": "Opening 3",
+          "width": 1860,
+          "height": 1159,
+          "left": 9162,
+          "bottom": 1252
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "reference": "W11",
+      "width": 13432,
+      "height": 4952,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "Gradients | Gradients | MC 05",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W12",
+      "width": 5888,
+      "height": 1185,
+      "panel_type": "Fabric Panel",
+      "color": "Navy",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1002,
+          "height": 213,
+          "left": 0,
+          "bottom": 190
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 703",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Navy"
+    },
+    {
+      "reference": "W13",
+      "width": 2384,
+      "height": 6187,
+      "panel_type": "Sculpt Panel",
+      "color": "Navy",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 271,
+          "height": 1072,
+          "left": 87,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1756,
+          "height": 1632,
+          "left": 0,
+          "bottom": 2435
+        },
+        {
+          "name": "Opening 3",
+          "width": 566,
+          "height": 758,
+          "left": 987,
+          "bottom": 5055
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Navy"
+    }
+  ],
+  "fabric_master": {
+    "Gradients | Gradients | MC 05": 3000,
+    "A+ | Soho | 703": 1800
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Colorline Gradients",
+      "colorline_name": "C SW 01"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Navy"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "Gradients | Gradients | MC 05",
+      "drawing_code": "F-01",
+      "project_color": "Client Blue",
+      "senses_color": "Gradients"
+    },
+    {
+      "fabric_name": "A+ | Soho | 703",
+      "drawing_code": "F-02",
+      "project_color": "Client Blue",
+      "senses_color": "Soho"
+    }
+  ]
+}

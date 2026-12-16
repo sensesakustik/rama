@@ -1,0 +1,562 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 12585,
+      "height": 463,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1769,
+          "height": 342,
+          "left": 1863,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1645,
+          "height": 155,
+          "left": 10827,
+          "bottom": 120
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Midnight | 503",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W2",
+      "width": 8156,
+      "height": 6049,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "E | Midnight | 503",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W3",
+      "width": 2361,
+      "height": 1596,
+      "panel_type": "Sculpt Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2126,
+          "height": 1131,
+          "left": 0,
+          "bottom": 182
+        },
+        {
+          "name": "Opening 3",
+          "width": 1372,
+          "height": 122,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 12536,
+      "height": 6172,
+      "panel_type": "Sculpt Panel",
+      "color": "Sea",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1886,
+          "height": 304,
+          "left": 6000,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 2099,
+          "height": 1390,
+          "left": 0,
+          "bottom": 3251
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Midnight | 503",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sea"
+    },
+    {
+      "reference": "W5",
+      "width": 3246,
+      "height": 1216,
+      "panel_type": "Plain Panel",
+      "color": "Ivory",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 10268,
+      "height": 1420,
+      "panel_type": "Print Panel",
+      "color": "Sea",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 762,
+          "height": 1237,
+          "left": 3931,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sea"
+    },
+    {
+      "reference": "W7",
+      "width": 10977,
+      "height": 2238,
+      "panel_type": "Plain Panel",
+      "color": "Sea",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1556,
+          "height": 1371,
+          "left": 1941,
+          "bottom": 694
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sea"
+    },
+    {
+      "reference": "W8",
+      "width": 6253,
+      "height": 6077,
+      "panel_type": "Print Panel",
+      "color": "Sea",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sea"
+    },
+    {
+      "reference": "W9",
+      "width": 4219,
+      "height": 5472,
+      "panel_type": "Plain Panel",
+      "color": "Ivory",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 748,
+          "height": 2109,
+          "left": 3016,
+          "bottom": 2575
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W10",
+      "width": 7502,
+      "height": 4585,
+      "panel_type": "Sculpt Panel",
+      "color": "Sea",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2190,
+          "height": 801,
+          "left": 2400,
+          "bottom": 1634
+        },
+        {
+          "name": "Opening 2",
+          "width": 2370,
+          "height": 848,
+          "left": 1304,
+          "bottom": 3245
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sea"
+    },
+    {
+      "reference": "W11",
+      "width": 7331,
+      "height": 2634,
+      "panel_type": "Sculpt Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 358,
+          "height": 1297,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 2088,
+          "height": 1421,
+          "left": 1946,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 486,
+          "height": 1916,
+          "left": 4800,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W12",
+      "width": 604,
+      "height": 3187,
+      "panel_type": "Plain Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 317,
+          "height": 553,
+          "left": 240,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 468,
+          "height": 845,
+          "left": 0,
+          "bottom": 2296
+        },
+        {
+          "name": "Opening 3",
+          "width": 569,
+          "height": 152,
+          "left": 0,
+          "bottom": 653
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W13",
+      "width": 1374,
+      "height": 3451,
+      "panel_type": "Print Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 579,
+          "height": 1368,
+          "left": 592,
+          "bottom": 84
+        },
+        {
+          "name": "Opening 2",
+          "width": 233,
+          "height": 2333,
+          "left": 107,
+          "bottom": 107
+        },
+        {
+          "name": "Opening 3",
+          "width": 753,
+          "height": 662,
+          "left": 255,
+          "bottom": 2714
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W14",
+      "width": 10434,
+      "height": 3734,
+      "panel_type": "Cara Brick",
+      "color": "Sea",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 707,
+          "height": 2148,
+          "left": 0,
+          "bottom": 728
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sea"
+    },
+    {
+      "reference": "W15",
+      "width": 2767,
+      "height": 469,
+      "panel_type": "Print Panel",
+      "color": "Sea",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1309,
+          "height": 383,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 274,
+          "height": 365,
+          "left": 2474,
+          "bottom": 56
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sea"
+    },
+    {
+      "reference": "W16",
+      "width": 6109,
+      "height": 4045,
+      "panel_type": "Plain Panel",
+      "color": "Sea",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2336,
+          "height": 1409,
+          "left": 0,
+          "bottom": 2339
+        },
+        {
+          "name": "Opening 2",
+          "width": 1277,
+          "height": 1503,
+          "left": 4136,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 1315,
+          "height": 1760,
+          "left": 4248,
+          "bottom": 2011
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Sea"
+    }
+  ],
+  "fabric_master": {
+    "E | Midnight | 503": 1450
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Project Series",
+      "colorline_name": "Sea"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "E | Midnight | 503",
+      "drawing_code": "F-01",
+      "project_color": "Ivory",
+      "senses_color": "Midnight"
+    }
+  ]
+}

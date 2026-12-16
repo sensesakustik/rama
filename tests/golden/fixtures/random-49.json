@@ -1,0 +1,281 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 10022,
+      "height": 2642,
+      "panel_type": "Plain Panel",
+      "color": "Cobalt",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Cobalt"
+    },
+    {
+      "reference": "W2",
+      "width": 10887,
+      "height": 3565,
+      "panel_type": "Print Panel",
+      "color": "Cobalt",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 944,
+          "height": 368,
+          "left": 3600,
+          "bottom": 2440
+        },
+        {
+          "name": "Opening 2",
+          "width": 2344,
+          "height": 191,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Cobalt"
+    },
+    {
+      "reference": "W3",
+      "width": 7940,
+      "height": 1880,
+      "panel_type": "Plain Panel",
+      "color": "Cobalt",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1498,
+          "height": 313,
+          "left": 0,
+          "bottom": 934
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Cobalt"
+    },
+    {
+      "reference": "W4",
+      "width": 11105,
+      "height": 1763,
+      "panel_type": "Plain Panel",
+      "color": "Cobalt",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1855,
+          "height": 266,
+          "left": 5898,
+          "bottom": 1379
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Cobalt"
+    },
+    {
+      "reference": "W5",
+      "width": 6324,
+      "height": 5311,
+      "panel_type": "Cara Vista",
+      "color": "Cobalt",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1383,
+          "height": 1835,
+          "left": 3600,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1419,
+          "height": 418,
+          "left": 3992,
+          "bottom": 4584
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Cobalt"
+    },
+    {
+      "reference": "W6",
+      "width": 7979,
+      "height": 5151,
+      "panel_type": "Plain Panel",
+      "color": "Cobalt",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Cobalt"
+    },
+    {
+      "reference": "W7",
+      "width": 2038,
+      "height": 3806,
+      "panel_type": "Plain Panel",
+      "color": "Cobalt",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 978,
+          "height": 919,
+          "left": 1044,
+          "bottom": 783
+        },
+        {
+          "name": "Opening 2",
+          "width": 369,
+          "height": 1481,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Cobalt"
+    },
+    {
+      "reference": "W8",
+      "width": 11706,
+      "height": 1918,
+      "panel_type": "Fabric Panel",
+      "color": "Cobalt",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1299,
+          "height": 1011,
+          "left": 1043,
+          "bottom": 466
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Cobalt"
+    },
+    {
+      "reference": "W9",
+      "width": 11818,
+      "height": 1603,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 607,
+          "height": 1288,
+          "left": 3042,
+          "bottom": 107
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {},
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Standard Series",
+      "colorline_name": "Cobalt"
+    }
+  ],
+  "fabric_color_mappings": []
+}

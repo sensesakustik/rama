@@ -1,0 +1,290 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 649,
+      "height": 2458,
+      "panel_type": "Plain Panel",
+      "color": "C OM 02",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 375,
+          "height": 1463,
+          "left": 204,
+          "bottom": 263
+        },
+        {
+          "name": "Opening 2",
+          "width": 298,
+          "height": 269,
+          "left": 0,
+          "bottom": 1934
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C OM 02"
+    },
+    {
+      "reference": "W2",
+      "width": 12296,
+      "height": 2204,
+      "panel_type": "Plain Panel",
+      "color": "Burgundy",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 385,
+          "height": 1723,
+          "left": 3600,
+          "bottom": 380
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Burgundy"
+    },
+    {
+      "reference": "W3",
+      "width": 2512,
+      "height": 2765,
+      "panel_type": "Sculpt Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2039,
+          "height": 304,
+          "left": 0,
+          "bottom": 2074
+        },
+        {
+          "name": "Opening 2",
+          "width": 2254,
+          "height": 2012,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 1830,
+          "height": 136,
+          "left": 0,
+          "bottom": 2393
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 8548,
+      "height": 3910,
+      "panel_type": "Print Panel",
+      "color": "C OM 02",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1303,
+          "height": 1654,
+          "left": 1648,
+          "bottom": 1300
+        },
+        {
+          "name": "Opening 2",
+          "width": 1349,
+          "height": 252,
+          "left": 6658,
+          "bottom": 358
+        },
+        {
+          "name": "Opening 3",
+          "width": 881,
+          "height": 1566,
+          "left": 6000,
+          "bottom": 913
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C OM 02"
+    },
+    {
+      "reference": "W5",
+      "width": 1779,
+      "height": 5582,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 952,
+          "height": 600,
+          "left": 0,
+          "bottom": 2044
+        },
+        {
+          "name": "Opening 2",
+          "width": 417,
+          "height": 830,
+          "left": 0,
+          "bottom": 3820
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 201",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 8812,
+      "height": 1979,
+      "panel_type": "Cara Opera",
+      "color": "Burgundy",
+      "sheet_width": 999,
+      "sheet_height": 1966,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 206,
+          "height": 1052,
+          "left": 2400,
+          "bottom": 859
+        },
+        {
+          "name": "Opening 2",
+          "width": 1757,
+          "height": 1192,
+          "left": 3390,
+          "bottom": 651
+        },
+        {
+          "name": "Opening 3",
+          "width": 922,
+          "height": 1468,
+          "left": 6677,
+          "bottom": 53
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 201",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Burgundy"
+    }
+  ],
+  "fabric_master": {
+    "D | Carrara | CR-510 - Buck": 1450,
+    "A+ | Soho | 201": 1500,
+    "A+ | Omega | 349": 3000
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Beton"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Project Series",
+      "colorline_name": "Burgundy"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-05",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "series": "Colorline Gradients",
+      "colorline_name": "C OM 02"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "D | Carrara | CR-510 - Buck",
+      "drawing_code": "F-01",
+      "project_color": "Graphite",
+      "senses_color": "Carrara"
+    },
+    {
+      "fabric_name": "A+ | Soho | 201",
+      "drawing_code": "F-02",
+      "project_color": "Walnut",
+      "senses_color": "Soho"
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 6062,
+      "height": 862,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1021,
+          "height": 124,
+          "left": 2400,
+          "bottom": 22
+        },
+        {
+          "name": "Opening 2",
+          "width": 992,
+          "height": 853,
+          "left": 1200,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Buckley | Sunrise",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W2",
+      "width": 7338,
+      "height": 3978,
+      "panel_type": "Plain Panel",
+      "color": "C BP 03",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W3",
+      "width": 2596,
+      "height": 825,
+      "panel_type": "Plain Panel",
+      "color": "Aura",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1281,
+          "height": 585,
+          "left": 0,
+          "bottom": 139
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Aura"
+    },
+    {
+      "reference": "W4",
+      "width": 9267,
+      "height": 3475,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 5124,
+      "height": 6178,
+      "panel_type": "Plain Panel",
+      "color": "C BP 03",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W6",
+      "width": 2712,
+      "height": 4534,
+      "panel_type": "Print Panel",
+      "color": "C BP 03",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "B | Buckley | Sunrise",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W7",
+      "width": 12483,
+      "height": 5314,
+      "panel_type": "Plain Panel",
+      "color": "Aura",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1161,
+          "height": 1770,
+          "left": 5588,
+          "bottom": 3044
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Aura"
+    },
+    {
+      "reference": "W8",
+      "width": 7804,
+      "height": 4005,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W9",
+      "width": 6430,
+      "height": 6218,
+      "panel_type": "Fabric Panel",
+      "color": "C BP 03",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1644,
+          "height": 1261,
+          "left": 3672,
+          "bottom": 1833
+        },
+        {
+          "name": "Opening 2",
+          "width": 2169,
+          "height": 1675,
+          "left": 2942,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 607",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W10",
+      "width": 13341,
+      "height": 3699,
+      "panel_type": "Print Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 607",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W11",
+      "width": 10468,
+      "height": 6494,
+      "panel_type": "Cara Fika",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1491,
+          "height": 964,
+          "left": 0,
+          "bottom": 3989
+        },
+        {
+          "name": "Opening 2",
+          "width": 791,
+          "height": 2398,
+          "left": 4800,
+          "bottom": 2151
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W12",
+      "width": 10491,
+      "height": 1939,
+      "panel_type": "Cara Meraki",
+      "color": "C BP 03",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 995,
+          "height": 697,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W13",
+      "width": 1949,
+      "height": 2579,
+      "panel_type": "Cara Brick",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1641,
+          "height": 124,
+          "left": 0,
+          "bottom": 2353
+        },
+        {
+          "name": "Opening 2",
+          "width": 1489,
+          "height": 1690,
+          "left": 182,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 607",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W14",
+      "width": 6326,
+      "height": 2912,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1755,
+          "height": 2245,
+          "left": 3414,
+          "bottom": 384
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W15",
+      "width": 10919,
+      "height": 3170,
+      "panel_type": "Print Panel",
+      "color": "C BP 03",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1516,
+          "height": 1371,
+          "left": 925,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 610,
+          "height": 1550,
+          "left": 0,
+          "bottom": 346
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W16",
+      "width": 7389,
+      "height": 5860,
+      "panel_type": "Plain Panel",
+      "color": "C BP 03",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1953,
+          "height": 723,
+          "left": 794,
+          "bottom": 31
+        },
+        {
+          "name": "Opening 2",
+          "width": 1785,
+          "height": 457,
+          "left": 0,
+          "bottom": 3422
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "reference": "W17",
+      "width": 13817,
+      "height": 2026,
+      "panel_type": "Cara Opera",
+      "color": "Sand",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1854,
+          "height": 1078,
+          "left": 10601,
+          "bottom": 930
+        },
+        {
+          "name": "Opening 2",
+          "width": 1793,
+          "height": 814,
+          "left": 3173,
+          "bottom": 1141
+        },
+        {
+          "name": "Opening 3",
+          "width": 512,
+          "height": 1106,
+          "left": 6889,
+          "bottom": 307
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {
+    "A+ | Soho | 607": 1500,
+    "Gradients | Gradients | BP 01": 1800,
+    "B | Buckley | Sunrise": 3000
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "9",
+      "project_color": "Sand",
+      "series": "Colorline Gradients",
+      "colorline_name": "C BP 03"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-05",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Aura"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "B | Buckley | Sunrise",
+      "drawing_code": "F-01",
+      "project_color": "Mist",
+      "senses_color": "Buckley"
+    }
+  ]
+}

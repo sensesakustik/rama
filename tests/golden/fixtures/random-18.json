@@ -1,0 +1,232 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 3690,
+      "height": 6167,
+      "panel_type": "Sculpt Panel",
+      "color": "C EM 01",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C EM 01"
+    },
+    {
+      "reference": "W2",
+      "width": 9191,
+      "height": 1240,
+      "panel_type": "Print Panel",
+      "color": "Gold",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 756,
+          "height": 488,
+          "left": 0,
+          "bottom": 416
+        },
+        {
+          "name": "Opening 2",
+          "width": 2257,
+          "height": 112,
+          "left": 6332,
+          "bottom": 178
+        },
+        {
+          "name": "Opening 3",
+          "width": 842,
+          "height": 889,
+          "left": 6819,
+          "bottom": 348
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Gold"
+    },
+    {
+      "reference": "W3",
+      "width": 9510,
+      "height": 3770,
+      "panel_type": "Plain Panel",
+      "color": "C EM 01",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1979,
+          "height": 2346,
+          "left": 71,
+          "bottom": 864
+        },
+        {
+          "name": "Opening 2",
+          "width": 1192,
+          "height": 1523,
+          "left": 6497,
+          "bottom": 1670
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Brooklyn | Onyx",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C EM 01"
+    },
+    {
+      "reference": "W4",
+      "width": 6740,
+      "height": 2540,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "B | Elton | Agave",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 1614,
+      "height": 1177,
+      "panel_type": "Sculpt Panel",
+      "color": "C EM 01",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1054,
+          "height": 280,
+          "left": 224,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1579,
+          "height": 291,
+          "left": 23,
+          "bottom": 502
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C EM 01"
+    },
+    {
+      "reference": "W6",
+      "width": 10911,
+      "height": 1969,
+      "panel_type": "Plain Panel",
+      "color": "C EM 01",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 152,
+          "height": 674,
+          "left": 4037,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1042,
+          "height": 1568,
+          "left": 0,
+          "bottom": 217
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C EM 01"
+    }
+  ],
+  "fabric_master": {
+    "B | Elton | Agave": 1450,
+    "E | Arik | 615": 1400,
+    "B | Brooklyn | Onyx": 1450
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Project Series",
+      "colorline_name": "Gold"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "series": "Colorline Gradients",
+      "colorline_name": "C EM 01"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "B | Elton | Agave",
+      "drawing_code": "F-01",
+      "project_color": "Mist",
+      "senses_color": "Elton"
+    },
+    {
+      "fabric_name": "E | Arik | 615",
+      "drawing_code": "F-02",
+      "project_color": "Mist",
+      "senses_color": "Arik"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 6310,
+      "height": 5847,
+      "panel_type": "Plain Panel",
+      "color": "Mid Grey",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Mid Grey"
+    },
+    {
+      "reference": "W2",
+      "width": 11626,
+      "height": 2004,
+      "panel_type": "Cara",
+      "color": "Mid Grey",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Mid Grey"
+    },
+    {
+      "reference": "W3",
+      "width": 13473,
+      "height": 3085,
+      "panel_type": "Plain Panel",
+      "color": "Gold",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1988,
+          "height": 1308,
+          "left": 3537,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Gold"
+    },
+    {
+      "reference": "W4",
+      "width": 9837,
+      "height": 3136,
+      "panel_type": "Sculpt Panel",
+      "color": "Gold",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Gold"
+    },
+    {
+      "reference": "W5",
+      "width": 7193,
+      "height": 3297,
+      "panel_type": "Plain Panel",
+      "color": "Mid Grey",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1990,
+          "height": 1128,
+          "left": 4876,
+          "bottom": 1142
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A+ | Manhattan | 904",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Mid Grey"
+    },
+    {
+      "reference": "W6",
+      "width": 3448,
+      "height": 5153,
+      "panel_type": "Plain Panel",
+      "color": "Mid Grey",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Mid Grey"
+    },
+    {
+      "reference": "W7",
+      "width": 3075,
+      "height": 3801,
+      "panel_type": "Fabric Panel",
+      "color": "Mid Grey",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A | Shetland | 807",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Mid Grey"
+    },
+    {
+      "reference": "W8",
+      "width": 5652,
+      "height": 930,
+      "panel_type": "Sculpt Panel",
+      "color": "Gold",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Gold"
+    },
+    {
+      "reference": "W9",
+      "width": 9655,
+      "height": 2243,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1619,
+          "height": 267,
+          "left": 0,
+          "bottom": 794
+        },
+        {
+          "name": "Opening 2",
+          "width": 151,
+          "height": 570,
+          "left": 0,
+          "bottom": 1305
+        },
+        {
+          "name": "Opening 3",
+          "width": 2356,
+          "height": 250,
+          "left": 1867,
+          "bottom": 1558
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Shetland | 607",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {
+    "A | Shetland | 807": 1800,
+    "A | Shetland | 607": 3000,
+    "A+ | Manhattan | 904": 3000
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "series": "Project Series",
+      "colorline_name": "Mid Grey"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Gold"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "A | Shetland | 607",
+      "drawing_code": "F-01",
+      "project_color": "Ivory",
+      "senses_color": "Shetland"
+    },
+    {
+      "fabric_name": "A+ | Manhattan | 904",
+      "drawing_code": "F-02",
+      "project_color": "Sand",
+      "senses_color": "Manhattan"
+    }
+  ]
+}

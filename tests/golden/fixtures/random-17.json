@@ -1,0 +1,338 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 10638,
+      "height": 5214,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W2",
+      "width": 6291,
+      "height": 5051,
+      "panel_type": "Sculpt Panel",
+      "color": "C FC 04",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 105",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 04"
+    },
+    {
+      "reference": "W3",
+      "width": 13726,
+      "height": 4851,
+      "panel_type": "Cara Tribe",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1406,
+          "height": 799,
+          "left": 1541,
+          "bottom": 2368
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 7912,
+      "height": 5486,
+      "panel_type": "Print Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2086,
+          "height": 184,
+          "left": 4621,
+          "bottom": 1133
+        },
+        {
+          "name": "Opening 2",
+          "width": 1703,
+          "height": 850,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 1090,
+          "height": 1021,
+          "left": 2172,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 1418,
+      "height": 4063,
+      "panel_type": "Sculpt Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 9629,
+      "height": 1685,
+      "panel_type": "Print Panel",
+      "color": "Graphite",
+      "sheet_width": 969,
+      "sheet_height": 1546,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W7",
+      "width": 8723,
+      "height": 386,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2367,
+          "height": 191,
+          "left": 3681,
+          "bottom": 35
+        },
+        {
+          "name": "Opening 2",
+          "width": 1954,
+          "height": 106,
+          "left": 0,
+          "bottom": 4
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 105",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W8",
+      "width": 601,
+      "height": 1224,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W9",
+      "width": 13158,
+      "height": 1305,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "Felt 2.5 | Felt 2.5 | F 204",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W10",
+      "width": 6794,
+      "height": 361,
+      "panel_type": "Sculpt Panel",
+      "color": "Mid Grey",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Project Series",
+      "colorline_name": "Mid Grey"
+    },
+    {
+      "reference": "W11",
+      "width": 8251,
+      "height": 2620,
+      "panel_type": "Cara Fusion",
+      "color": "C FC 04",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 920,
+          "height": 2077,
+          "left": 0,
+          "bottom": 516
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "Felt 2.5 | Felt 2.5 | F 204",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 04"
+    }
+  ],
+  "fabric_master": {
+    "A | Quartz | 105": 1450,
+    "Felt 2.5 | Felt 2.5 | F 204": 1450,
+    "A+ | Soho | 201": 3000
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Project Series",
+      "colorline_name": "Mid Grey"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Colorline Gradients",
+      "colorline_name": "C FC 04"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-05",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "Felt 2.5 | Felt 2.5 | F 204",
+      "drawing_code": "F-01",
+      "project_color": "Mist",
+      "senses_color": "Felt 2.5"
+    }
+  ]
+}

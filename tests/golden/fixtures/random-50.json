@@ -1,0 +1,632 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 13156,
+      "height": 5957,
+      "panel_type": "Print Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1879,
+          "height": 533,
+          "left": 2400,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W2",
+      "width": 10397,
+      "height": 4754,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1330,
+          "height": 481,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1783,
+          "height": 2036,
+          "left": 2400,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W3",
+      "width": 8806,
+      "height": 3750,
+      "panel_type": "Print Panel",
+      "color": "Moss",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 596,
+          "height": 1584,
+          "left": 0,
+          "bottom": 1816
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Moss"
+    },
+    {
+      "reference": "W4",
+      "width": 7191,
+      "height": 1908,
+      "panel_type": "Fabric Panel",
+      "color": "Graphite",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "B | Elton | Talc",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 4098,
+      "height": 5044,
+      "panel_type": "Cara",
+      "color": "Graphite",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1524,
+          "height": 2311,
+          "left": 0,
+          "bottom": 2140
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 4812,
+      "height": 1332,
+      "panel_type": "Cara Opera",
+      "color": "Army",
+      "sheet_width": 722,
+      "sheet_height": 2154,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 602,
+          "height": 303,
+          "left": 0,
+          "bottom": 615
+        },
+        {
+          "name": "Opening 2",
+          "width": 1112,
+          "height": 200,
+          "left": 0,
+          "bottom": 235
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Army"
+    },
+    {
+      "reference": "W7",
+      "width": 11070,
+      "height": 3872,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 897,
+      "sheet_height": 2200,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 581,
+          "height": 744,
+          "left": 4800,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W8",
+      "width": 3692,
+      "height": 613,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W9",
+      "width": 10264,
+      "height": 769,
+      "panel_type": "Cara Meraki",
+      "color": "Army",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Army"
+    },
+    {
+      "reference": "W10",
+      "width": 7705,
+      "height": 2318,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W11",
+      "width": 5053,
+      "height": 4637,
+      "panel_type": "Fabric Panel",
+      "color": "Moss",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 661,
+          "height": 254,
+          "left": 4338,
+          "bottom": 3145
+        },
+        {
+          "name": "Opening 2",
+          "width": 1486,
+          "height": 1373,
+          "left": 1413,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Elton | Talc",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Moss"
+    },
+    {
+      "reference": "W12",
+      "width": 7160,
+      "height": 2025,
+      "panel_type": "Plain Panel",
+      "color": "Army",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1459,
+          "height": 164,
+          "left": 0,
+          "bottom": 502
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Army"
+    },
+    {
+      "reference": "W13",
+      "width": 8785,
+      "height": 5849,
+      "panel_type": "Print Panel",
+      "color": "Moss",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 897,
+          "height": 834,
+          "left": 3511,
+          "bottom": 3770
+        },
+        {
+          "name": "Opening 2",
+          "width": 1632,
+          "height": 1847,
+          "left": 4800,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 2307,
+          "height": 1528,
+          "left": 5193,
+          "bottom": 3737
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Moss"
+    },
+    {
+      "reference": "W14",
+      "width": 650,
+      "height": 2833,
+      "panel_type": "Plain Panel",
+      "color": "Army",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 477,
+          "height": 1603,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 504,
+          "height": 1114,
+          "left": 73,
+          "bottom": 1613
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Army"
+    },
+    {
+      "reference": "W15",
+      "width": 8955,
+      "height": 4008,
+      "panel_type": "Cara Leaf",
+      "color": "Moss",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Moss"
+    },
+    {
+      "reference": "W16",
+      "width": 4610,
+      "height": 3886,
+      "panel_type": "Sculpt Panel",
+      "color": "Moss",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Moss"
+    },
+    {
+      "reference": "W17",
+      "width": 9067,
+      "height": 3033,
+      "panel_type": "Plain Panel",
+      "color": "Moss",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A | Tweed | 400",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Moss"
+    },
+    {
+      "reference": "W18",
+      "width": 12948,
+      "height": 3756,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W19",
+      "width": 7195,
+      "height": 5887,
+      "panel_type": "Plain Panel",
+      "color": "Army",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1015,
+          "height": 2056,
+          "left": 0,
+          "bottom": 2869
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Army"
+    },
+    {
+      "reference": "W20",
+      "width": 6188,
+      "height": 5530,
+      "panel_type": "Sculpt Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1252,
+          "height": 718,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1362,
+          "height": 1267,
+          "left": 0,
+          "bottom": 1231
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W21",
+      "width": 13195,
+      "height": 4525,
+      "panel_type": "Arcstick B",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A | Tweed | 400",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {
+    "B | Elton | Talc": 1450,
+    "A | Tweed | 400": 3000
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "25",
+      "project_color": "Graphite",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Army"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Moss"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "B | Elton | Talc",
+      "drawing_code": "F-01",
+      "project_color": "Sand",
+      "senses_color": "Elton"
+    }
+  ]
+}

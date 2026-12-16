@@ -1,0 +1,346 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 12042,
+      "height": 537,
+      "panel_type": "Sculpt Panel",
+      "color": "Gold",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1045,
+          "height": 446,
+          "left": 3584,
+          "bottom": 53
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Gold"
+    },
+    {
+      "reference": "W2",
+      "width": 8468,
+      "height": 5791,
+      "panel_type": "Sculpt Panel",
+      "color": "Gold",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1711,
+          "height": 241,
+          "left": 1200,
+          "bottom": 3394
+        },
+        {
+          "name": "Opening 2",
+          "width": 2347,
+          "height": 1634,
+          "left": 3595,
+          "bottom": 1341
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Gold"
+    },
+    {
+      "reference": "W3",
+      "width": 10223,
+      "height": 5159,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 797,
+          "height": 790,
+          "left": 0,
+          "bottom": 1634
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 718",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 6436,
+      "height": 6366,
+      "panel_type": "Plain Panel",
+      "color": "Ruby",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Ruby"
+    },
+    {
+      "reference": "W5",
+      "width": 6939,
+      "height": 3135,
+      "panel_type": "Print Panel",
+      "color": "Gold",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Gold"
+    },
+    {
+      "reference": "W6",
+      "width": 681,
+      "height": 5814,
+      "panel_type": "Print Panel",
+      "color": "Gold",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A+ | Omega | 289",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Gold"
+    },
+    {
+      "reference": "W7",
+      "width": 2893,
+      "height": 1607,
+      "panel_type": "Fabric Panel",
+      "color": "Gold",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1306,
+          "height": 1031,
+          "left": 1438,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 614,
+          "height": 534,
+          "left": 0,
+          "bottom": 156
+        },
+        {
+          "name": "Opening 3",
+          "width": 1987,
+          "height": 451,
+          "left": 0,
+          "bottom": 1042
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 718",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Gold"
+    },
+    {
+      "reference": "W8",
+      "width": 11061,
+      "height": 3495,
+      "panel_type": "Cara Brick",
+      "color": "Ruby",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1252,
+          "height": 174,
+          "left": 2571,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Ruby"
+    },
+    {
+      "reference": "W9",
+      "width": 13874,
+      "height": 5928,
+      "panel_type": "Print Panel",
+      "color": "Ruby",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A | Shetland | 808",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Ruby"
+    },
+    {
+      "reference": "W10",
+      "width": 6181,
+      "height": 3075,
+      "panel_type": "Print Panel",
+      "color": "Ruby",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2102,
+          "height": 654,
+          "left": 0,
+          "bottom": 1313
+        },
+        {
+          "name": "Opening 2",
+          "width": 703,
+          "height": 612,
+          "left": 939,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Ruby"
+    },
+    {
+      "reference": "W11",
+      "width": 7650,
+      "height": 2570,
+      "panel_type": "Plain Panel",
+      "color": "Gold",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 718",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Project Series",
+      "colorline_name": "Gold"
+    }
+  ],
+  "fabric_master": {
+    "A | Shetland | 808": 1400,
+    "A+ | Omega | 289": 1800,
+    "E | Arno | 718": 1800
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Ruby"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Gold"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "A+ | Omega | 289",
+      "drawing_code": "F-01",
+      "project_color": "Ivory",
+      "senses_color": "Omega"
+    },
+    {
+      "fabric_name": "E | Arno | 718",
+      "drawing_code": "F-02",
+      "project_color": "Graphite",
+      "senses_color": "Arno"
+    }
+  ]
+}

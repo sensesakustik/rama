@@ -1,0 +1,385 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 1719,
+      "height": 4209,
+      "panel_type": "Fabric Panel",
+      "color": "Chrome",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1630,
+          "height": 1115,
+          "left": 0,
+          "bottom": 1787
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Felix | Goldenrod",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W2",
+      "width": 3971,
+      "height": 4260,
+      "panel_type": "Plain Panel",
+      "color": "Mint",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 278,
+          "height": 1238,
+          "left": 0,
+          "bottom": 2375
+        },
+        {
+          "name": "Opening 2",
+          "width": 1016,
+          "height": 342,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 1175,
+          "height": 365,
+          "left": 1200,
+          "bottom": 2237
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Mint"
+    },
+    {
+      "reference": "W3",
+      "width": 1342,
+      "height": 2900,
+      "panel_type": "Sculpt Panel",
+      "color": "Chrome",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 806,
+          "height": 1916,
+          "left": 280,
+          "bottom": 789
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "C | Strie | 820",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W4",
+      "width": 6907,
+      "height": 5968,
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2260,
+          "height": 562,
+          "left": 2614,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 606",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Mint"
+    },
+    {
+      "reference": "W5",
+      "width": 3749,
+      "height": 2107,
+      "panel_type": "Sculpt Panel",
+      "color": "Cobalt",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Cobalt"
+    },
+    {
+      "reference": "W6",
+      "width": 2126,
+      "height": 1078,
+      "panel_type": "Plain Panel",
+      "color": "Cobalt",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 924,
+          "height": 231,
+          "left": 331,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Cobalt"
+    },
+    {
+      "reference": "W7",
+      "width": 2069,
+      "height": 1896,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "B | Felix | Goldenrod",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W8",
+      "width": 6340,
+      "height": 3369,
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 769,
+          "height": 804,
+          "left": 3600,
+          "bottom": 1845
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W9",
+      "width": 7647,
+      "height": 1219,
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 813,
+          "height": 806,
+          "left": 0,
+          "bottom": 217
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Mint"
+    },
+    {
+      "reference": "W10",
+      "width": 5093,
+      "height": 459,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 963,
+          "height": 440,
+          "left": 2656,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1297,
+          "height": 186,
+          "left": 0,
+          "bottom": 174
+        },
+        {
+          "name": "Opening 3",
+          "width": 468,
+          "height": 157,
+          "left": 1797,
+          "bottom": 285
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "B | Felix | Goldenrod",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W11",
+      "width": 3553,
+      "height": 1083,
+      "panel_type": "Plain Panel",
+      "color": "Mint",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1507,
+          "height": 187,
+          "left": 1267,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 905,
+          "height": 297,
+          "left": 2329,
+          "bottom": 343
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Mint"
+    }
+  ],
+  "fabric_master": {
+    "B | Felix | Goldenrod": 1500,
+    "C | Strie | 820": 3000,
+    "A+ | Soho | 606": 1400
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Standard Series",
+      "colorline_name": "Cobalt"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Standard Series",
+      "colorline_name": "Mint"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "Project Series",
+      "colorline_name": "Mid Grey"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "C | Strie | 820",
+      "drawing_code": "F-01",
+      "project_color": "Walnut",
+      "senses_color": "Strie"
+    }
+  ]
+}

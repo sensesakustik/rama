@@ -1,0 +1,10 @@
+app/generated
+.next
+node_modules
+package-lock.json
+*.md
+.claude
+.vercel
+.vscode
+.next-a
+.next-b

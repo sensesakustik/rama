@@ -1,0 +1,201 @@
+{
+  "walls": [
+    {
+      "reference": "Window",
+      "width": 3600,
+      "height": 2700,
+      "panel_type": "Plain Panel",
+      "color": "White",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Window",
+          "width": 600,
+          "height": 900,
+          "left": 300,
+          "bottom": 1000
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "A1",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "White"
+    },
+    {
+      "reference": "Door",
+      "width": 4800,
+      "height": 3000,
+      "panel_type": "Plain Panel",
+      "color": "Ivory",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Door",
+          "width": 1000,
+          "height": 2100,
+          "left": 1000,
+          "bottom": 0
+        },
+        {
+          "name": "Switch",
+          "width": 100,
+          "height": 100,
+          "left": 3000,
+          "bottom": 1200
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "A2",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "Cara",
+      "width": 5000,
+      "height": 2600,
+      "panel_type": "Cara Brick",
+      "color": "White",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "A1",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "White"
+    },
+    {
+      "reference": "Slats",
+      "width": 3333,
+      "height": 3000,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 100",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "Plush",
+      "width": 2500,
+      "height": 2700,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 100",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "Fabric",
+      "width": 2400,
+      "height": 2400,
+      "panel_type": "Fabric Panel",
+      "color": "White",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 100",
+      "drawing_color_code": "A1",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "White"
+    },
+    {
+      "reference": "No reuse",
+      "width": 2500,
+      "height": 2500,
+      "panel_type": "Plain Panel",
+      "color": "White",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "A1",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "White"
+    }
+  ],
+  "fabric_master": {
+    "A+ | Soho | 100": 1500
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "A1",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "White"
+    },
+    {
+      "drawing_code": "A2",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "drawing_code": "F1",
+      "project_color": "Grey",
+      "senses_color": "Soho"
+    }
+  ]
+}

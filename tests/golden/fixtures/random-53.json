@@ -1,0 +1,580 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 1632,
+      "height": 5848,
+      "panel_type": "Fabric Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 417,
+          "height": 312,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 262,
+          "height": 231,
+          "left": 0,
+          "bottom": 3247
+        },
+        {
+          "name": "Opening 3",
+          "width": 718,
+          "height": 495,
+          "left": 0,
+          "bottom": 540
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Tweed | 602",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W2",
+      "width": 5247,
+      "height": 2223,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W3",
+      "width": 7347,
+      "height": 2936,
+      "panel_type": "Print Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 432,
+          "height": 2303,
+          "left": 6378,
+          "bottom": 194
+        },
+        {
+          "name": "Opening 2",
+          "width": 2036,
+          "height": 1468,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 8015,
+      "height": 1496,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 8383,
+      "height": 5236,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 299,
+          "height": 247,
+          "left": 258,
+          "bottom": 4521
+        },
+        {
+          "name": "Opening 2",
+          "width": 2046,
+          "height": 2233,
+          "left": 2980,
+          "bottom": 429
+        },
+        {
+          "name": "Opening 3",
+          "width": 116,
+          "height": 313,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W6",
+      "width": 10238,
+      "height": 4237,
+      "panel_type": "Cara Brick",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1636,
+          "height": 1305,
+          "left": 2054,
+          "bottom": 2603
+        },
+        {
+          "name": "Opening 2",
+          "width": 1103,
+          "height": 1950,
+          "left": 2140,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 1619,
+          "height": 2196,
+          "left": 0,
+          "bottom": 355
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W7",
+      "width": 1293,
+      "height": 5533,
+      "panel_type": "Sculpt Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-740 - Celadon",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W8",
+      "width": 10909,
+      "height": 1312,
+      "panel_type": "Cara Fusion",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W9",
+      "width": 10790,
+      "height": 5869,
+      "panel_type": "Plain Panel",
+      "color": "Chrome",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 272,
+          "height": 180,
+          "left": 2263,
+          "bottom": 4793
+        },
+        {
+          "name": "Opening 2",
+          "width": 1747,
+          "height": 2184,
+          "left": 6000,
+          "bottom": 1526
+        },
+        {
+          "name": "Opening 3",
+          "width": 2201,
+          "height": 1066,
+          "left": 7885,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W10",
+      "width": 6787,
+      "height": 712,
+      "panel_type": "Fabric Panel",
+      "color": "C OM 03",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-740 - Celadon",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C OM 03"
+    },
+    {
+      "reference": "W11",
+      "width": 3730,
+      "height": 4630,
+      "panel_type": "Plain Panel",
+      "color": "Chrome",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-740 - Celadon",
+      "drawing_color_code": "D-03",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W12",
+      "width": 13397,
+      "height": 5320,
+      "panel_type": "Cara Leaf",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1606,
+          "height": 1149,
+          "left": 9361,
+          "bottom": 2232
+        },
+        {
+          "name": "Opening 2",
+          "width": 663,
+          "height": 1169,
+          "left": 506,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 826,
+          "height": 2192,
+          "left": 11052,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-740 - Celadon",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W13",
+      "width": 13908,
+      "height": 1389,
+      "panel_type": "Plain Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1057,
+          "height": 210,
+          "left": 5632,
+          "bottom": 752
+        },
+        {
+          "name": "Opening 2",
+          "width": 2298,
+          "height": 434,
+          "left": 9498,
+          "bottom": 360
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W14",
+      "width": 7842,
+      "height": 2957,
+      "panel_type": "Plain Panel",
+      "color": "River",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1136,
+          "height": 622,
+          "left": 6000,
+          "bottom": 656
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "D | Sundance | SD-740 - Celadon",
+      "drawing_color_code": "D-05",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "River"
+    },
+    {
+      "reference": "W15",
+      "width": 7554,
+      "height": 1637,
+      "panel_type": "Plain Panel",
+      "color": "River",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2058,
+          "height": 1519,
+          "left": 1228,
+          "bottom": 13
+        },
+        {
+          "name": "Opening 2",
+          "width": 1517,
+          "height": 1358,
+          "left": 5145,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 1165,
+          "height": 492,
+          "left": 0,
+          "bottom": 821
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "River"
+    },
+    {
+      "reference": "W16",
+      "width": 12461,
+      "height": 3242,
+      "panel_type": "Plain Panel",
+      "color": "River",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-05",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "River"
+    },
+    {
+      "reference": "W17",
+      "width": 5881,
+      "height": 3425,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_master": {
+    "A | Tweed | 602": 1450,
+    "D | Sundance | SD-740 - Celadon": 1500
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "Colorline Gradients",
+      "colorline_name": "C OM 03"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-05",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "River"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "A | Tweed | 602",
+      "drawing_code": "F-01",
+      "project_color": "Graphite",
+      "senses_color": "Tweed"
+    }
+  ]
+}

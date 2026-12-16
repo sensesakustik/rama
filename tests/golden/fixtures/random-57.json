@@ -1,0 +1,527 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 9101,
+      "height": 2382,
+      "panel_type": "Sculpt Panel",
+      "color": "C BP 01",
+      "sheet_width": 1031,
+      "sheet_height": 1170,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1846,
+          "height": 2192,
+          "left": 1448,
+          "bottom": 93
+        },
+        {
+          "name": "Opening 2",
+          "width": 1000,
+          "height": 1072,
+          "left": 8041,
+          "bottom": 809
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 707",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W2",
+      "width": 8614,
+      "height": 673,
+      "panel_type": "Sculpt Panel",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1530,
+          "height": 474,
+          "left": 5281,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W3",
+      "width": 4376,
+      "height": 6095,
+      "panel_type": "Plain Panel",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W4",
+      "width": 9561,
+      "height": 4784,
+      "panel_type": "Cara",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2301,
+          "height": 835,
+          "left": 0,
+          "bottom": 2182
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W5",
+      "width": 11875,
+      "height": 1185,
+      "panel_type": "Plain Panel",
+      "color": "C BP 01",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 597,
+          "height": 143,
+          "left": 10536,
+          "bottom": 542
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W6",
+      "width": 6195,
+      "height": 6378,
+      "panel_type": "Print Panel",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2224,
+          "height": 1888,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W7",
+      "width": 12087,
+      "height": 3975,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 707",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W8",
+      "width": 6583,
+      "height": 480,
+      "panel_type": "Plain Panel",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1292,
+          "height": 453,
+          "left": 4803,
+          "bottom": 26
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W9",
+      "width": 2298,
+      "height": 4074,
+      "panel_type": "Plain Panel",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1915,
+          "height": 1236,
+          "left": 356,
+          "bottom": 743
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W10",
+      "width": 2411,
+      "height": 3257,
+      "panel_type": "Cara",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2328,
+          "height": 1334,
+          "left": 0,
+          "bottom": 1704
+        },
+        {
+          "name": "Opening 2",
+          "width": 1141,
+          "height": 540,
+          "left": 678,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 388,
+          "height": 1300,
+          "left": 0,
+          "bottom": 238
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W11",
+      "width": 13985,
+      "height": 2265,
+      "panel_type": "Cara Ribbed",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "B | Buckley | Teal",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W12",
+      "width": 8915,
+      "height": 4625,
+      "panel_type": "Print Panel",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2136,
+          "height": 691,
+          "left": 3114,
+          "bottom": 2977
+        },
+        {
+          "name": "Opening 2",
+          "width": 1641,
+          "height": 268,
+          "left": 1289,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 2192,
+          "height": 1178,
+          "left": 0,
+          "bottom": 686
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W13",
+      "width": 12862,
+      "height": 4940,
+      "panel_type": "Sculpt Panel",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2332,
+          "height": 1133,
+          "left": 0,
+          "bottom": 2360
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W14",
+      "width": 5355,
+      "height": 4479,
+      "panel_type": "Print Panel",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 584,
+          "height": 668,
+          "left": 0,
+          "bottom": 3549
+        },
+        {
+          "name": "Opening 2",
+          "width": 804,
+          "height": 654,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W15",
+      "width": 1756,
+      "height": 4618,
+      "panel_type": "Cara Meraki",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W16",
+      "width": 11593,
+      "height": 6466,
+      "panel_type": "Print Panel",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1125,
+          "height": 1566,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 1388,
+          "height": 575,
+          "left": 5076,
+          "bottom": 3247
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "reference": "W17",
+      "width": 5201,
+      "height": 5233,
+      "panel_type": "Print Panel",
+      "color": "C BP 01",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "E | Arno | 707",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    }
+  ],
+  "fabric_master": {
+    "E | Arno | 707": 1800,
+    "B | Buckley | Teal": 1800
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "B | Buckley | Teal",
+      "drawing_code": "F-01",
+      "project_color": "Mist",
+      "senses_color": "Buckley"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 12807,
+      "height": 2485,
+      "panel_type": "Plain Panel",
+      "color": "Dark Beige",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Dark Beige"
+    },
+    {
+      "reference": "W2",
+      "width": 7108,
+      "height": 6331,
+      "panel_type": "Cara Fusion",
+      "color": "Dark Beige",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Dark Beige"
+    },
+    {
+      "reference": "W3",
+      "width": 8355,
+      "height": 994,
+      "panel_type": "Plain Panel",
+      "color": "Graphite",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 887,
+          "height": 754,
+          "left": 765,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W4",
+      "width": 710,
+      "height": 1293,
+      "panel_type": "Cara Tribe",
+      "color": "Dark Beige",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 634,
+          "height": 1257,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Dark Beige"
+    }
+  ],
+  "fabric_master": {
+    "A | Quartz | 800": 1450,
+    "E | Arik | 608": 1400,
+    "D | Sundance | SD-721 - Valley": 1400
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Project Series",
+      "colorline_name": "Dark Beige"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "9",
+      "project_color": "Graphite",
+      "series": "Colorline Gradients",
+      "colorline_name": "C BP 01"
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "9",
+      "project_color": "Sand",
+      "series": "Colorline Gradients",
+      "colorline_name": "C BP 02"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "A | Quartz | 800",
+      "drawing_code": "F-01",
+      "project_color": "Ivory",
+      "senses_color": "Quartz"
+    },
+    {
+      "fabric_name": "E | Arik | 608",
+      "drawing_code": "F-02",
+      "project_color": "Walnut",
+      "senses_color": "Arik"
+    }
+  ]
+}

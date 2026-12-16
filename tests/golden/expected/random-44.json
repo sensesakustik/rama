@@ -1,0 +1,3501 @@
+{
+  "rows": [
+    {
+      "identity": "First Floor / Lobby / W1",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "widths": [860, 859],
+      "heights": [2400, 1809],
+      "panel_count": 4,
+      "piece_rects": [
+        [0, 0, 860, 1787, false, 1536820],
+        [0, 2902, 860, 1307, false, 1124020],
+        [860, 0, 859, 2400, true, 1589590],
+        [860, 2400, 859, 1809, true, 1167391]
+      ],
+      "piece_sizes": [
+        [860, 1787],
+        [860, 1307],
+        [859, 2400],
+        [859, 1809]
+      ],
+      "deductions": [{ "name": "Opening 1", "width": 1630, "height": 1115, "left": 0, "bottom": 1787 }],
+      "deduction_area": 19.562868986849086,
+      "gross_area": 77.87980888461777,
+      "laid_area": 58.31693989776869,
+      "sheet_area": 32.0420085284615,
+      "wall_sheet_count": 4,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 2,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "First Floor / Studio / W2",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "widths": [1200, 1200, 1200, 371],
+      "heights": [3000, 1260],
+      "panel_count": 8,
+      "piece_rects": [
+        [0, 0, 1200, 3000, true, 3078778],
+        [0, 3000, 1200, 1260, true, 1341586],
+        [1200, 0, 1200, 3000, true, 3171125],
+        [1200, 3000, 1200, 1260, false, 1512000],
+        [2400, 0, 1200, 3000, false, 3600000],
+        [2400, 3000, 1200, 1260, false, 1512000],
+        [3600, 0, 371, 3000, false, 1113000],
+        [3600, 3000, 371, 1260, false, 467460]
+      ],
+      "piece_sizes": [
+        [1200, 3000],
+        [1200, 1260],
+        [1200, 3000],
+        [1200, 1260],
+        [1200, 3000],
+        [1200, 1260],
+        [371, 3000],
+        [371, 1260]
+      ],
+      "deductions": [
+        { "name": "Opening 1", "width": 278, "height": 1238, "left": 0, "bottom": 2375 },
+        { "name": "Opening 2", "width": 1016, "height": 342, "left": 0, "bottom": 0 },
+        { "name": "Opening 3", "width": 1175, "height": 365, "left": 1200, "bottom": 2237 }
+      ],
+      "deduction_area": 12.061080024937828,
+      "gross_area": 182.08726000785336,
+      "laid_area": 170.02617998291552,
+      "sheet_area": 39.921190953493024,
+      "wall_sheet_count": 6,
+      "reuse_count": 2,
+      "full_sheet_cut_count": 3,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "First Floor / Boardroom / W3",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "widths": [1200, 142],
+      "heights": [2400, 500],
+      "panel_count": 4,
+      "piece_rects": [
+        [0, 0, 1200, 2400, true, 1581534],
+        [0, 2400, 1200, 500, true, 354170],
+        [1200, 0, 142, 2400, false, 340800],
+        [1200, 2400, 142, 500, false, 71000]
+      ],
+      "piece_sizes": [
+        [1200, 2400],
+        [1200, 500],
+        [142, 2400],
+        [142, 500]
+      ],
+      "deductions": [{ "name": "Opening 1", "width": 806, "height": 1916, "left": 280, "bottom": 789 }],
+      "deduction_area": 16.62266380088316,
+      "gross_area": 41.8909865597509,
+      "laid_area": 25.26832275886774,
+      "sheet_area": 32.0420085284615,
+      "wall_sheet_count": 3,
+      "reuse_count": 1,
+      "full_sheet_cut_count": 2,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "Ground Floor / Studio / W4",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "widths": [1200, 1200, 1200, 1200, 1200, 907],
+      "heights": [2700, 2700, 568],
+      "panel_count": 18,
+      "piece_rects": [
+        [0, 0, 1200, 2700, false, 3240000],
+        [0, 2700, 1200, 2700, false, 3240000],
+        [0, 5400, 1200, 568, false, 681600],
+        [1200, 0, 1200, 2700, false, 3240000],
+        [1200, 2700, 1200, 2700, false, 3240000],
+        [1200, 5400, 1200, 568, false, 681600],
+        [2400, 0, 1200, 2700, true, 2685868],
+        [2400, 2700, 1200, 2700, false, 3240000],
+        [2400, 5400, 1200, 568, false, 681600],
+        [3600, 562, 1200, 2138, false, 2565600],
+        [3600, 2700, 1200, 2700, false, 3240000],
+        [3600, 5400, 1200, 568, false, 681600],
+        [4800, 0, 1200, 2700, true, 3198412],
+        [4800, 2700, 1200, 2700, false, 3240000],
+        [4800, 5400, 1200, 568, false, 681600],
+        [6000, 0, 907, 2700, false, 2448900],
+        [6000, 2700, 907, 2700, false, 2448900],
+        [6000, 5400, 907, 568, false, 515176]
+      ],
+      "piece_sizes": [
+        [1200, 2700],
+        [1200, 2700],
+        [1200, 568],
+        [1200, 2700],
+        [1200, 2700],
+        [1200, 568],
+        [1200, 2700],
+        [1200, 2700],
+        [1200, 568],
+        [1200, 2138],
+        [1200, 2700],
+        [1200, 568],
+        [1200, 2700],
+        [1200, 2700],
+        [1200, 568],
+        [907, 2700],
+        [907, 2700],
+        [907, 568]
+      ],
+      "deductions": [{ "name": "Opening 1", "width": 2260, "height": 562, "left": 2614, "bottom": 0 }],
+      "deduction_area": 13.671457898471353,
+      "gross_area": 443.6988929533415,
+      "laid_area": 430.0274350548701,
+      "sheet_area": 35.98159974097726,
+      "wall_sheet_count": 14,
+      "reuse_count": 4,
+      "full_sheet_cut_count": 2,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "First Floor / Boardroom / W5",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "widths": [1200, 1200, 1200, 149],
+      "heights": [2107],
+      "panel_count": 4,
+      "piece_rects": [
+        [0, 0, 1200, 2107, false, 2528400],
+        [1200, 0, 1200, 2107, false, 2528400],
+        [2400, 0, 1200, 2107, false, 2528400],
+        [3600, 0, 149, 2107, false, 313943]
+      ],
+      "piece_sizes": [
+        [1200, 2107],
+        [1200, 2107],
+        [1200, 2107],
+        [149, 2107]
+      ],
+      "deductions": [],
+      "deduction_area": 0.0,
+      "gross_area": 85.02566762077969,
+      "laid_area": 85.02566762077969,
+      "sheet_area": 32.0420085284615,
+      "wall_sheet_count": 4,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 0,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "Ground Floor / Lobby / W6",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "widths": [1063, 1063],
+      "heights": [1078],
+      "panel_count": 2,
+      "piece_rects": [
+        [0, 0, 1063, 1078, true, 976822],
+        [1063, 0, 1063, 1078, true, 1101562]
+      ],
+      "piece_sizes": [
+        [1063, 1078],
+        [1063, 1078]
+      ],
+      "deductions": [{ "name": "Opening 1", "width": 924, "height": 231, "left": 331, "bottom": 0 }],
+      "deduction_area": 2.29749209498419,
+      "gross_area": 24.66903128250701,
+      "laid_area": 22.37153918752282,
+      "sheet_area": 39.921190953493024,
+      "wall_sheet_count": 2,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 2,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "First Floor / Lobby / W7",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "widths": [200, 200, 200, 200, 200, 200, 200, 200, 200, 194, 75],
+      "heights": [1896],
+      "panel_count": 11,
+      "piece_rects": [
+        [0, 0, 200, 1896, false, 379200],
+        [200, 0, 200, 1896, false, 379200],
+        [400, 0, 200, 1896, false, 379200],
+        [600, 0, 200, 1896, false, 379200],
+        [800, 0, 200, 1896, false, 379200],
+        [1000, 0, 200, 1896, false, 379200],
+        [1200, 0, 200, 1896, false, 379200],
+        [1400, 0, 200, 1896, false, 379200],
+        [1600, 0, 200, 1896, false, 379200],
+        [1800, 0, 194, 1896, false, 367824],
+        [1994, 0, 75, 1896, false, 142200]
+      ],
+      "piece_sizes": [
+        [200, 1896],
+        [200, 1896],
+        [200, 1896],
+        [200, 1896],
+        [200, 1896],
+        [200, 1896],
+        [200, 1896],
+        [200, 1896],
+        [200, 1896],
+        [194, 1896],
+        [75, 1896]
+      ],
+      "deductions": [],
+      "deduction_area": 0.0,
+      "gross_area": 42.2249261165189,
+      "laid_area": 42.2249261165189,
+      "sheet_area": 5.812511625023251,
+      "wall_sheet_count": 0,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 0,
+      "custom_panel_count": 11
+    },
+    {
+      "identity": "Ground Floor / Lobby / W8",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "widths": [1057, 1057, 1057, 1057, 1056, 1056],
+      "heights": [2700, 669],
+      "panel_count": 12,
+      "piece_rects": [
+        [0, 0, 1057, 2700, false, 2853900],
+        [0, 2700, 1057, 669, false, 707133],
+        [1057, 0, 1057, 2700, false, 2853900],
+        [1057, 2700, 1057, 669, false, 707133],
+        [2114, 0, 1057, 2700, false, 2853900],
+        [2114, 2700, 1057, 669, false, 707133],
+        [3171, 0, 1057, 2700, true, 2348988],
+        [3171, 2700, 1057, 669, false, 707133],
+        [4228, 0, 1056, 2700, true, 2737836],
+        [4228, 2700, 1056, 669, false, 706464],
+        [5284, 0, 1056, 2700, false, 2851200],
+        [5284, 2700, 1056, 669, false, 706464]
+      ],
+      "piece_sizes": [
+        [1057, 2700],
+        [1057, 669],
+        [1057, 2700],
+        [1057, 669],
+        [1057, 2700],
+        [1057, 669],
+        [1057, 2700],
+        [1057, 669],
+        [1056, 2700],
+        [1056, 669],
+        [1056, 2700],
+        [1056, 669]
+      ],
+      "deductions": [{ "name": "Opening 1", "width": 769, "height": 804, "left": 3600, "bottom": 1845 }],
+      "deduction_area": 6.655067476801621,
+      "gross_area": 229.91131398929465,
+      "laid_area": 223.25624651249302,
+      "sheet_area": 35.98159974097726,
+      "wall_sheet_count": 8,
+      "reuse_count": 4,
+      "full_sheet_cut_count": 2,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "First Floor / Boardroom / W9",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "widths": [1200, 1200, 1200, 1200, 1200, 1200, 447],
+      "heights": [900, 319],
+      "panel_count": 14,
+      "piece_rects": [
+        [0, 0, 1200, 900, true, 524721],
+        [0, 900, 1200, 319, true, 282801],
+        [1200, 0, 1200, 900, false, 1080000],
+        [1200, 900, 1200, 319, false, 382800],
+        [2400, 0, 1200, 900, false, 1080000],
+        [2400, 900, 1200, 319, false, 382800],
+        [3600, 0, 1200, 900, false, 1080000],
+        [3600, 900, 1200, 319, false, 382800],
+        [4800, 0, 1200, 900, false, 1080000],
+        [4800, 900, 1200, 319, false, 382800],
+        [6000, 0, 1200, 900, false, 1080000],
+        [6000, 900, 1200, 319, false, 382800],
+        [7200, 0, 447, 900, false, 402300],
+        [7200, 900, 447, 319, false, 142593]
+      ],
+      "piece_sizes": [
+        [1200, 900],
+        [1200, 319],
+        [1200, 900],
+        [1200, 319],
+        [1200, 900],
+        [1200, 319],
+        [1200, 900],
+        [1200, 319],
+        [1200, 900],
+        [1200, 319],
+        [1200, 900],
+        [1200, 319],
+        [447, 900],
+        [447, 319]
+      ],
+      "deductions": [{ "name": "Opening 1", "width": 813, "height": 806, "left": 0, "bottom": 217 }],
+      "deduction_area": 7.053353690040714,
+      "gross_area": 100.3378683840701,
+      "laid_area": 93.2845146940294,
+      "sheet_area": 11.625023250046501,
+      "wall_sheet_count": 11,
+      "reuse_count": 3,
+      "full_sheet_cut_count": 2,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "First Floor / Lobby / W10",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "widths": [1200, 1200, 1200, 1200, 293],
+      "heights": [459],
+      "panel_count": 6,
+      "piece_rects": [
+        [0, 0, 1200, 174, false, 208800],
+        [0, 360, 1200, 99, false, 118800],
+        [1200, 0, 1200, 459, true, 459282],
+        [2400, 0, 1200, 459, true, 135440],
+        [3600, 0, 1200, 459, true, 542440],
+        [4800, 0, 293, 459, false, 134487]
+      ],
+      "piece_sizes": [
+        [1200, 174],
+        [1200, 99],
+        [1200, 459],
+        [1200, 459],
+        [1200, 459],
+        [293, 459]
+      ],
+      "deductions": [
+        { "name": "Opening 1", "width": 963, "height": 440, "left": 2656, "bottom": 0 },
+        { "name": "Opening 2", "width": 1297, "height": 186, "left": 0, "bottom": 174 },
+        { "name": "Opening 3", "width": 468, "height": 157, "left": 1797, "bottom": 285 }
+      ],
+      "deduction_area": 7.948480480294294,
+      "gross_area": 25.1626534503069,
+      "laid_area": 17.21417297001261,
+      "sheet_area": 34.8750697501395,
+      "wall_sheet_count": 0,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 0,
+      "custom_panel_count": 6
+    },
+    {
+      "identity": "First Floor / Lobby / W11",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "widths": [1185, 1184, 1184],
+      "heights": [1083],
+      "panel_count": 3,
+      "piece_rects": [
+        [0, 0, 1185, 1083, false, 1283355],
+        [1185, 0, 1184, 1083, true, 1064318],
+        [2369, 0, 1184, 1083, true, 949632]
+      ],
+      "piece_sizes": [
+        [1185, 1083],
+        [1184, 1083],
+        [1184, 1083]
+      ],
+      "deductions": [
+        { "name": "Opening 1", "width": 1507, "height": 187, "left": 1267, "bottom": 0 },
+        { "name": "Opening 2", "width": 905, "height": 297, "left": 2329, "bottom": 343 }
+      ],
+      "deduction_area": 5.926544491977873,
+      "gross_area": 41.418440128546926,
+      "laid_area": 35.491895636569055,
+      "sheet_area": 35.98159974097726,
+      "wall_sheet_count": 3,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 2,
+      "custom_panel_count": null
+    }
+  ],
+  "groups": [
+    {
+      "key_repr": "('Mint', 'Plain Panel', (1220, 3040), '12')",
+      "sheets": 3,
+      "raw_area": 119.76357286047906,
+      "laid_area": 88.31207245747825,
+      "wall_refs": "First Floor / Studio / W2",
+      "thickness": "12",
+      "reuse_enabled": true,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 3040,
+          "owner": "First Floor / Studio / W2",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Studio / W2",
+              "destination_wall": "First Floor / Studio / W2",
+              "panel_size": "1200 x 3000",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 3000
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 3040],
+            [0, 3000, 1200, 40]
+          ],
+          "utilization_pct": 97.06643658326144
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 3040,
+          "owner": "First Floor / Studio / W2",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "First Floor / Studio / W2",
+              "destination_wall": "First Floor / Studio / W2",
+              "panel_size": "1200 x 1260",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 1260
+            },
+            {
+              "sheet": 2,
+              "source_wall": "First Floor / Studio / W2",
+              "destination_wall": "First Floor / Studio / W2",
+              "panel_size": "1200 x 1260",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 1260,
+              "width": 1200,
+              "height": 1260
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2520],
+            [0, 2520, 1220, 520]
+          ],
+          "utilization_pct": 81.53580672993961
+        },
+        {
+          "sheet_no": 3,
+          "width": 1220,
+          "height": 3040,
+          "owner": "First Floor / Studio / W2",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "First Floor / Studio / W2",
+              "destination_wall": "First Floor / Studio / W2",
+              "panel_size": "371 x 3000",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 371,
+              "height": 3000
+            },
+            {
+              "sheet": 3,
+              "source_wall": "First Floor / Studio / W2",
+              "destination_wall": "First Floor / Studio / W2",
+              "panel_size": "371 x 1260",
+              "status": "Offcut reused within same wall",
+              "x": 371,
+              "y": 0,
+              "width": 371,
+              "height": 1260
+            }
+          ],
+          "free": [
+            [0, 3000, 371, 40],
+            [742, 0, 478, 1260],
+            [371, 1260, 849, 1780]
+          ],
+          "utilization_pct": 42.613783433994826
+        }
+      ]
+    },
+    {
+      "key_repr": "('Chrome', 'Sculpt Panel', (1220, 2440), '12')",
+      "sheets": 1,
+      "raw_area": 32.0420085284615,
+      "laid_area": 4.432578309601064,
+      "wall_refs": "First Floor / Boardroom / W3",
+      "thickness": "12",
+      "reuse_enabled": true,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2440,
+          "owner": "First Floor / Boardroom / W3",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Boardroom / W3",
+              "destination_wall": "First Floor / Boardroom / W3",
+              "panel_size": "142 x 2400",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 142,
+              "height": 2400
+            },
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Boardroom / W3",
+              "destination_wall": "First Floor / Boardroom / W3",
+              "panel_size": "142 x 500",
+              "status": "Offcut reused within same wall",
+              "x": 142,
+              "y": 0,
+              "width": 142,
+              "height": 500
+            }
+          ],
+          "free": [
+            [0, 2400, 142, 40],
+            [284, 0, 936, 2440],
+            [142, 500, 142, 1940]
+          ],
+          "utilization_pct": 13.833646869121205
+        }
+      ]
+    },
+    {
+      "key_repr": "('Mint', 'Print Panel', (1220, 2740), '12')",
+      "sheets": 12,
+      "raw_area": 431.77919689172717,
+      "laid_area": 366.68957226803343,
+      "wall_refs": "Ground Floor / Studio / W4",
+      "thickness": "12",
+      "reuse_enabled": true,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2740],
+            [0, 2700, 1200, 40]
+          ],
+          "utilization_pct": 96.92473375613258
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2740],
+            [0, 2700, 1200, 40]
+          ],
+          "utilization_pct": 96.92473375613258
+        },
+        {
+          "sheet_no": 3,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2740],
+            [0, 2700, 1200, 40]
+          ],
+          "utilization_pct": 96.92473375613258
+        },
+        {
+          "sheet_no": 4,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 4,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2740],
+            [0, 2700, 1200, 40]
+          ],
+          "utilization_pct": 96.92473375613258
+        },
+        {
+          "sheet_no": 5,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 5,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2740],
+            [0, 2700, 1200, 40]
+          ],
+          "utilization_pct": 96.92473375613258
+        },
+        {
+          "sheet_no": 6,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 6,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2740],
+            [0, 2700, 1200, 40]
+          ],
+          "utilization_pct": 96.92473375613258
+        },
+        {
+          "sheet_no": 7,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 7,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2740],
+            [0, 2700, 1200, 40]
+          ],
+          "utilization_pct": 96.92473375613258
+        },
+        {
+          "sheet_no": 8,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 8,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 2138",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2138
+            },
+            {
+              "sheet": 8,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 568",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 2138,
+              "width": 1200,
+              "height": 568
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2706],
+            [0, 2706, 1220, 34]
+          ],
+          "utilization_pct": 97.14012205336844
+        },
+        {
+          "sheet_no": 9,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 9,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "907 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 907,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [907, 0, 313, 2740],
+            [0, 2700, 907, 40]
+          ],
+          "utilization_pct": 73.25894459734354
+        },
+        {
+          "sheet_no": 10,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 10,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "907 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 907,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [907, 0, 313, 2740],
+            [0, 2700, 907, 40]
+          ],
+          "utilization_pct": 73.25894459734354
+        },
+        {
+          "sheet_no": 11,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 11,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 568",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 568
+            },
+            {
+              "sheet": 11,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 568",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 568,
+              "width": 1200,
+              "height": 568
+            },
+            {
+              "sheet": 11,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 568",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 1136,
+              "width": 1200,
+              "height": 568
+            },
+            {
+              "sheet": 11,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 568",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 1704,
+              "width": 1200,
+              "height": 568
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2272],
+            [0, 2272, 1220, 468]
+          ],
+          "utilization_pct": 81.5603685533086
+        },
+        {
+          "sheet_no": 12,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 12,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "907 x 568",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 907,
+              "height": 568
+            }
+          ],
+          "free": [
+            [907, 0, 313, 568],
+            [0, 568, 1220, 2172]
+          ],
+          "utilization_pct": 15.411511307885606
+        }
+      ]
+    },
+    {
+      "key_repr": "('Chrome', 'Print Panel', (1220, 2740), '12')",
+      "sheets": 6,
+      "raw_area": 215.88959844586358,
+      "laid_area": 168.502128670924,
+      "wall_refs": "Ground Floor / Lobby / W8",
+      "thickness": "12",
+      "reuse_enabled": true,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / W8",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1057 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1057,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1057, 0, 163, 2740],
+            [0, 2700, 1057, 40]
+          ],
+          "utilization_pct": 85.37453631686012
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / W8",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1057 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1057,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1057, 0, 163, 2740],
+            [0, 2700, 1057, 40]
+          ],
+          "utilization_pct": 85.37453631686012
+        },
+        {
+          "sheet_no": 3,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / W8",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1057 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1057,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1057, 0, 163, 2740],
+            [0, 2700, 1057, 40]
+          ],
+          "utilization_pct": 85.37453631686012
+        },
+        {
+          "sheet_no": 4,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / W8",
+          "placed": [
+            {
+              "sheet": 4,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1056 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1056,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1056, 0, 164, 2740],
+            [0, 2700, 1056, 40]
+          ],
+          "utilization_pct": 85.29376570539668
+        },
+        {
+          "sheet_no": 5,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / W8",
+          "placed": [
+            {
+              "sheet": 5,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1057 x 669",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1057,
+              "height": 669
+            },
+            {
+              "sheet": 5,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1057 x 669",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 669,
+              "width": 1057,
+              "height": 669
+            },
+            {
+              "sheet": 5,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1057 x 669",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 1338,
+              "width": 1057,
+              "height": 669
+            },
+            {
+              "sheet": 5,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1057 x 669",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 2007,
+              "width": 1057,
+              "height": 669
+            }
+          ],
+          "free": [
+            [1057, 0, 163, 2740],
+            [0, 2676, 1057, 64]
+          ],
+          "utilization_pct": 84.61565154959914
+        },
+        {
+          "sheet_no": 6,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / W8",
+          "placed": [
+            {
+              "sheet": 6,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1056 x 669",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1056,
+              "height": 669
+            },
+            {
+              "sheet": 6,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1056 x 669",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 669,
+              "width": 1056,
+              "height": 669
+            }
+          ],
+          "free": [
+            [1056, 0, 164, 1338],
+            [0, 1338, 1220, 1402]
+          ],
+          "utilization_pct": 42.26779944956324
+        }
+      ]
+    },
+    {
+      "key_repr": "('Mint', 'Sculpt Panel', (1200, 900), '12')",
+      "sheets": 9,
+      "raw_area": 104.62520925041851,
+      "laid_area": 84.59242022650713,
+      "wall_refs": "First Floor / Boardroom / W9",
+      "thickness": "12",
+      "reuse_enabled": true,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W9",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W9",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 3,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W9",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 4,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W9",
+          "placed": [
+            {
+              "sheet": 4,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 5,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W9",
+          "placed": [
+            {
+              "sheet": 5,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 6,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W9",
+          "placed": [
+            {
+              "sheet": 6,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "447 x 900",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 447,
+              "height": 900
+            },
+            {
+              "sheet": 6,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "447 x 319",
+              "status": "Offcut reused within same wall",
+              "x": 447,
+              "y": 0,
+              "width": 447,
+              "height": 319
+            }
+          ],
+          "free": [
+            [894, 0, 306, 319],
+            [447, 319, 753, 581]
+          ],
+          "utilization_pct": 50.45305555555556
+        },
+        {
+          "sheet_no": 7,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W9",
+          "placed": [
+            {
+              "sheet": 7,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 319",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 319
+            },
+            {
+              "sheet": 7,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 319",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 319,
+              "width": 1200,
+              "height": 319
+            }
+          ],
+          "free": [[0, 638, 1200, 262]],
+          "utilization_pct": 70.88888888888889
+        },
+        {
+          "sheet_no": 8,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W9",
+          "placed": [
+            {
+              "sheet": 8,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 319",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 319
+            },
+            {
+              "sheet": 8,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 319",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 319,
+              "width": 1200,
+              "height": 319
+            }
+          ],
+          "free": [[0, 638, 1200, 262]],
+          "utilization_pct": 70.88888888888889
+        },
+        {
+          "sheet_no": 9,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W9",
+          "placed": [
+            {
+              "sheet": 9,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 319",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 319
+            }
+          ],
+          "free": [[0, 319, 1200, 581]],
+          "utilization_pct": 35.44444444444444
+        }
+      ]
+    },
+    {
+      "key_repr": "('Chrome', 'Fabric Panel', (1220, 2440), '12', 'Direct allocation')",
+      "sheets": 2,
+      "raw_area": 64.084017056923,
+      "laid_area": 28.641043393197897,
+      "wall_refs": "First Floor / Lobby / W1",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2440,
+          "owner": "First Floor / Lobby / W1",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Lobby / W1",
+              "destination_wall": "First Floor / Lobby / W1",
+              "panel_size": "860 x 1787",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 860,
+              "height": 1787
+            }
+          ],
+          "free": [
+            [860, 0, 360, 2440],
+            [0, 1787, 860, 653]
+          ],
+          "utilization_pct": 51.626578876646064
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2440,
+          "owner": "First Floor / Lobby / W1",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "First Floor / Lobby / W1",
+              "destination_wall": "First Floor / Lobby / W1",
+              "panel_size": "860 x 1307",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 860,
+              "height": 1307
+            }
+          ],
+          "free": [
+            [860, 0, 360, 1307],
+            [0, 1307, 1220, 1133]
+          ],
+          "utilization_pct": 37.75933888739586
+        }
+      ]
+    },
+    {
+      "key_repr": "('Cobalt', 'Sculpt Panel', (1220, 2440), '12', 'Direct allocation')",
+      "sheets": 4,
+      "raw_area": 128.168034113846,
+      "laid_area": 85.0256676207797,
+      "wall_refs": "First Floor / Boardroom / W5",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2440,
+          "owner": "First Floor / Boardroom / W5",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Boardroom / W5",
+              "destination_wall": "First Floor / Boardroom / W5",
+              "panel_size": "1200 x 2107",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2107
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2107],
+            [0, 2107, 1220, 333]
+          ],
+          "utilization_pct": 84.93684493415749
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2440,
+          "owner": "First Floor / Boardroom / W5",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "First Floor / Boardroom / W5",
+              "destination_wall": "First Floor / Boardroom / W5",
+              "panel_size": "1200 x 2107",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2107
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2107],
+            [0, 2107, 1220, 333]
+          ],
+          "utilization_pct": 84.93684493415749
+        },
+        {
+          "sheet_no": 3,
+          "width": 1220,
+          "height": 2440,
+          "owner": "First Floor / Boardroom / W5",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "First Floor / Boardroom / W5",
+              "destination_wall": "First Floor / Boardroom / W5",
+              "panel_size": "1200 x 2107",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2107
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2107],
+            [0, 2107, 1220, 333]
+          ],
+          "utilization_pct": 84.93684493415749
+        },
+        {
+          "sheet_no": 4,
+          "width": 1220,
+          "height": 2440,
+          "owner": "First Floor / Boardroom / W5",
+          "placed": [
+            {
+              "sheet": 4,
+              "source_wall": "First Floor / Boardroom / W5",
+              "destination_wall": "First Floor / Boardroom / W5",
+              "panel_size": "149 x 2107",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 149,
+              "height": 2107
+            }
+          ],
+          "free": [
+            [149, 0, 1071, 2440],
+            [0, 2107, 149, 333]
+          ],
+          "utilization_pct": 10.546324912657887
+        }
+      ]
+    },
+    {
+      "key_repr": "('Mint', 'Plain Panel', (1220, 2740), '12', 'Direct allocation')",
+      "sheets": 1,
+      "raw_area": 35.98159974097726,
+      "laid_area": 13.813918252836507,
+      "wall_refs": "First Floor / Lobby / W11",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2740,
+          "owner": "First Floor / Lobby / W11",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Lobby / W11",
+              "destination_wall": "First Floor / Lobby / W11",
+              "panel_size": "1185 x 1083",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1185,
+              "height": 1083
+            }
+          ],
+          "free": [
+            [1185, 0, 35, 1083],
+            [0, 1083, 1220, 1657]
+          ],
+          "utilization_pct": 38.391617805432574
+        }
+      ]
+    },
+    {
+      "key_repr": "('Chrome', 'Fabric Panel', (1220, 2440), '12', 'Full-sheet deduction cuts')",
+      "sheets": 2,
+      "raw_area": 64.084017056923,
+      "laid_area": 29.675896504570787,
+      "wall_refs": "First Floor / Lobby / W1",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2440,
+          "owner": "First Floor / Lobby / W1",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Lobby / W1",
+              "destination_wall": "First Floor / Lobby / W1",
+              "panel_size": "859 x 2400 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 2440
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2440,
+          "owner": "First Floor / Lobby / W1",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "First Floor / Lobby / W1",
+              "destination_wall": "First Floor / Lobby / W1",
+              "panel_size": "859 x 1809 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 2440
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    },
+    {
+      "key_repr": "('Mint', 'Plain Panel', (1220, 3040), '12', 'Full-sheet deduction cuts')",
+      "sheets": 3,
+      "raw_area": 119.76357286047907,
+      "laid_area": 81.71410752543727,
+      "wall_refs": "First Floor / Studio / W2",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 3040,
+          "owner": "First Floor / Studio / W2",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Studio / W2",
+              "destination_wall": "First Floor / Studio / W2",
+              "panel_size": "1200 x 3000 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 3040
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 3040,
+          "owner": "First Floor / Studio / W2",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "First Floor / Studio / W2",
+              "destination_wall": "First Floor / Studio / W2",
+              "panel_size": "1200 x 1260 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 3040
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 3,
+          "width": 1220,
+          "height": 3040,
+          "owner": "First Floor / Studio / W2",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "First Floor / Studio / W2",
+              "destination_wall": "First Floor / Studio / W2",
+              "panel_size": "1200 x 3000 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 3040
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    },
+    {
+      "key_repr": "('Chrome', 'Sculpt Panel', (1220, 2440), '12', 'Full-sheet deduction cuts')",
+      "sheets": 2,
+      "raw_area": 64.084017056923,
+      "laid_area": 20.835744449266677,
+      "wall_refs": "First Floor / Boardroom / W3",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2440,
+          "owner": "First Floor / Boardroom / W3",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Boardroom / W3",
+              "destination_wall": "First Floor / Boardroom / W3",
+              "panel_size": "1200 x 2400 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 2440
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2440,
+          "owner": "First Floor / Boardroom / W3",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "First Floor / Boardroom / W3",
+              "destination_wall": "First Floor / Boardroom / W3",
+              "panel_size": "1200 x 500 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 2440
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    },
+    {
+      "key_repr": "('Mint', 'Print Panel', (1220, 2740), '12', 'Full-sheet deduction cuts')",
+      "sheets": 2,
+      "raw_area": 71.96319948195452,
+      "laid_area": 63.337862786836695,
+      "wall_refs": "Ground Floor / Studio / W4",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 2700 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 2740
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Studio / W4",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Studio / W4",
+              "destination_wall": "Ground Floor / Studio / W4",
+              "panel_size": "1200 x 2700 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 2740
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    },
+    {
+      "key_repr": "('Cobalt', 'Plain Panel', (1220, 3040), '12', 'Full-sheet deduction cuts')",
+      "sheets": 2,
+      "raw_area": 79.84238190698605,
+      "laid_area": 22.37153918752282,
+      "wall_refs": "Ground Floor / Lobby / W6",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Lobby / W6",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / W6",
+              "destination_wall": "Ground Floor / Lobby / W6",
+              "panel_size": "1063 x 1078 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 3040
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Lobby / W6",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Lobby / W6",
+              "destination_wall": "Ground Floor / Lobby / W6",
+              "panel_size": "1063 x 1078 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 3040
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    },
+    {
+      "key_repr": "('Chrome', 'Print Panel', (1220, 2740), '12', 'Full-sheet deduction cuts')",
+      "sheets": 2,
+      "raw_area": 71.96319948195452,
+      "laid_area": 54.75411784156902,
+      "wall_refs": "Ground Floor / Lobby / W8",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / W8",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1057 x 2700 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 2740
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / W8",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Lobby / W8",
+              "destination_wall": "Ground Floor / Lobby / W8",
+              "panel_size": "1056 x 2700 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 2740
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    },
+    {
+      "key_repr": "('Mint', 'Sculpt Panel', (1200, 900), '12', 'Full-sheet deduction cuts')",
+      "sheets": 2,
+      "raw_area": 23.250046500093003,
+      "laid_area": 8.692094467522269,
+      "wall_refs": "First Floor / Boardroom / W9",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W9",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 900 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1200,
+          "height": 900,
+          "owner": "First Floor / Boardroom / W9",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "First Floor / Boardroom / W9",
+              "destination_wall": "First Floor / Boardroom / W9",
+              "panel_size": "1200 x 319 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 900
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    },
+    {
+      "key_repr": "('Mint', 'Plain Panel', (1220, 2740), '12', 'Full-sheet deduction cuts')",
+      "sheets": 2,
+      "raw_area": 71.96319948195452,
+      "laid_area": 21.677977383732546,
+      "wall_refs": "First Floor / Lobby / W11",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2740,
+          "owner": "First Floor / Lobby / W11",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "First Floor / Lobby / W11",
+              "destination_wall": "First Floor / Lobby / W11",
+              "panel_size": "1184 x 1083 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 2740
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2740,
+          "owner": "First Floor / Lobby / W11",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "First Floor / Lobby / W11",
+              "destination_wall": "First Floor / Lobby / W11",
+              "panel_size": "1184 x 1083 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 2740
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    }
+  ],
+  "cut_plan_order": [
+    "('Chrome', 'Fabric Panel', (1220, 2440), '12', 'Direct allocation')",
+    "('Chrome', 'Fabric Panel', (1220, 2440), '12', 'Full-sheet deduction cuts')",
+    "('Chrome', 'Print Panel', (1220, 2740), '12')",
+    "('Chrome', 'Print Panel', (1220, 2740), '12', 'Full-sheet deduction cuts')",
+    "('Chrome', 'Sculpt Panel', (1220, 2440), '12')",
+    "('Chrome', 'Sculpt Panel', (1220, 2440), '12', 'Full-sheet deduction cuts')",
+    "('Cobalt', 'Plain Panel', (1220, 3040), '12', 'Full-sheet deduction cuts')",
+    "('Cobalt', 'Sculpt Panel', (1220, 2440), '12', 'Direct allocation')",
+    "('Mint', 'Plain Panel', (1220, 2740), '12', 'Direct allocation')",
+    "('Mint', 'Plain Panel', (1220, 2740), '12', 'Full-sheet deduction cuts')",
+    "('Mint', 'Plain Panel', (1220, 3040), '12')",
+    "('Mint', 'Plain Panel', (1220, 3040), '12', 'Full-sheet deduction cuts')",
+    "('Mint', 'Print Panel', (1220, 2740), '12')",
+    "('Mint', 'Print Panel', (1220, 2740), '12', 'Full-sheet deduction cuts')",
+    "('Mint', 'Sculpt Panel', (1200, 900), '12')",
+    "('Mint', 'Sculpt Panel', (1200, 900), '12', 'Full-sheet deduction cuts')"
+  ],
+  "by_size": [
+    { "size": [1220, 3040], "sheets": 8, "raw_area": 319.3695276279442, "laid_area": 192.39771917043834 },
+    { "size": [1220, 2440], "sheets": 11, "raw_area": 352.46209381307654, "laid_area": 168.61093027741614 },
+    { "size": [1220, 2740], "sheets": 25, "raw_area": 899.5399935244313, "laid_area": 688.7755772039322 },
+    { "size": [1200, 900], "sheets": 11, "raw_area": 127.87525575051151, "laid_area": 93.2845146940294 }
+  ],
+  "total_sheets": 55,
+  "total_raw_area": 1699.2468707159637,
+  "total_laid_area": 1202.5078404323476,
+  "reuse_log": [
+    {
+      "panel_type": "Plain Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "First Floor",
+      "room": "Studio",
+      "sheet": 1,
+      "source_wall": "First Floor / Studio / W2",
+      "destination_wall": "First Floor / Studio / W2",
+      "panel_size": "1200 x 3000",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 3000
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "First Floor",
+      "room": "Studio",
+      "sheet": 2,
+      "source_wall": "First Floor / Studio / W2",
+      "destination_wall": "First Floor / Studio / W2",
+      "panel_size": "1200 x 1260",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 1260
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "First Floor",
+      "room": "Studio",
+      "sheet": 2,
+      "source_wall": "First Floor / Studio / W2",
+      "destination_wall": "First Floor / Studio / W2",
+      "panel_size": "1200 x 1260",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 1260,
+      "width": 1200,
+      "height": 1260
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "First Floor",
+      "room": "Studio",
+      "sheet": 3,
+      "source_wall": "First Floor / Studio / W2",
+      "destination_wall": "First Floor / Studio / W2",
+      "panel_size": "371 x 3000",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 371,
+      "height": 3000
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "First Floor",
+      "room": "Studio",
+      "sheet": 3,
+      "source_wall": "First Floor / Studio / W2",
+      "destination_wall": "First Floor / Studio / W2",
+      "panel_size": "371 x 1260",
+      "status": "Offcut reused within same wall",
+      "x": 371,
+      "y": 0,
+      "width": 371,
+      "height": 1260
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2440",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 1,
+      "source_wall": "First Floor / Boardroom / W3",
+      "destination_wall": "First Floor / Boardroom / W3",
+      "panel_size": "142 x 2400",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 142,
+      "height": 2400
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2440",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 1,
+      "source_wall": "First Floor / Boardroom / W3",
+      "destination_wall": "First Floor / Boardroom / W3",
+      "panel_size": "142 x 500",
+      "status": "Offcut reused within same wall",
+      "x": 142,
+      "y": 0,
+      "width": 142,
+      "height": 500
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 1,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 2,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 3,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 4,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 5,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 6,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 7,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 8,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 2138",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2138
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 9,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "907 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 907,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 10,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "907 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 907,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 8,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 568",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 2138,
+      "width": 1200,
+      "height": 568
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 11,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 568",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 568
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 11,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 568",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 568,
+      "width": 1200,
+      "height": 568
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 11,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 568",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 1136,
+      "width": 1200,
+      "height": 568
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 11,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "1200 x 568",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 1704,
+      "width": 1200,
+      "height": 568
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 12,
+      "source_wall": "Ground Floor / Studio / W4",
+      "destination_wall": "Ground Floor / Studio / W4",
+      "panel_size": "907 x 568",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 907,
+      "height": 568
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 1,
+      "source_wall": "Ground Floor / Lobby / W8",
+      "destination_wall": "Ground Floor / Lobby / W8",
+      "panel_size": "1057 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1057,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 2,
+      "source_wall": "Ground Floor / Lobby / W8",
+      "destination_wall": "Ground Floor / Lobby / W8",
+      "panel_size": "1057 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1057,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 3,
+      "source_wall": "Ground Floor / Lobby / W8",
+      "destination_wall": "Ground Floor / Lobby / W8",
+      "panel_size": "1057 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1057,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 4,
+      "source_wall": "Ground Floor / Lobby / W8",
+      "destination_wall": "Ground Floor / Lobby / W8",
+      "panel_size": "1056 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1056,
+      "height": 2700
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 5,
+      "source_wall": "Ground Floor / Lobby / W8",
+      "destination_wall": "Ground Floor / Lobby / W8",
+      "panel_size": "1057 x 669",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1057,
+      "height": 669
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 5,
+      "source_wall": "Ground Floor / Lobby / W8",
+      "destination_wall": "Ground Floor / Lobby / W8",
+      "panel_size": "1057 x 669",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 669,
+      "width": 1057,
+      "height": 669
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 5,
+      "source_wall": "Ground Floor / Lobby / W8",
+      "destination_wall": "Ground Floor / Lobby / W8",
+      "panel_size": "1057 x 669",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 1338,
+      "width": 1057,
+      "height": 669
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 5,
+      "source_wall": "Ground Floor / Lobby / W8",
+      "destination_wall": "Ground Floor / Lobby / W8",
+      "panel_size": "1057 x 669",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 2007,
+      "width": 1057,
+      "height": 669
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 6,
+      "source_wall": "Ground Floor / Lobby / W8",
+      "destination_wall": "Ground Floor / Lobby / W8",
+      "panel_size": "1056 x 669",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1056,
+      "height": 669
+    },
+    {
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 6,
+      "source_wall": "Ground Floor / Lobby / W8",
+      "destination_wall": "Ground Floor / Lobby / W8",
+      "panel_size": "1056 x 669",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 669,
+      "width": 1056,
+      "height": 669
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 1,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "1200 x 900",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 2,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "1200 x 900",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 3,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "1200 x 900",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 4,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "1200 x 900",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 5,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "1200 x 900",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 6,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "447 x 900",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 447,
+      "height": 900
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 7,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "1200 x 319",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 319
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 7,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "1200 x 319",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 319,
+      "width": 1200,
+      "height": 319
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 8,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "1200 x 319",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 319
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 8,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "1200 x 319",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 319,
+      "width": 1200,
+      "height": 319
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 9,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "1200 x 319",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 319
+    },
+    {
+      "panel_type": "Sculpt Panel",
+      "color": "Mint",
+      "thickness": "12",
+      "raw_size": "1200 x 900",
+      "floor": "First Floor",
+      "room": "Boardroom",
+      "sheet": 6,
+      "source_wall": "First Floor / Boardroom / W9",
+      "destination_wall": "First Floor / Boardroom / W9",
+      "panel_size": "447 x 319",
+      "status": "Offcut reused within same wall",
+      "x": 447,
+      "y": 0,
+      "width": 447,
+      "height": 319
+    }
+  ],
+  "fabric_summary": [
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "Chrome",
+      "roll_width": 1500,
+      "length_m": 7.783,
+      "length_mm": 7783,
+      "piece_count": 4,
+      "efficiency_pct": 65.295224634888
+    },
+    {
+      "fabric_name": "C | Strie | 820",
+      "color": "Chrome",
+      "roll_width": 3000,
+      "length_m": 2.52,
+      "length_mm": 2520,
+      "piece_count": 4,
+      "efficiency_pct": 65.7074074074074
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "length_m": 37.406,
+      "length_mm": 37406,
+      "piece_count": 18,
+      "efficiency_pct": 90.74521276189458
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "length_m": 6.741,
+      "length_mm": 6741,
+      "piece_count": 17,
+      "efficiency_pct": 84.5280225485833
+    }
+  ],
+  "fabric_details": [
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "Chrome",
+      "roll_width": 1500,
+      "strip": 1,
+      "position_x": 0,
+      "position_y": 0,
+      "strip_height": 2520,
+      "cut_width": 979,
+      "cut_height": 2520,
+      "cut_size": "979 x 2520",
+      "panel_size": "859 x 2400",
+      "wall": "First Floor / Lobby / W1",
+      "unused_width": 521
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "Chrome",
+      "roll_width": 1500,
+      "strip": 2,
+      "position_x": 0,
+      "position_y": 2520,
+      "strip_height": 1929,
+      "cut_width": 979,
+      "cut_height": 1929,
+      "cut_size": "979 x 1929",
+      "panel_size": "859 x 1809",
+      "wall": "First Floor / Lobby / W1",
+      "unused_width": 521
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "Chrome",
+      "roll_width": 1500,
+      "strip": 3,
+      "position_x": 0,
+      "position_y": 4449,
+      "strip_height": 1907,
+      "cut_width": 980,
+      "cut_height": 1907,
+      "cut_size": "980 x 1907",
+      "panel_size": "860 x 1787",
+      "wall": "First Floor / Lobby / W1",
+      "unused_width": 520
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "Chrome",
+      "roll_width": 1500,
+      "strip": 4,
+      "position_x": 0,
+      "position_y": 6356,
+      "strip_height": 1427,
+      "cut_width": 980,
+      "cut_height": 1427,
+      "cut_size": "980 x 1427",
+      "panel_size": "860 x 1307",
+      "wall": "First Floor / Lobby / W1",
+      "unused_width": 520
+    },
+    {
+      "fabric_name": "C | Strie | 820",
+      "color": "Chrome",
+      "roll_width": 3000,
+      "strip": 1,
+      "position_x": 0,
+      "position_y": 0,
+      "strip_height": 2520,
+      "cut_width": 1320,
+      "cut_height": 2520,
+      "cut_size": "1320 x 2520",
+      "panel_size": "1200 x 2400",
+      "wall": "First Floor / Boardroom / W3",
+      "unused_width": 1680
+    },
+    {
+      "fabric_name": "C | Strie | 820",
+      "color": "Chrome",
+      "roll_width": 3000,
+      "strip": 1,
+      "position_x": 1320,
+      "position_y": 0,
+      "strip_height": 2520,
+      "cut_width": 262,
+      "cut_height": 2520,
+      "cut_size": "262 x 2520",
+      "panel_size": "142 x 2400",
+      "wall": "First Floor / Boardroom / W3",
+      "unused_width": 1418
+    },
+    {
+      "fabric_name": "C | Strie | 820",
+      "color": "Chrome",
+      "roll_width": 3000,
+      "strip": 1,
+      "position_x": 1582,
+      "position_y": 0,
+      "strip_height": 620,
+      "cut_width": 1320,
+      "cut_height": 620,
+      "cut_size": "1320 x 620",
+      "panel_size": "1200 x 500",
+      "wall": "First Floor / Boardroom / W3",
+      "unused_width": 98
+    },
+    {
+      "fabric_name": "C | Strie | 820",
+      "color": "Chrome",
+      "roll_width": 3000,
+      "strip": 1,
+      "position_x": 1582,
+      "position_y": 620,
+      "strip_height": 620,
+      "cut_width": 262,
+      "cut_height": 620,
+      "cut_size": "262 x 620",
+      "panel_size": "142 x 500",
+      "wall": "First Floor / Boardroom / W3",
+      "unused_width": 1156
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 1,
+      "position_x": 0,
+      "position_y": 0,
+      "strip_height": 2820,
+      "cut_width": 1320,
+      "cut_height": 2820,
+      "cut_size": "1320 x 2820",
+      "panel_size": "1200 x 2700",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 2,
+      "position_x": 0,
+      "position_y": 2820,
+      "strip_height": 2820,
+      "cut_width": 1320,
+      "cut_height": 2820,
+      "cut_size": "1320 x 2820",
+      "panel_size": "1200 x 2700",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 3,
+      "position_x": 0,
+      "position_y": 5640,
+      "strip_height": 2820,
+      "cut_width": 1320,
+      "cut_height": 2820,
+      "cut_size": "1320 x 2820",
+      "panel_size": "1200 x 2700",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 4,
+      "position_x": 0,
+      "position_y": 8460,
+      "strip_height": 2820,
+      "cut_width": 1320,
+      "cut_height": 2820,
+      "cut_size": "1320 x 2820",
+      "panel_size": "1200 x 2700",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 5,
+      "position_x": 0,
+      "position_y": 11280,
+      "strip_height": 2820,
+      "cut_width": 1320,
+      "cut_height": 2820,
+      "cut_size": "1320 x 2820",
+      "panel_size": "1200 x 2700",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 6,
+      "position_x": 0,
+      "position_y": 14100,
+      "strip_height": 2820,
+      "cut_width": 1320,
+      "cut_height": 2820,
+      "cut_size": "1320 x 2820",
+      "panel_size": "1200 x 2700",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 7,
+      "position_x": 0,
+      "position_y": 16920,
+      "strip_height": 2820,
+      "cut_width": 1320,
+      "cut_height": 2820,
+      "cut_size": "1320 x 2820",
+      "panel_size": "1200 x 2700",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 8,
+      "position_x": 0,
+      "position_y": 19740,
+      "strip_height": 2820,
+      "cut_width": 1320,
+      "cut_height": 2820,
+      "cut_size": "1320 x 2820",
+      "panel_size": "1200 x 2700",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 9,
+      "position_x": 0,
+      "position_y": 22560,
+      "strip_height": 2820,
+      "cut_width": 1320,
+      "cut_height": 2820,
+      "cut_size": "1320 x 2820",
+      "panel_size": "1200 x 2700",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 10,
+      "position_x": 0,
+      "position_y": 25380,
+      "strip_height": 2820,
+      "cut_width": 1027,
+      "cut_height": 2820,
+      "cut_size": "1027 x 2820",
+      "panel_size": "907 x 2700",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 373
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 11,
+      "position_x": 0,
+      "position_y": 28200,
+      "strip_height": 2820,
+      "cut_width": 1027,
+      "cut_height": 2820,
+      "cut_size": "1027 x 2820",
+      "panel_size": "907 x 2700",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 373
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 12,
+      "position_x": 0,
+      "position_y": 31020,
+      "strip_height": 2258,
+      "cut_width": 1320,
+      "cut_height": 2258,
+      "cut_size": "1320 x 2258",
+      "panel_size": "1200 x 2138",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 13,
+      "position_x": 0,
+      "position_y": 33278,
+      "strip_height": 688,
+      "cut_width": 1320,
+      "cut_height": 688,
+      "cut_size": "1320 x 688",
+      "panel_size": "1200 x 568",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 14,
+      "position_x": 0,
+      "position_y": 33966,
+      "strip_height": 688,
+      "cut_width": 1320,
+      "cut_height": 688,
+      "cut_size": "1320 x 688",
+      "panel_size": "1200 x 568",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 15,
+      "position_x": 0,
+      "position_y": 34654,
+      "strip_height": 688,
+      "cut_width": 1320,
+      "cut_height": 688,
+      "cut_size": "1320 x 688",
+      "panel_size": "1200 x 568",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 16,
+      "position_x": 0,
+      "position_y": 35342,
+      "strip_height": 688,
+      "cut_width": 1320,
+      "cut_height": 688,
+      "cut_size": "1320 x 688",
+      "panel_size": "1200 x 568",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 17,
+      "position_x": 0,
+      "position_y": 36030,
+      "strip_height": 688,
+      "cut_width": 1320,
+      "cut_height": 688,
+      "cut_size": "1320 x 688",
+      "panel_size": "1200 x 568",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 80
+    },
+    {
+      "fabric_name": "A+ | Soho | 606",
+      "color": "Mint",
+      "roll_width": 1400,
+      "strip": 18,
+      "position_x": 0,
+      "position_y": 36718,
+      "strip_height": 688,
+      "cut_width": 1027,
+      "cut_height": 688,
+      "cut_size": "1027 x 688",
+      "panel_size": "907 x 568",
+      "wall": "Ground Floor / Studio / W4",
+      "unused_width": 373
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 1,
+      "position_x": 0,
+      "position_y": 0,
+      "strip_height": 1956,
+      "cut_width": 260,
+      "cut_height": 1956,
+      "cut_size": "260 x 1956",
+      "panel_size": "200 x 1896",
+      "wall": "First Floor / Lobby / W7",
+      "unused_width": 1240
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 1,
+      "position_x": 260,
+      "position_y": 0,
+      "strip_height": 1956,
+      "cut_width": 260,
+      "cut_height": 1956,
+      "cut_size": "260 x 1956",
+      "panel_size": "200 x 1896",
+      "wall": "First Floor / Lobby / W7",
+      "unused_width": 980
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 1,
+      "position_x": 520,
+      "position_y": 0,
+      "strip_height": 1956,
+      "cut_width": 260,
+      "cut_height": 1956,
+      "cut_size": "260 x 1956",
+      "panel_size": "200 x 1896",
+      "wall": "First Floor / Lobby / W7",
+      "unused_width": 720
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 1,
+      "position_x": 780,
+      "position_y": 0,
+      "strip_height": 1956,
+      "cut_width": 260,
+      "cut_height": 1956,
+      "cut_size": "260 x 1956",
+      "panel_size": "200 x 1896",
+      "wall": "First Floor / Lobby / W7",
+      "unused_width": 460
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 1,
+      "position_x": 1040,
+      "position_y": 0,
+      "strip_height": 1956,
+      "cut_width": 260,
+      "cut_height": 1956,
+      "cut_size": "260 x 1956",
+      "panel_size": "200 x 1896",
+      "wall": "First Floor / Lobby / W7",
+      "unused_width": 200
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 2,
+      "position_x": 0,
+      "position_y": 1956,
+      "strip_height": 1956,
+      "cut_width": 260,
+      "cut_height": 1956,
+      "cut_size": "260 x 1956",
+      "panel_size": "200 x 1896",
+      "wall": "First Floor / Lobby / W7",
+      "unused_width": 1240
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 2,
+      "position_x": 260,
+      "position_y": 1956,
+      "strip_height": 1956,
+      "cut_width": 260,
+      "cut_height": 1956,
+      "cut_size": "260 x 1956",
+      "panel_size": "200 x 1896",
+      "wall": "First Floor / Lobby / W7",
+      "unused_width": 980
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 2,
+      "position_x": 520,
+      "position_y": 1956,
+      "strip_height": 1956,
+      "cut_width": 260,
+      "cut_height": 1956,
+      "cut_size": "260 x 1956",
+      "panel_size": "200 x 1896",
+      "wall": "First Floor / Lobby / W7",
+      "unused_width": 720
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 2,
+      "position_x": 780,
+      "position_y": 1956,
+      "strip_height": 1956,
+      "cut_width": 260,
+      "cut_height": 1956,
+      "cut_size": "260 x 1956",
+      "panel_size": "200 x 1896",
+      "wall": "First Floor / Lobby / W7",
+      "unused_width": 460
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 2,
+      "position_x": 1040,
+      "position_y": 1956,
+      "strip_height": 1956,
+      "cut_width": 254,
+      "cut_height": 1956,
+      "cut_size": "254 x 1956",
+      "panel_size": "194 x 1896",
+      "wall": "First Floor / Lobby / W7",
+      "unused_width": 206
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 2,
+      "position_x": 1300,
+      "position_y": 0,
+      "strip_height": 1956,
+      "cut_width": 135,
+      "cut_height": 1956,
+      "cut_size": "135 x 1956",
+      "panel_size": "75 x 1896",
+      "wall": "First Floor / Lobby / W7",
+      "unused_width": 65
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 3,
+      "position_x": 0,
+      "position_y": 3912,
+      "strip_height": 579,
+      "cut_width": 1320,
+      "cut_height": 579,
+      "cut_size": "1320 x 579",
+      "panel_size": "1200 x 459",
+      "wall": "First Floor / Lobby / W10",
+      "unused_width": 180
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 4,
+      "position_x": 0,
+      "position_y": 4491,
+      "strip_height": 579,
+      "cut_width": 1320,
+      "cut_height": 579,
+      "cut_size": "1320 x 579",
+      "panel_size": "1200 x 459",
+      "wall": "First Floor / Lobby / W10",
+      "unused_width": 180
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 5,
+      "position_x": 0,
+      "position_y": 5070,
+      "strip_height": 579,
+      "cut_width": 1320,
+      "cut_height": 579,
+      "cut_size": "1320 x 579",
+      "panel_size": "1200 x 459",
+      "wall": "First Floor / Lobby / W10",
+      "unused_width": 180
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 6,
+      "position_x": 0,
+      "position_y": 5649,
+      "strip_height": 579,
+      "cut_width": 413,
+      "cut_height": 579,
+      "cut_size": "413 x 579",
+      "panel_size": "293 x 459",
+      "wall": "First Floor / Lobby / W10",
+      "unused_width": 1087
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 7,
+      "position_x": 0,
+      "position_y": 6228,
+      "strip_height": 294,
+      "cut_width": 1320,
+      "cut_height": 294,
+      "cut_size": "1320 x 294",
+      "panel_size": "1200 x 174",
+      "wall": "First Floor / Lobby / W10",
+      "unused_width": 180
+    },
+    {
+      "fabric_name": "B | Felix | Goldenrod",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 8,
+      "position_x": 0,
+      "position_y": 6522,
+      "strip_height": 219,
+      "cut_width": 1320,
+      "cut_height": 219,
+      "cut_size": "1320 x 219",
+      "panel_size": "1200 x 99",
+      "wall": "First Floor / Lobby / W10",
+      "unused_width": 180
+    }
+  ],
+  "sales_rows": [
+    [1, "Arcstick A", "", "Custom", "35mm", 3.923, 3.923, 0.0],
+    [2, "Fabric Panel", "D-02", "1220 x 2440", "12", 5.418, 11.907, 1.1978],
+    [3, "Plain Panel", "D-01", "1220 x 3040", "12", 2.078, 7.418, 2.5689],
+    [4, "Plain Panel", "D-03", "1220 x 2740", "12", 3.297, 10.028, 2.0414],
+    [5, "Plain Panel", "D-03", "1220 x 3040", "12", 15.796, 22.253, 0.4088],
+    [6, "Plush", "", "Custom", "35mm", 1.599, 1.599, 0.0],
+    [7, "Print Panel", "D-02", "1220 x 2740", "12", 20.741, 26.742, 0.2893],
+    [8, "Print Panel", "D-03", "1220 x 2740", "12", 39.951, 46.799, 0.1714],
+    [9, "Sculpt Panel", "D-01", "1220 x 2440", "12", 7.899, 11.907, 0.5074],
+    [10, "Sculpt Panel", "D-02", "1220 x 2440", "12", 2.348, 8.93, 2.8042],
+    [11, "Sculpt Panel", "D-03", "1200 x 900", "12", 8.666, 11.88, 0.3708]
+  ],
+  "purchase_rows": [
+    [1, "Colorline", "Graphite", "Cobalt", "1220 x 2440", "12", "Sheets", 4.0, 5],
+    [2, "Colorline", "Graphite", "Cobalt", "1220 x 3040", "12", "Sheets", 2.0, 3],
+    [3, "Colorline", "Ivory", "Chrome", "1220 x 2440", "12", "Sheets", 3.0, 4],
+    [4, "Colorline", "Ivory", "Chrome", "1220 x 2740", "12", "Sheets", 8.0, 9],
+    [5, "Colorline", "Sand", "Mint", "1200 x 900", "12", "Sheets", 11.0, 12],
+    [6, "Colorline", "Sand", "Mint", "1220 x 2740", "12", "Sheets", 17.0, 18],
+    [7, "Colorline", "Sand", "Mint", "1220 x 3040", "12", "Sheets", 6.0, 7],
+    [8, "Fabric", "A+ | Soho | 606", "", "Roll 1400 mm", "", "Running meters", 37.406, 39.276],
+    [9, "Fabric", "B | Felix | Goldenrod", "", "Roll 1500 mm", "", "Running meters", 14.524, 15.25],
+    [10, "Fabric", "Walnut", "Strie", "Roll 3000 mm", "", "Running meters", 2.52, 2.646]
+  ]
+}

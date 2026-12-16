@@ -1,0 +1,159 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 6824,
+      "height": 702,
+      "panel_type": "Plain Panel",
+      "color": "C SW 02",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1364,
+          "height": 398,
+          "left": 1294,
+          "bottom": 107
+        },
+        {
+          "name": "Opening 2",
+          "width": 799,
+          "height": 697,
+          "left": 4991,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C SW 02"
+    },
+    {
+      "reference": "W2",
+      "width": 10611,
+      "height": 3017,
+      "panel_type": "Sculpt Panel",
+      "color": "Sand",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1111,
+          "height": 386,
+          "left": 2435,
+          "bottom": 765
+        },
+        {
+          "name": "Opening 2",
+          "width": 1803,
+          "height": 876,
+          "left": 316,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W3",
+      "width": 13411,
+      "height": 3063,
+      "panel_type": "Plain Panel",
+      "color": "C FC 02",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    },
+    {
+      "reference": "W4",
+      "width": 8538,
+      "height": 2335,
+      "panel_type": "Fabric Panel",
+      "color": "Chrome",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "E | Arik | 617",
+      "drawing_color_code": "D-04",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    }
+  ],
+  "fabric_master": {
+    "E | Arik | 617": 1400
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "9",
+      "project_color": "Ivory",
+      "series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Colorline Gradients",
+      "colorline_name": "C SW 02"
+    },
+    {
+      "drawing_code": "D-03",
+      "thickness": "12",
+      "project_color": "Sand",
+      "series": "",
+      "colorline_name": ""
+    },
+    {
+      "drawing_code": "D-04",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Chrome"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "E | Arik | 617",
+      "drawing_code": "F-01",
+      "project_color": "Walnut",
+      "senses_color": "Arik"
+    }
+  ]
+}

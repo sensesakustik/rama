@@ -1,0 +1,306 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 3319,
+      "height": 1650,
+      "panel_type": "Print Panel",
+      "color": "Terracota",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1688,
+          "height": 1136,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 2",
+          "width": 565,
+          "height": 221,
+          "left": 226,
+          "bottom": 1219
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Tweed | 400",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "reference": "W2",
+      "width": 2706,
+      "height": 4488,
+      "panel_type": "Plain Panel",
+      "color": "Terracota",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 474,
+          "height": 1156,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "reference": "W3",
+      "width": 11302,
+      "height": 5384,
+      "panel_type": "Cara Tribe",
+      "color": "Terracota",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 101",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "reference": "W4",
+      "width": 10690,
+      "height": 2667,
+      "panel_type": "Cara",
+      "color": "Leaf",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1799,
+          "height": 632,
+          "left": 4800,
+          "bottom": 1482
+        },
+        {
+          "name": "Opening 2",
+          "width": 1787,
+          "height": 731,
+          "left": 2400,
+          "bottom": 1039
+        },
+        {
+          "name": "Opening 3",
+          "width": 1148,
+          "height": 2208,
+          "left": 8803,
+          "bottom": 155
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Leaf"
+    },
+    {
+      "reference": "W5",
+      "width": 5130,
+      "height": 1549,
+      "panel_type": "Plain Panel",
+      "color": "Leaf",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 135,
+          "height": 1076,
+          "left": 4360,
+          "bottom": 361
+        },
+        {
+          "name": "Opening 2",
+          "width": 1654,
+          "height": 788,
+          "left": 706,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Leaf"
+    },
+    {
+      "reference": "W6",
+      "width": 4338,
+      "height": 5042,
+      "panel_type": "Plain Panel",
+      "color": "Terracota",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 441,
+          "height": 1066,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "reference": "W7",
+      "width": 8310,
+      "height": 4552,
+      "panel_type": "Cara",
+      "color": "Leaf",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 664,
+          "height": 1363,
+          "left": 4157,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 101",
+      "drawing_color_code": "D-01",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "colorline_series": "Project Series",
+      "colorline_name": "Leaf"
+    },
+    {
+      "reference": "W8",
+      "width": 3642,
+      "height": 3247,
+      "panel_type": "Plain Panel",
+      "color": "Terracota",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1691,
+          "height": 1749,
+          "left": 69,
+          "bottom": 130
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Terracota"
+    },
+    {
+      "reference": "W9",
+      "width": 5423,
+      "height": 1732,
+      "panel_type": "Sculpt Panel",
+      "color": "Terracota",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1457,
+          "height": 1647,
+          "left": 1200,
+          "bottom": 41
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Terracota"
+    }
+  ],
+  "fabric_master": {
+    "A+ | Soho | 101": 3000,
+    "A | Tweed | 400": 1500
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "25",
+      "project_color": "Ivory",
+      "series": "Project Series",
+      "colorline_name": "Leaf"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "25",
+      "project_color": "Sand",
+      "series": "Standard Series",
+      "colorline_name": "Terracota"
+    }
+  ],
+  "fabric_color_mappings": []
+}

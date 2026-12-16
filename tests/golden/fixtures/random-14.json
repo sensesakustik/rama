@@ -1,0 +1,253 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 2788,
+      "height": 4816,
+      "panel_type": "Plain Panel",
+      "color": "C FC 02",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "B | Buckley | Toffee",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    },
+    {
+      "reference": "W2",
+      "width": 6763,
+      "height": 5078,
+      "panel_type": "Sculpt Panel",
+      "color": "C FC 02",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1591,
+          "height": 842,
+          "left": 3986,
+          "bottom": 1587
+        },
+        {
+          "name": "Opening 2",
+          "width": 2085,
+          "height": 1252,
+          "left": 0,
+          "bottom": 0
+        },
+        {
+          "name": "Opening 3",
+          "width": 584,
+          "height": 214,
+          "left": 1200,
+          "bottom": 4307
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    },
+    {
+      "reference": "W3",
+      "width": 8094,
+      "height": 4066,
+      "panel_type": "Print Panel",
+      "color": "C FC 02",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1067,
+          "height": 1940,
+          "left": 0,
+          "bottom": 2003
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    },
+    {
+      "reference": "W4",
+      "width": 9479,
+      "height": 3314,
+      "panel_type": "Plush",
+      "color": "",
+      "sheet_width": 1200,
+      "sheet_height": 2700,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1556,
+          "height": 1338,
+          "left": 0,
+          "bottom": 1286
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 604",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W5",
+      "width": 155,
+      "height": 5100,
+      "panel_type": "Fabric Panel",
+      "color": "C FC 02",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 604",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    },
+    {
+      "reference": "W6",
+      "width": 4484,
+      "height": 1794,
+      "panel_type": "Cara Ribbed",
+      "color": "C FC 02",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 229,
+          "height": 1249,
+          "left": 4162,
+          "bottom": 202
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    },
+    {
+      "reference": "W7",
+      "width": 4201,
+      "height": 5568,
+      "panel_type": "Plain Panel",
+      "color": "C FC 02",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    },
+    {
+      "reference": "W8",
+      "width": 2209,
+      "height": 4762,
+      "panel_type": "Cara Opera",
+      "color": "C FC 02",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 627,
+          "height": 1922,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    }
+  ],
+  "fabric_master": {
+    "B | Buckley | Toffee": 1800,
+    "A+ | Soho | 604": 1800
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Graphite",
+      "series": "Colorline Gradients",
+      "colorline_name": "C FC 02"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "B | Buckley | Toffee",
+      "drawing_code": "F-01",
+      "project_color": "Mist",
+      "senses_color": "Buckley"
+    },
+    {
+      "fabric_name": "A+ | Soho | 604",
+      "drawing_code": "F-02",
+      "project_color": "Ivory",
+      "senses_color": "Soho"
+    }
+  ]
+}

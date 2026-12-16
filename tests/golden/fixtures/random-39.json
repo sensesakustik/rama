@@ -1,0 +1,461 @@
+{
+  "walls": [
+    {
+      "reference": "W1",
+      "width": 7208,
+      "height": 2409,
+      "panel_type": "Sculpt Panel",
+      "color": "Chrome",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W2",
+      "width": 13271,
+      "height": 2866,
+      "panel_type": "Sculpt Panel",
+      "color": "C MC 01",
+      "sheet_width": 689,
+      "sheet_height": 2187,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1868,
+          "height": 389,
+          "left": 4877,
+          "bottom": 964
+        },
+        {
+          "name": "Opening 2",
+          "width": 506,
+          "height": 1727,
+          "left": 7200,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C MC 01"
+    },
+    {
+      "reference": "W3",
+      "width": 10362,
+      "height": 2111,
+      "panel_type": "Cara Ribbed",
+      "color": "Chrome",
+      "sheet_width": 1220,
+      "sheet_height": 2740,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W4",
+      "width": 8490,
+      "height": 2603,
+      "panel_type": "Print Panel",
+      "color": "Chrome",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W5",
+      "width": 1185,
+      "height": 2120,
+      "panel_type": "Cara Tribe",
+      "color": "Chrome",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1029,
+          "height": 1795,
+          "left": 0,
+          "bottom": 104
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W6",
+      "width": 8942,
+      "height": 1091,
+      "panel_type": "Fabric Panel",
+      "color": "C MC 01",
+      "sheet_width": 1200,
+      "sheet_height": 900,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 696,
+          "height": 751,
+          "left": 7277,
+          "bottom": 103
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "C | Strie | 809",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C MC 01"
+    },
+    {
+      "reference": "W7",
+      "width": 442,
+      "height": 5232,
+      "panel_type": "Cara Leaf",
+      "color": "Chrome",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Boardroom",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W8",
+      "width": 12360,
+      "height": 1021,
+      "panel_type": "Plain Panel",
+      "color": "Chrome",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Lobby",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 264,
+          "height": 740,
+          "left": 3600,
+          "bottom": 226
+        },
+        {
+          "name": "Opening 2",
+          "width": 608,
+          "height": 233,
+          "left": 0,
+          "bottom": 0
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W9",
+      "width": 5797,
+      "height": 1956,
+      "panel_type": "Arcstick A",
+      "color": "",
+      "sheet_width": 200,
+      "sheet_height": 2700,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 793,
+          "height": 655,
+          "left": 0,
+          "bottom": 38
+        },
+        {
+          "name": "Opening 2",
+          "width": 2074,
+          "height": 523,
+          "left": 0,
+          "bottom": 1251
+        },
+        {
+          "name": "Opening 3",
+          "width": 1562,
+          "height": 527,
+          "left": 3600,
+          "bottom": 1010
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "C | Strie | 809",
+      "drawing_color_code": "",
+      "thickness": "",
+      "project_color": "",
+      "colorline_series": "",
+      "colorline_name": ""
+    },
+    {
+      "reference": "W10",
+      "width": 604,
+      "height": 4244,
+      "panel_type": "Sculpt Panel",
+      "color": "C MC 01",
+      "sheet_width": 612,
+      "sheet_height": 2602,
+      "room": "Boardroom",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 442,
+          "height": 472,
+          "left": 145,
+          "bottom": 2311
+        },
+        {
+          "name": "Opening 2",
+          "width": 281,
+          "height": 1185,
+          "left": 0,
+          "bottom": 697
+        }
+      ],
+      "has_fabric": true,
+      "fabric_name": "A | Quartz | 906",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C MC 01"
+    },
+    {
+      "reference": "W11",
+      "width": 1558,
+      "height": 402,
+      "panel_type": "Sculpt Panel",
+      "color": "C MC 01",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Lobby",
+      "floor": "Ground Floor",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1073,
+          "height": 346,
+          "left": 425,
+          "bottom": 7
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C MC 01"
+    },
+    {
+      "reference": "W12",
+      "width": 13948,
+      "height": 3601,
+      "panel_type": "Plain Panel",
+      "color": "C MC 01",
+      "sheet_width": 1220,
+      "sheet_height": 3040,
+      "room": "Studio",
+      "floor": "Ground Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 367,
+          "height": 971,
+          "left": 0,
+          "bottom": 640
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C MC 01"
+    },
+    {
+      "reference": "W13",
+      "width": 10055,
+      "height": 779,
+      "panel_type": "Cara Lagom",
+      "color": "Chrome",
+      "sheet_width": 600,
+      "sheet_height": 600,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 2118,
+          "height": 337,
+          "left": 0,
+          "bottom": 251
+        },
+        {
+          "name": "Opening 2",
+          "width": 132,
+          "height": 267,
+          "left": 8400,
+          "bottom": 353
+        },
+        {
+          "name": "Opening 3",
+          "width": 301,
+          "height": 620,
+          "left": 7200,
+          "bottom": 137
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "reference": "W14",
+      "width": 12869,
+      "height": 2558,
+      "panel_type": "Print Panel",
+      "color": "C MC 01",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "Studio",
+      "floor": "First Floor",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "deductions": [
+        {
+          "name": "Opening 1",
+          "width": 1610,
+          "height": 1557,
+          "left": 6973,
+          "bottom": 712
+        }
+      ],
+      "has_fabric": false,
+      "fabric_name": "",
+      "drawing_color_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "colorline_series": "Colorline Gradients",
+      "colorline_name": "C MC 01"
+    }
+  ],
+  "fabric_master": {
+    "C | Strie | 809": 1400,
+    "A | Quartz | 906": 1500
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "D-01",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "Chrome"
+    },
+    {
+      "drawing_code": "D-02",
+      "thickness": "9",
+      "project_color": "Sand",
+      "series": "Colorline Gradients",
+      "colorline_name": "C MC 01"
+    }
+  ],
+  "fabric_color_mappings": [
+    {
+      "fabric_name": "C | Strie | 809",
+      "drawing_code": "F-01",
+      "project_color": "Ivory",
+      "senses_color": "Strie"
+    },
+    {
+      "fabric_name": "A | Quartz | 906",
+      "drawing_code": "F-02",
+      "project_color": "Client Blue",
+      "senses_color": "Quartz"
+    }
+  ]
+}

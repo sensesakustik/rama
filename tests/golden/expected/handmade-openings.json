@@ -1,0 +1,1541 @@
+{
+  "rows": [
+    {
+      "identity": "Ground Floor / Lobby / Window",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "widths": [1200, 1200, 1200],
+      "heights": [2700],
+      "panel_count": 3,
+      "piece_rects": [
+        [0, 0, 1200, 2700, true, 2700000],
+        [1200, 0, 1200, 2700, false, 3240000],
+        [2400, 0, 1200, 2700, false, 3240000]
+      ],
+      "piece_sizes": [
+        [1200, 2700],
+        [1200, 2700],
+        [1200, 2700]
+      ],
+      "deductions": [{ "name": "Window", "width": 600, "height": 900, "left": 300, "bottom": 1000 }],
+      "deduction_area": 5.812511625023251,
+      "gross_area": 104.62520925041851,
+      "laid_area": 98.81269762539526,
+      "sheet_area": 35.98159974097726,
+      "wall_sheet_count": 3,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 1,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "Ground Floor / Lobby / Door",
+      "method": "Continuous Layout",
+      "reuse_enabled": true,
+      "widths": [1200, 1200, 1200, 1200],
+      "heights": [3000],
+      "panel_count": 4,
+      "piece_rects": [
+        [0, 0, 1200, 3000, true, 3180000],
+        [1200, 0, 1200, 3000, true, 1920000],
+        [2400, 0, 1200, 3000, true, 3590000],
+        [3600, 0, 1200, 3000, false, 3600000]
+      ],
+      "piece_sizes": [
+        [1200, 3000],
+        [1200, 3000],
+        [1200, 3000],
+        [1200, 3000]
+      ],
+      "deductions": [
+        { "name": "Door", "width": 1000, "height": 2100, "left": 1000, "bottom": 0 },
+        { "name": "Switch", "width": 100, "height": 100, "left": 3000, "bottom": 1200 }
+      ],
+      "deduction_area": 22.711850979257516,
+      "gross_area": 155.00031000062,
+      "laid_area": 132.28845902136248,
+      "sheet_area": 39.921190953493024,
+      "wall_sheet_count": 4,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 3,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "Ground Floor / Lobby / Cara",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "widths": [1200, 1200, 1200, 1200, 200],
+      "heights": [2600],
+      "panel_count": 5,
+      "piece_rects": [
+        [0, 0, 1200, 2600, false, 3120000],
+        [1200, 0, 1200, 2600, false, 3120000],
+        [2400, 0, 1200, 2600, false, 3120000],
+        [3600, 0, 1200, 2600, false, 3120000],
+        [4800, 0, 200, 2600, false, 520000]
+      ],
+      "piece_sizes": [
+        [1200, 2600],
+        [1200, 2600],
+        [1200, 2600],
+        [1200, 2600],
+        [200, 2600]
+      ],
+      "deductions": [],
+      "deduction_area": 0.0,
+      "gross_area": 139.9308354172264,
+      "laid_area": 139.9308354172264,
+      "sheet_area": 35.98159974097726,
+      "wall_sheet_count": 5,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 0,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "Ground Floor / Studio / Slats",
+      "method": "Continuous Layout",
+      "reuse_enabled": false,
+      "widths": [200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 133],
+      "heights": [2700, 300],
+      "panel_count": 34,
+      "piece_rects": [
+        [0, 0, 200, 2700, false, 540000],
+        [0, 2700, 200, 300, false, 60000],
+        [200, 0, 200, 2700, false, 540000],
+        [200, 2700, 200, 300, false, 60000],
+        [400, 0, 200, 2700, false, 540000],
+        [400, 2700, 200, 300, false, 60000],
+        [600, 0, 200, 2700, false, 540000],
+        [600, 2700, 200, 300, false, 60000],
+        [800, 0, 200, 2700, false, 540000],
+        [800, 2700, 200, 300, false, 60000],
+        [1000, 0, 200, 2700, false, 540000],
+        [1000, 2700, 200, 300, false, 60000],
+        [1200, 0, 200, 2700, false, 540000],
+        [1200, 2700, 200, 300, false, 60000],
+        [1400, 0, 200, 2700, false, 540000],
+        [1400, 2700, 200, 300, false, 60000],
+        [1600, 0, 200, 2700, false, 540000],
+        [1600, 2700, 200, 300, false, 60000],
+        [1800, 0, 200, 2700, false, 540000],
+        [1800, 2700, 200, 300, false, 60000],
+        [2000, 0, 200, 2700, false, 540000],
+        [2000, 2700, 200, 300, false, 60000],
+        [2200, 0, 200, 2700, false, 540000],
+        [2200, 2700, 200, 300, false, 60000],
+        [2400, 0, 200, 2700, false, 540000],
+        [2400, 2700, 200, 300, false, 60000],
+        [2600, 0, 200, 2700, false, 540000],
+        [2600, 2700, 200, 300, false, 60000],
+        [2800, 0, 200, 2700, false, 540000],
+        [2800, 2700, 200, 300, false, 60000],
+        [3000, 0, 200, 2700, false, 540000],
+        [3000, 2700, 200, 300, false, 60000],
+        [3200, 0, 133, 2700, false, 359100],
+        [3200, 2700, 133, 300, false, 39900]
+      ],
+      "piece_sizes": [
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [200, 2700],
+        [200, 300],
+        [133, 2700],
+        [133, 300]
+      ],
+      "deductions": [],
+      "deduction_area": 0.0,
+      "gross_area": 107.62834025668052,
+      "laid_area": 107.62834025668052,
+      "sheet_area": 5.812511625023251,
+      "wall_sheet_count": 0,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 0,
+      "custom_panel_count": 34
+    },
+    {
+      "identity": "Ground Floor / Studio / Plush",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "widths": [834, 833, 833],
+      "heights": [2700],
+      "panel_count": 3,
+      "piece_rects": [
+        [0, 0, 834, 2700, false, 2251800],
+        [834, 0, 833, 2700, false, 2249100],
+        [1667, 0, 833, 2700, false, 2249100]
+      ],
+      "piece_sizes": [
+        [834, 2700],
+        [833, 2700],
+        [833, 2700]
+      ],
+      "deductions": [],
+      "deduction_area": 0.0,
+      "gross_area": 72.65639531279064,
+      "laid_area": 72.65639531279064,
+      "sheet_area": 34.8750697501395,
+      "wall_sheet_count": 0,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 0,
+      "custom_panel_count": 3
+    },
+    {
+      "identity": "Ground Floor / Studio / Fabric",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "widths": [1200, 1200],
+      "heights": [2400],
+      "panel_count": 2,
+      "piece_rects": [
+        [0, 0, 1200, 2400, false, 2880000],
+        [1200, 0, 1200, 2400, false, 2880000]
+      ],
+      "piece_sizes": [
+        [1200, 2400],
+        [1200, 2400]
+      ],
+      "deductions": [],
+      "deduction_area": 0.0,
+      "gross_area": 62.00012400024801,
+      "laid_area": 62.00012400024801,
+      "sheet_area": 32.0420085284615,
+      "wall_sheet_count": 2,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 0,
+      "custom_panel_count": null
+    },
+    {
+      "identity": "Ground Floor / Studio / No reuse",
+      "method": "Equal Division",
+      "reuse_enabled": false,
+      "widths": [834, 833, 833],
+      "heights": [2400, 100],
+      "panel_count": 6,
+      "piece_rects": [
+        [0, 0, 834, 2400, false, 2001600],
+        [0, 2400, 834, 100, false, 83400],
+        [834, 0, 833, 2400, false, 1999200],
+        [834, 2400, 833, 100, false, 83300],
+        [1667, 0, 833, 2400, false, 1999200],
+        [1667, 2400, 833, 100, false, 83300]
+      ],
+      "piece_sizes": [
+        [834, 2400],
+        [834, 100],
+        [833, 2400],
+        [833, 100],
+        [833, 2400],
+        [833, 100]
+      ],
+      "deductions": [],
+      "deduction_area": 0.0,
+      "gross_area": 67.27444010443577,
+      "laid_area": 67.27444010443577,
+      "sheet_area": 32.0420085284615,
+      "wall_sheet_count": 6,
+      "reuse_count": 0,
+      "full_sheet_cut_count": 0,
+      "custom_panel_count": null
+    }
+  ],
+  "groups": [
+    {
+      "key_repr": "('White', 'Plain Panel', (1220, 2740), '12')",
+      "sheets": 2,
+      "raw_area": 71.96319948195452,
+      "laid_area": 69.750139500279,
+      "wall_refs": "Ground Floor / Lobby / Window",
+      "thickness": "12",
+      "reuse_enabled": true,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / Window",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / Window",
+              "destination_wall": "Ground Floor / Lobby / Window",
+              "panel_size": "1200 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2740],
+            [0, 2700, 1200, 40]
+          ],
+          "utilization_pct": 96.92473375613258
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / Window",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Lobby / Window",
+              "destination_wall": "Ground Floor / Lobby / Window",
+              "panel_size": "1200 x 2700",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2700
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2740],
+            [0, 2700, 1200, 40]
+          ],
+          "utilization_pct": 96.92473375613258
+        }
+      ]
+    },
+    {
+      "key_repr": "('Ivory', 'Plain Panel', (1220, 3040), '12')",
+      "sheets": 1,
+      "raw_area": 39.921190953493024,
+      "laid_area": 38.750077500155,
+      "wall_refs": "Ground Floor / Lobby / Door",
+      "thickness": "12",
+      "reuse_enabled": true,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Lobby / Door",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / Door",
+              "destination_wall": "Ground Floor / Lobby / Door",
+              "panel_size": "1200 x 3000",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 3000
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 3040],
+            [0, 3000, 1200, 40]
+          ],
+          "utilization_pct": 97.06643658326144
+        }
+      ]
+    },
+    {
+      "key_repr": "('White', 'Fabric Panel', (1220, 2440), '12')",
+      "sheets": 2,
+      "raw_area": 64.084017056923,
+      "laid_area": 62.00012400024801,
+      "wall_refs": "Ground Floor / Studio / Fabric",
+      "thickness": "12",
+      "reuse_enabled": true,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2440,
+          "owner": "Ground Floor / Studio / Fabric",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Studio / Fabric",
+              "destination_wall": "Ground Floor / Studio / Fabric",
+              "panel_size": "1200 x 2400",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2400
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2400],
+            [0, 2400, 1220, 40]
+          ],
+          "utilization_pct": 96.74818597151304
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2440,
+          "owner": "Ground Floor / Studio / Fabric",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Studio / Fabric",
+              "destination_wall": "Ground Floor / Studio / Fabric",
+              "panel_size": "1200 x 2400",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2400
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2400],
+            [0, 2400, 1220, 40]
+          ],
+          "utilization_pct": 96.74818597151304
+        }
+      ]
+    },
+    {
+      "key_repr": "('White', 'Cara Brick', (1220, 2740), '12', 'Direct allocation')",
+      "sheets": 5,
+      "raw_area": 179.9079987048863,
+      "laid_area": 139.9308354172264,
+      "wall_refs": "Ground Floor / Lobby / Cara",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / Cara",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / Cara",
+              "destination_wall": "Ground Floor / Lobby / Cara",
+              "panel_size": "1200 x 2600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2600
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2600],
+            [0, 2600, 1220, 140]
+          ],
+          "utilization_pct": 93.33492880220174
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / Cara",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Lobby / Cara",
+              "destination_wall": "Ground Floor / Lobby / Cara",
+              "panel_size": "1200 x 2600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2600
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2600],
+            [0, 2600, 1220, 140]
+          ],
+          "utilization_pct": 93.33492880220174
+        },
+        {
+          "sheet_no": 3,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / Cara",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "Ground Floor / Lobby / Cara",
+              "destination_wall": "Ground Floor / Lobby / Cara",
+              "panel_size": "1200 x 2600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2600
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2600],
+            [0, 2600, 1220, 140]
+          ],
+          "utilization_pct": 93.33492880220174
+        },
+        {
+          "sheet_no": 4,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / Cara",
+          "placed": [
+            {
+              "sheet": 4,
+              "source_wall": "Ground Floor / Lobby / Cara",
+              "destination_wall": "Ground Floor / Lobby / Cara",
+              "panel_size": "1200 x 2600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 2600
+            }
+          ],
+          "free": [
+            [1200, 0, 20, 2600],
+            [0, 2600, 1220, 140]
+          ],
+          "utilization_pct": 93.33492880220174
+        },
+        {
+          "sheet_no": 5,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / Cara",
+          "placed": [
+            {
+              "sheet": 5,
+              "source_wall": "Ground Floor / Lobby / Cara",
+              "destination_wall": "Ground Floor / Lobby / Cara",
+              "panel_size": "200 x 2600",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 200,
+              "height": 2600
+            }
+          ],
+          "free": [
+            [200, 0, 1020, 2740],
+            [0, 2600, 200, 140]
+          ],
+          "utilization_pct": 15.555821467033626
+        }
+      ]
+    },
+    {
+      "key_repr": "('White', 'Plain Panel', (1220, 2440), '12', 'Direct allocation')",
+      "sheets": 6,
+      "raw_area": 192.25205117076902,
+      "laid_area": 67.27444010443578,
+      "wall_refs": "Ground Floor / Studio / No reuse",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2440,
+          "owner": "Ground Floor / Studio / No reuse",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Studio / No reuse",
+              "destination_wall": "Ground Floor / Studio / No reuse",
+              "panel_size": "834 x 2400",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 2400
+            }
+          ],
+          "free": [
+            [834, 0, 386, 2440],
+            [0, 2400, 834, 40]
+          ],
+          "utilization_pct": 67.23998925020156
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 2440,
+          "owner": "Ground Floor / Studio / No reuse",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Studio / No reuse",
+              "destination_wall": "Ground Floor / Studio / No reuse",
+              "panel_size": "834 x 100",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 100
+            }
+          ],
+          "free": [
+            [834, 0, 386, 100],
+            [0, 100, 1220, 2340]
+          ],
+          "utilization_pct": 2.8016662187583985
+        },
+        {
+          "sheet_no": 3,
+          "width": 1220,
+          "height": 2440,
+          "owner": "Ground Floor / Studio / No reuse",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "Ground Floor / Studio / No reuse",
+              "destination_wall": "Ground Floor / Studio / No reuse",
+              "panel_size": "833 x 2400",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 833,
+              "height": 2400
+            }
+          ],
+          "free": [
+            [833, 0, 387, 2440],
+            [0, 2400, 833, 40]
+          ],
+          "utilization_pct": 67.15936576189196
+        },
+        {
+          "sheet_no": 4,
+          "width": 1220,
+          "height": 2440,
+          "owner": "Ground Floor / Studio / No reuse",
+          "placed": [
+            {
+              "sheet": 4,
+              "source_wall": "Ground Floor / Studio / No reuse",
+              "destination_wall": "Ground Floor / Studio / No reuse",
+              "panel_size": "833 x 100",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 833,
+              "height": 100
+            }
+          ],
+          "free": [
+            [833, 0, 387, 100],
+            [0, 100, 1220, 2340]
+          ],
+          "utilization_pct": 2.7983069067454984
+        },
+        {
+          "sheet_no": 5,
+          "width": 1220,
+          "height": 2440,
+          "owner": "Ground Floor / Studio / No reuse",
+          "placed": [
+            {
+              "sheet": 5,
+              "source_wall": "Ground Floor / Studio / No reuse",
+              "destination_wall": "Ground Floor / Studio / No reuse",
+              "panel_size": "833 x 2400",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 833,
+              "height": 2400
+            }
+          ],
+          "free": [
+            [833, 0, 387, 2440],
+            [0, 2400, 833, 40]
+          ],
+          "utilization_pct": 67.15936576189196
+        },
+        {
+          "sheet_no": 6,
+          "width": 1220,
+          "height": 2440,
+          "owner": "Ground Floor / Studio / No reuse",
+          "placed": [
+            {
+              "sheet": 6,
+              "source_wall": "Ground Floor / Studio / No reuse",
+              "destination_wall": "Ground Floor / Studio / No reuse",
+              "panel_size": "833 x 100",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 833,
+              "height": 100
+            }
+          ],
+          "free": [
+            [833, 0, 387, 100],
+            [0, 100, 1220, 2340]
+          ],
+          "utilization_pct": 2.7983069067454984
+        }
+      ]
+    },
+    {
+      "key_repr": "('White', 'Plain Panel', (1220, 2740), '12', 'Full-sheet deduction cuts')",
+      "sheets": 1,
+      "raw_area": 35.98159974097726,
+      "laid_area": 29.06255812511625,
+      "wall_refs": "Ground Floor / Lobby / Window",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 2740,
+          "owner": "Ground Floor / Lobby / Window",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / Window",
+              "destination_wall": "Ground Floor / Lobby / Window",
+              "panel_size": "1200 x 2700 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 2740
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    },
+    {
+      "key_repr": "('Ivory', 'Plain Panel', (1220, 3040), '12', 'Full-sheet deduction cuts')",
+      "sheets": 3,
+      "raw_area": 119.76357286047907,
+      "laid_area": 93.5383815212075,
+      "wall_refs": "Ground Floor / Lobby / Door",
+      "thickness": "12",
+      "reuse_enabled": false,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Lobby / Door",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Lobby / Door",
+              "destination_wall": "Ground Floor / Lobby / Door",
+              "panel_size": "1200 x 3000 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 3040
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Lobby / Door",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Lobby / Door",
+              "destination_wall": "Ground Floor / Lobby / Door",
+              "panel_size": "1200 x 3000 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 3040
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        },
+        {
+          "sheet_no": 3,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Lobby / Door",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "Ground Floor / Lobby / Door",
+              "destination_wall": "Ground Floor / Lobby / Door",
+              "panel_size": "1200 x 3000 mm \u2014 L/U deduction",
+              "status": "Full sheet consumed - irregular deduction cut",
+              "x": 0,
+              "y": 0,
+              "width": 1220,
+              "height": 3040
+            }
+          ],
+          "free": [],
+          "utilization_pct": 100.0
+        }
+      ]
+    }
+  ],
+  "cut_plan_order": [
+    "('Ivory', 'Plain Panel', (1220, 3040), '12')",
+    "('Ivory', 'Plain Panel', (1220, 3040), '12', 'Full-sheet deduction cuts')",
+    "('White', 'Cara Brick', (1220, 2740), '12', 'Direct allocation')",
+    "('White', 'Fabric Panel', (1220, 2440), '12')",
+    "('White', 'Plain Panel', (1220, 2440), '12', 'Direct allocation')",
+    "('White', 'Plain Panel', (1220, 2740), '12')",
+    "('White', 'Plain Panel', (1220, 2740), '12', 'Full-sheet deduction cuts')"
+  ],
+  "by_size": [
+    { "size": [1220, 2740], "sheets": 8, "raw_area": 287.8527979278181, "laid_area": 238.74353304262166 },
+    { "size": [1220, 3040], "sheets": 4, "raw_area": 159.6847638139721, "laid_area": 132.28845902136248 },
+    { "size": [1220, 2440], "sheets": 8, "raw_area": 256.336068227692, "laid_area": 129.2745641046838 }
+  ],
+  "total_sheets": 20,
+  "total_raw_area": 703.8736299694822,
+  "total_laid_area": 680.591291738139,
+  "reuse_log": [
+    {
+      "panel_type": "Plain Panel",
+      "color": "White",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 1,
+      "source_wall": "Ground Floor / Lobby / Window",
+      "destination_wall": "Ground Floor / Lobby / Window",
+      "panel_size": "1200 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2700
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "White",
+      "thickness": "12",
+      "raw_size": "1220 x 2740",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 2,
+      "source_wall": "Ground Floor / Lobby / Window",
+      "destination_wall": "Ground Floor / Lobby / Window",
+      "panel_size": "1200 x 2700",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2700
+    },
+    {
+      "panel_type": "Plain Panel",
+      "color": "Ivory",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Lobby",
+      "sheet": 1,
+      "source_wall": "Ground Floor / Lobby / Door",
+      "destination_wall": "Ground Floor / Lobby / Door",
+      "panel_size": "1200 x 3000",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 3000
+    },
+    {
+      "panel_type": "Fabric Panel",
+      "color": "White",
+      "thickness": "12",
+      "raw_size": "1220 x 2440",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 1,
+      "source_wall": "Ground Floor / Studio / Fabric",
+      "destination_wall": "Ground Floor / Studio / Fabric",
+      "panel_size": "1200 x 2400",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2400
+    },
+    {
+      "panel_type": "Fabric Panel",
+      "color": "White",
+      "thickness": "12",
+      "raw_size": "1220 x 2440",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 2,
+      "source_wall": "Ground Floor / Studio / Fabric",
+      "destination_wall": "Ground Floor / Studio / Fabric",
+      "panel_size": "1200 x 2400",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 2400
+    }
+  ],
+  "fabric_summary": [
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "length_m": 15.42,
+      "length_mm": 15420,
+      "piece_count": 37,
+      "efficiency_pct": 93.58651102464331
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "White",
+      "roll_width": 1500,
+      "length_m": 5.04,
+      "length_mm": 5040,
+      "piece_count": 2,
+      "efficiency_pct": 88.0
+    }
+  ],
+  "fabric_details": [
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 1,
+      "position_x": 0,
+      "position_y": 0,
+      "strip_height": 2820,
+      "cut_width": 954,
+      "cut_height": 2820,
+      "cut_size": "954 x 2820",
+      "panel_size": "834 x 2700",
+      "wall": "Ground Floor / Studio / Plush",
+      "unused_width": 546
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 2,
+      "position_x": 0,
+      "position_y": 2820,
+      "strip_height": 2820,
+      "cut_width": 953,
+      "cut_height": 2820,
+      "cut_size": "953 x 2820",
+      "panel_size": "833 x 2700",
+      "wall": "Ground Floor / Studio / Plush",
+      "unused_width": 547
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 3,
+      "position_x": 0,
+      "position_y": 5640,
+      "strip_height": 2820,
+      "cut_width": 953,
+      "cut_height": 2820,
+      "cut_size": "953 x 2820",
+      "panel_size": "833 x 2700",
+      "wall": "Ground Floor / Studio / Plush",
+      "unused_width": 547
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 3,
+      "position_x": 954,
+      "position_y": 0,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 286
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 3,
+      "position_x": 1214,
+      "position_y": 0,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 26
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 3,
+      "position_x": 953,
+      "position_y": 2820,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 287
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 3,
+      "position_x": 1213,
+      "position_y": 2820,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 27
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 3,
+      "position_x": 953,
+      "position_y": 5580,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 287
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 3,
+      "position_x": 1213,
+      "position_y": 5580,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 27
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 4,
+      "position_x": 0,
+      "position_y": 8460,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 1240
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 4,
+      "position_x": 260,
+      "position_y": 8460,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 980
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 4,
+      "position_x": 520,
+      "position_y": 8460,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 720
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 4,
+      "position_x": 780,
+      "position_y": 8460,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 460
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 4,
+      "position_x": 1040,
+      "position_y": 8460,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 200
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 5,
+      "position_x": 0,
+      "position_y": 11220,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 1240
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 5,
+      "position_x": 260,
+      "position_y": 11220,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 980
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 5,
+      "position_x": 520,
+      "position_y": 11220,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 720
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 5,
+      "position_x": 780,
+      "position_y": 11220,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 460
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 5,
+      "position_x": 1040,
+      "position_y": 11220,
+      "strip_height": 2760,
+      "cut_width": 260,
+      "cut_height": 2760,
+      "cut_size": "260 x 2760",
+      "panel_size": "200 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 200
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 5,
+      "position_x": 1300,
+      "position_y": 8460,
+      "strip_height": 2760,
+      "cut_width": 193,
+      "cut_height": 2760,
+      "cut_size": "193 x 2760",
+      "panel_size": "133 x 2700",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 7
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 6,
+      "position_x": 0,
+      "position_y": 13980,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 1240
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 6,
+      "position_x": 260,
+      "position_y": 13980,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 980
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 6,
+      "position_x": 520,
+      "position_y": 13980,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 720
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 6,
+      "position_x": 780,
+      "position_y": 13980,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 460
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 6,
+      "position_x": 1040,
+      "position_y": 13980,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 200
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 7,
+      "position_x": 0,
+      "position_y": 14340,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 1240
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 7,
+      "position_x": 260,
+      "position_y": 14340,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 980
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 7,
+      "position_x": 520,
+      "position_y": 14340,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 720
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 7,
+      "position_x": 780,
+      "position_y": 14340,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 460
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 7,
+      "position_x": 1040,
+      "position_y": 14340,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 200
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 8,
+      "position_x": 0,
+      "position_y": 14700,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 1240
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 8,
+      "position_x": 260,
+      "position_y": 14700,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 980
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 8,
+      "position_x": 520,
+      "position_y": 14700,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 720
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 8,
+      "position_x": 780,
+      "position_y": 14700,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 460
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 8,
+      "position_x": 1040,
+      "position_y": 14700,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 200
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 9,
+      "position_x": 0,
+      "position_y": 15060,
+      "strip_height": 360,
+      "cut_width": 260,
+      "cut_height": 360,
+      "cut_size": "260 x 360",
+      "panel_size": "200 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 1240
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "",
+      "roll_width": 1500,
+      "strip": 9,
+      "position_x": 1300,
+      "position_y": 11220,
+      "strip_height": 360,
+      "cut_width": 193,
+      "cut_height": 360,
+      "cut_size": "193 x 360",
+      "panel_size": "133 x 300",
+      "wall": "Ground Floor / Studio / Slats",
+      "unused_width": 7
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "White",
+      "roll_width": 1500,
+      "strip": 1,
+      "position_x": 0,
+      "position_y": 0,
+      "strip_height": 2520,
+      "cut_width": 1320,
+      "cut_height": 2520,
+      "cut_size": "1320 x 2520",
+      "panel_size": "1200 x 2400",
+      "wall": "Ground Floor / Studio / Fabric",
+      "unused_width": 180
+    },
+    {
+      "fabric_name": "A+ | Soho | 100",
+      "color": "White",
+      "roll_width": 1500,
+      "strip": 2,
+      "position_x": 0,
+      "position_y": 2520,
+      "strip_height": 2520,
+      "cut_width": 1320,
+      "cut_height": 2520,
+      "cut_size": "1320 x 2520",
+      "panel_size": "1200 x 2400",
+      "wall": "Ground Floor / Studio / Fabric",
+      "unused_width": 180
+    }
+  ],
+  "sales_rows": [
+    [1, "Arcstick A", "F1", "Custom", "35mm", 9.999, 9.999, 0.0],
+    [2, "Cara Brick", "A1", "1220 x 2740", "12", 13.0, 16.714, 0.2857],
+    [3, "Fabric Panel", "A1", "1220 x 2440", "12", 5.76, 5.954, 0.0336],
+    [4, "Plain Panel", "A1", "1220 x 2440", "12", 6.25, 17.861, 1.8577],
+    [5, "Plain Panel", "A1", "1220 x 2740", "12", 9.18, 10.028, 0.0924],
+    [6, "Plain Panel", "A2", "1220 x 3040", "12", 12.29, 14.835, 0.2071],
+    [7, "Plush", "F1", "Custom", "35mm", 6.75, 6.75, 0.0]
+  ],
+  "purchase_rows": [
+    [1, "Colorline", "Ivory", "White", "1220 x 2440", "12", "Sheets", 6.0, 7],
+    [2, "Colorline", "Ivory", "White", "1220 x 2740", "12", "Sheets", 8.0, 9],
+    [3, "Colorline", "Ivory", "", "1220 x 3040", "12", "Sheets", 4.0, 5],
+    [4, "Fabric", "Grey", "Soho", "Roll 1500 mm", "", "Running meters", 20.46, 21.483]
+  ]
+}

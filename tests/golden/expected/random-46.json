@@ -1,0 +1,575 @@
+{
+  "rows": [
+    {
+      "identity": "Ground Floor / Studio / W1",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "widths": [1184, 1184, 1184, 1184, 1184, 1184, 1183, 1183, 1183, 1183],
+      "heights": [1061],
+      "panel_count": 10,
+      "piece_rects": [
+        [0, 0, 1184, 1061, false, 1256224],
+        [1184, 0, 1184, 1061, false, 1256224],
+        [2368, 0, 1184, 1061, false, 1256224],
+        [3552, 0, 1184, 1061, false, 1256224],
+        [4736, 0, 1184, 1061, false, 1256224],
+        [5920, 0, 1184, 1061, false, 1256224],
+        [7104, 0, 1183, 1061, false, 1255163],
+        [8287, 0, 1183, 1061, false, 1255163],
+        [9470, 0, 1183, 1061, false, 1255163],
+        [10653, 0, 1183, 1061, false, 1255163]
+      ],
+      "piece_sizes": [
+        [1184, 1061],
+        [1184, 1061],
+        [1184, 1061],
+        [1184, 1061],
+        [1184, 1061],
+        [1184, 1061],
+        [1183, 1061],
+        [1183, 1061],
+        [1183, 1061],
+        [1183, 1061]
+      ],
+      "deductions": [],
+      "deduction_area": 0.0,
+      "gross_area": 135.17314395739905,
+      "laid_area": 135.17314395739905,
+      "sheet_area": 39.921190953493024,
+      "wall_sheet_count": 5,
+      "reuse_count": 5,
+      "full_sheet_cut_count": 0,
+      "custom_panel_count": null
+    }
+  ],
+  "groups": [
+    {
+      "key_repr": "('C MC 04', 'Fabric Panel', (1220, 3040), '12')",
+      "sheets": 5,
+      "raw_area": 199.6059547674651,
+      "laid_area": 135.17314395739905,
+      "wall_refs": "Ground Floor / Studio / W1",
+      "thickness": "12",
+      "reuse_enabled": true,
+      "sheet_layouts": [
+        {
+          "sheet_no": 1,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "1184 x 1061",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1184,
+              "height": 1061
+            },
+            {
+              "sheet": 1,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "1184 x 1061",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 1061,
+              "width": 1184,
+              "height": 1061
+            }
+          ],
+          "free": [
+            [1184, 0, 36, 2122],
+            [0, 2122, 1220, 918]
+          ],
+          "utilization_pct": 67.74288179465056
+        },
+        {
+          "sheet_no": 2,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "1184 x 1061",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1184,
+              "height": 1061
+            },
+            {
+              "sheet": 2,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "1184 x 1061",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 1061,
+              "width": 1184,
+              "height": 1061
+            }
+          ],
+          "free": [
+            [1184, 0, 36, 2122],
+            [0, 2122, 1220, 918]
+          ],
+          "utilization_pct": 67.74288179465056
+        },
+        {
+          "sheet_no": 3,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 3,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "1184 x 1061",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1184,
+              "height": 1061
+            },
+            {
+              "sheet": 3,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "1184 x 1061",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 1061,
+              "width": 1184,
+              "height": 1061
+            }
+          ],
+          "free": [
+            [1184, 0, 36, 2122],
+            [0, 2122, 1220, 918]
+          ],
+          "utilization_pct": 67.74288179465056
+        },
+        {
+          "sheet_no": 4,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 4,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "1183 x 1061",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1183,
+              "height": 1061
+            },
+            {
+              "sheet": 4,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "1183 x 1061",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 1061,
+              "width": 1183,
+              "height": 1061
+            }
+          ],
+          "free": [
+            [1183, 0, 37, 2122],
+            [0, 2122, 1220, 918]
+          ],
+          "utilization_pct": 67.68566652286454
+        },
+        {
+          "sheet_no": 5,
+          "width": 1220,
+          "height": 3040,
+          "owner": "Ground Floor / Studio / W1",
+          "placed": [
+            {
+              "sheet": 5,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "1183 x 1061",
+              "status": "Original sheet allocation",
+              "x": 0,
+              "y": 0,
+              "width": 1183,
+              "height": 1061
+            },
+            {
+              "sheet": 5,
+              "source_wall": "Ground Floor / Studio / W1",
+              "destination_wall": "Ground Floor / Studio / W1",
+              "panel_size": "1183 x 1061",
+              "status": "Offcut reused within same wall",
+              "x": 0,
+              "y": 1061,
+              "width": 1183,
+              "height": 1061
+            }
+          ],
+          "free": [
+            [1183, 0, 37, 2122],
+            [0, 2122, 1220, 918]
+          ],
+          "utilization_pct": 67.68566652286454
+        }
+      ]
+    }
+  ],
+  "cut_plan_order": ["('C MC 04', 'Fabric Panel', (1220, 3040), '12')"],
+  "by_size": [{ "size": [1220, 3040], "sheets": 5, "raw_area": 199.6059547674651, "laid_area": 135.17314395739905 }],
+  "total_sheets": 5,
+  "total_raw_area": 199.6059547674651,
+  "total_laid_area": 135.17314395739905,
+  "reuse_log": [
+    {
+      "panel_type": "Fabric Panel",
+      "color": "C MC 04",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 1,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "1184 x 1061",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1184,
+      "height": 1061
+    },
+    {
+      "panel_type": "Fabric Panel",
+      "color": "C MC 04",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 1,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "1184 x 1061",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 1061,
+      "width": 1184,
+      "height": 1061
+    },
+    {
+      "panel_type": "Fabric Panel",
+      "color": "C MC 04",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 2,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "1184 x 1061",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1184,
+      "height": 1061
+    },
+    {
+      "panel_type": "Fabric Panel",
+      "color": "C MC 04",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 2,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "1184 x 1061",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 1061,
+      "width": 1184,
+      "height": 1061
+    },
+    {
+      "panel_type": "Fabric Panel",
+      "color": "C MC 04",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 3,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "1184 x 1061",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1184,
+      "height": 1061
+    },
+    {
+      "panel_type": "Fabric Panel",
+      "color": "C MC 04",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 3,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "1184 x 1061",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 1061,
+      "width": 1184,
+      "height": 1061
+    },
+    {
+      "panel_type": "Fabric Panel",
+      "color": "C MC 04",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 4,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "1183 x 1061",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1183,
+      "height": 1061
+    },
+    {
+      "panel_type": "Fabric Panel",
+      "color": "C MC 04",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 4,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "1183 x 1061",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 1061,
+      "width": 1183,
+      "height": 1061
+    },
+    {
+      "panel_type": "Fabric Panel",
+      "color": "C MC 04",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 5,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "1183 x 1061",
+      "status": "Original sheet allocation",
+      "x": 0,
+      "y": 0,
+      "width": 1183,
+      "height": 1061
+    },
+    {
+      "panel_type": "Fabric Panel",
+      "color": "C MC 04",
+      "thickness": "12",
+      "raw_size": "1220 x 3040",
+      "floor": "Ground Floor",
+      "room": "Studio",
+      "sheet": 5,
+      "source_wall": "Ground Floor / Studio / W1",
+      "destination_wall": "Ground Floor / Studio / W1",
+      "panel_size": "1183 x 1061",
+      "status": "Offcut reused within same wall",
+      "x": 0,
+      "y": 1061,
+      "width": 1183,
+      "height": 1061
+    }
+  ],
+  "fabric_summary": [
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "color": "C MC 04",
+      "roll_width": 1400,
+      "length_m": 11.81,
+      "length_mm": 11810,
+      "piece_count": 10,
+      "efficiency_pct": 93.11428571428571
+    }
+  ],
+  "fabric_details": [
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "color": "C MC 04",
+      "roll_width": 1400,
+      "strip": 1,
+      "position_x": 0,
+      "position_y": 0,
+      "strip_height": 1181,
+      "cut_width": 1304,
+      "cut_height": 1181,
+      "cut_size": "1304 x 1181",
+      "panel_size": "1184 x 1061",
+      "wall": "Ground Floor / Studio / W1",
+      "unused_width": 96
+    },
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "color": "C MC 04",
+      "roll_width": 1400,
+      "strip": 2,
+      "position_x": 0,
+      "position_y": 1181,
+      "strip_height": 1181,
+      "cut_width": 1304,
+      "cut_height": 1181,
+      "cut_size": "1304 x 1181",
+      "panel_size": "1184 x 1061",
+      "wall": "Ground Floor / Studio / W1",
+      "unused_width": 96
+    },
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "color": "C MC 04",
+      "roll_width": 1400,
+      "strip": 3,
+      "position_x": 0,
+      "position_y": 2362,
+      "strip_height": 1181,
+      "cut_width": 1304,
+      "cut_height": 1181,
+      "cut_size": "1304 x 1181",
+      "panel_size": "1184 x 1061",
+      "wall": "Ground Floor / Studio / W1",
+      "unused_width": 96
+    },
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "color": "C MC 04",
+      "roll_width": 1400,
+      "strip": 4,
+      "position_x": 0,
+      "position_y": 3543,
+      "strip_height": 1181,
+      "cut_width": 1304,
+      "cut_height": 1181,
+      "cut_size": "1304 x 1181",
+      "panel_size": "1184 x 1061",
+      "wall": "Ground Floor / Studio / W1",
+      "unused_width": 96
+    },
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "color": "C MC 04",
+      "roll_width": 1400,
+      "strip": 5,
+      "position_x": 0,
+      "position_y": 4724,
+      "strip_height": 1181,
+      "cut_width": 1304,
+      "cut_height": 1181,
+      "cut_size": "1304 x 1181",
+      "panel_size": "1184 x 1061",
+      "wall": "Ground Floor / Studio / W1",
+      "unused_width": 96
+    },
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "color": "C MC 04",
+      "roll_width": 1400,
+      "strip": 6,
+      "position_x": 0,
+      "position_y": 5905,
+      "strip_height": 1181,
+      "cut_width": 1304,
+      "cut_height": 1181,
+      "cut_size": "1304 x 1181",
+      "panel_size": "1184 x 1061",
+      "wall": "Ground Floor / Studio / W1",
+      "unused_width": 96
+    },
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "color": "C MC 04",
+      "roll_width": 1400,
+      "strip": 7,
+      "position_x": 0,
+      "position_y": 7086,
+      "strip_height": 1181,
+      "cut_width": 1303,
+      "cut_height": 1181,
+      "cut_size": "1303 x 1181",
+      "panel_size": "1183 x 1061",
+      "wall": "Ground Floor / Studio / W1",
+      "unused_width": 97
+    },
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "color": "C MC 04",
+      "roll_width": 1400,
+      "strip": 8,
+      "position_x": 0,
+      "position_y": 8267,
+      "strip_height": 1181,
+      "cut_width": 1303,
+      "cut_height": 1181,
+      "cut_size": "1303 x 1181",
+      "panel_size": "1183 x 1061",
+      "wall": "Ground Floor / Studio / W1",
+      "unused_width": 97
+    },
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "color": "C MC 04",
+      "roll_width": 1400,
+      "strip": 9,
+      "position_x": 0,
+      "position_y": 9448,
+      "strip_height": 1181,
+      "cut_width": 1303,
+      "cut_height": 1181,
+      "cut_size": "1303 x 1181",
+      "panel_size": "1183 x 1061",
+      "wall": "Ground Floor / Studio / W1",
+      "unused_width": 97
+    },
+    {
+      "fabric_name": "Gradients | Gradients | FC 06",
+      "color": "C MC 04",
+      "roll_width": 1400,
+      "strip": 10,
+      "position_x": 0,
+      "position_y": 10629,
+      "strip_height": 1181,
+      "cut_width": 1303,
+      "cut_height": 1181,
+      "cut_size": "1303 x 1181",
+      "panel_size": "1183 x 1061",
+      "wall": "Ground Floor / Studio / W1",
+      "unused_width": 97
+    }
+  ],
+  "sales_rows": [[1, "Fabric Panel", "D-01", "1220 x 3040", "12", 12.558, 18.544, 0.4767]],
+  "purchase_rows": [[1, "Fabric", "Sand", "Gradients", "Roll 1400 mm", "", "Running meters", 11.81, 12.401]]
+}

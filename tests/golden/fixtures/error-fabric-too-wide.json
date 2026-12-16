@@ -1,0 +1,45 @@
+{
+  "walls": [
+    {
+      "reference": "Wide",
+      "width": 2400,
+      "height": 2400,
+      "panel_type": "Fabric Panel",
+      "color": "White",
+      "sheet_width": 1220,
+      "sheet_height": 2440,
+      "room": "R",
+      "floor": "G",
+      "method": "Equal Division",
+      "reuse_enabled": true,
+      "deductions": [],
+      "has_fabric": true,
+      "fabric_name": "A+ | Soho | 100",
+      "drawing_color_code": "A1",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "colorline_series": "",
+      "colorline_name": "White"
+    }
+  ],
+  "fabric_master": {
+    "A+ | Soho | 100": 1000
+  },
+  "colorline_mappings": [
+    {
+      "drawing_code": "A1",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "Standard Series",
+      "colorline_name": "White"
+    },
+    {
+      "drawing_code": "A2",
+      "thickness": "12",
+      "project_color": "Ivory",
+      "series": "",
+      "colorline_name": ""
+    }
+  ],
+  "fabric_color_mappings": []
+}
