@@ -1,10 +1,14 @@
 name: Deploy to EC2
 
-# main is the live app (rama.sensesakustik.com): every push to it deploys to the EC2 server.
-# staging is deployed by Vercel on its own.
+# main is the live app (rama.sensesakustik.com). staging is deployed by Vercel on its own.
+#
+# PAUSED until the EC2 server exists: for now this runs only when started by hand (Actions → Deploy
+# to EC2 → Run workflow). Once the server is set up and the EC2_HOST and EC2_SSH_KEY secrets are
+# added, put the push trigger back so every push to main deploys:
+#   push:
+#     branches: [main]
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 # One deploy at a time; a newer push waits for the running one instead of building alongside it.
 concurrency:
