@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { redirect } from 'next/navigation'
-import { allowedEmailDomain } from '@/lib/config'
+import { allowedEmailDomain, envSuperAdmins } from '@/lib/config'
 import { prisma } from '@/lib/db'
 import { devLoginEnabled } from '@/lib/dev-login'
 import { getCurrentMember } from '@/lib/session'
@@ -15,8 +15,18 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   const { error } = await searchParams
   const domain = allowedEmailDomain()
   const message = signInMessage(error, domain)
+  // Local development only: everyone with access, plus the SUPERADMIN_EMAILS people (who may not have signed in yet).
   const devPeople = devLoginEnabled()
-    ? await prisma.member.findMany({ where: { status: 'ACTIVE' }, orderBy: { email: 'asc' }, take: 20 })
+    ? await (async () => {
+        const members = await prisma.member.findMany({
+          where: { status: 'ACTIVE' },
+          orderBy: { email: 'asc' },
+          take: 20,
+        })
+        const listed = new Set(members.map((m) => m.email))
+        const admins = [...envSuperAdmins()].filter((e) => !listed.has(e))
+        return [...admins.map((email) => ({ id: email, email, role: 'SUPER_ADMIN' })), ...members]
+      })()
     : []
 
   return (

@@ -28,14 +28,22 @@ It also exports the Excel workbook, the sales PDF and the desktop project file. 
 
 ## Run it locally
 
-You need Node 22 or later and PostgreSQL.
+You need Node 22 or later. As with the Senses website, **local development uses the staging database** (Neon `rama-staging`). **Never point `.env` at the live database.**
 
 ```bash
 npm install
-cp .env.example .env           # then fill it in (see below)
-npx prisma migrate deploy      # creates the tables
-npm run dev                    # http://localhost:3000
+cp .env.example .env    # then fill it in (below)
+npm run dev             # http://localhost:3000
 ```
+
+In `.env`:
+
+- **`DATABASE_URL` / `DATABASE_URL_UNPOOLED`:** the pooled and direct connection strings of `rama-staging`. Copy them from Vercel → Storage → the Neon database, or from the Neon console under Connect.
+- **`BETTER_AUTH_URL`:** `http://localhost:3000`.
+- **`BETTER_AUTH_SECRET`:** a secret just for your PC. Make one with `node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"`.
+- **`RAMA_DEV_LOGIN`:** `1`. The login page then offers "Sign in as…" for everyone with access and for the `SUPERADMIN_EMAILS` people, so you don't need Google on your PC.
+
+The staging deploy creates and updates the tables, so you don't run migrations locally. Never run `prisma migrate reset` or `prisma db push` against the staging database: they can delete its data.
 
 ## Google sign-in setup (one time)
 

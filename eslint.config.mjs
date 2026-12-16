@@ -5,7 +5,16 @@ import nextTs from 'eslint-config-next/typescript'
 const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
-  globalIgnores(['.next/**', '.next-*/**', 'out/**', 'build/**', 'next-env.d.ts', 'app/generated/**']),
+  globalIgnores([
+    '.next/**',
+    '.next-*/**',
+    'out/**',
+    'build/**',
+    'next-env.d.ts',
+    'app/generated/**',
+    // PM2 reads this as plain Node (CommonJS), so require() is correct there.
+    'ecosystem.config.cjs',
+  ]),
 ])
 
 export default eslintConfig
