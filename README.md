@@ -53,7 +53,8 @@ Do this with a Google Workspace admin account. It's free.
 2. Open **Google Auth Platform → Branding**. Set the app name to RAMA and the support email to a company address.
 3. Open **Audience** and choose **Internal**. Only accounts in your Workspace can then sign in.
 4. Open **Clients → Create client → Web application**. Add these redirect URIs:
-   - `https://rama.sensesakustik.com/api/auth/callback/google`
+   - `https://rama.sensesakustik.com/api/auth/callback/google` (live)
+   - `https://senses-rama-staging.vercel.app/api/auth/callback/google` (staging)
    - `http://localhost:3000/api/auth/callback/google` (for local development)
 5. Copy the client ID and secret into `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`.
 
@@ -95,14 +96,14 @@ npm test
 
 Each environment has its own database, `BETTER_AUTH_SECRET` and `.env` settings.
 
-| Branch    | Environment | Address                                  | Runs on                                  |
-| --------- | ----------- | ---------------------------------------- | ---------------------------------------- |
-| `staging` | Staging     | `https://rama-staging.sensesakustik.com` | Vercel, with a Neon database             |
-| `main`    | Live        | `https://rama.sensesakustik.com`         | EC2 t3.medium with RDS PostgreSQL, Mumbai |
+| Branch    | Environment | Address                            | Runs on                                   |
+| --------- | ----------- | ---------------------------------- | ----------------------------------------- |
+| `staging` | Staging     | `https://senses-rama-staging.vercel.app` | Vercel, with a Neon database              |
+| `main`    | Live        | `https://rama.sensesakustik.com`   | EC2 t3.medium with RDS PostgreSQL, Mumbai |
 
 Work goes to `staging` first. Merge it into `main` to go live.
 
-**Staging (Vercel).** Set the Production Branch to `staging` and the build command to `prisma migrate deploy && npm run build`. The Neon integration provides `DATABASE_URL` and `DATABASE_URL_UNPOOLED`. Add the other settings from `.env.example` in the Vercel project. Imports larger than 4.5 MB fail there, because of Vercel's upload limit.
+**Staging (Vercel).** Staging has no custom domain: it uses the project's Vercel address. The Production Branch is `staging`, and the ignored build step skips every other branch. The build command is `prisma migrate deploy && npm run build`. Settings come from `.env.example`, entered as Production variables in the Vercel project, with `BETTER_AUTH_URL` set to the Vercel address. `DATABASE_URL` and `DATABASE_URL_UNPOOLED` are copied from Neon. Imports larger than 4.5 MB fail there, because of Vercel's upload limit.
 
 **Live (EC2).**
 
