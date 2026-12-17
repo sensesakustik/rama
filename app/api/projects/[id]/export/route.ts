@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { logActivity } from '@/lib/activity'
+import { getCatalog } from '@/lib/catalog'
 import { prisma } from '@/lib/db'
 import { toDesktopFile } from '@/lib/engine/desktop-file.ts'
 import { EstimateError, type ProjectDoc } from '@/lib/engine/types.ts'
@@ -39,9 +40,10 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
       body = JSON.stringify(toDesktopFile(project.name, project.location, doc), null, 2)
       fileName = `RAMA - ${base}.json`
     } else {
-      const calc = calculate(doc)
+      const catalog = await getCatalog()
+      const calc = calculate(doc, catalog)
       if (kind === 'xlsx') {
-        body = new Uint8Array(await buildExcel(meta, doc, calc))
+        body = new Uint8Array(await buildExcel(meta, doc, calc, catalog))
         fileName = `RAMA - ${base} Quantity.xlsx`
       } else {
         body = await buildSalesPdf(meta, calc.salesRows)

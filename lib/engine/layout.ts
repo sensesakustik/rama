@@ -2,7 +2,7 @@
 // cut the panels. A line-by-line port of the RAMA desktop app (v1.34). This part has no pricing
 // or packing logic, so the browser uses it too, to draw walls while they are being entered.
 
-import { CARA_TYPES, CUSTOM_PRODUCTS, rawToUsableSize } from './catalog.ts'
+import type { Catalog } from './catalog.ts'
 import { casefold, divmod, strip } from './py.ts'
 import { EstimateError, type ColorlineMapping, type Deduction, type PieceRect, type Rect, type Wall } from './types.ts'
 
@@ -11,21 +11,24 @@ export function wallIdentity(wall: Pick<Wall, 'floor' | 'room' | 'reference'>): 
 }
 
 /** Cara designs are always laid continuously, whatever the wall says. */
-export function effectiveMethod(wall: Pick<Wall, 'panel_type' | 'method'>): string {
-  return CARA_TYPES.has(wall.panel_type) ? 'Continuous Layout' : wall.method
+export function effectiveMethod(wall: Pick<Wall, 'panel_type' | 'method'>, catalog: Catalog): string {
+  return catalog.isCara(wall.panel_type) ? 'Continuous Layout' : wall.method
 }
 
 /** Bay widths (left to right), height sections (bottom to top) and the number of grid cells. */
-export function wallLayout(wall: Wall, method: string): [number[], number[], number] {
-  const [sw, sh] = rawToUsableSize(wall.sheet_width, wall.sheet_height)
-  if (CUSTOM_PRODUCTS.has(wall.panel_type)) {
-    const maxWidth = wall.panel_type === 'Arcstick A' ? 200 : 1200
+export function wallLayout(wall: Wall, method: string, catalog: Catalog): [number[], number[], number] {
+  const product = catalog.product(wall.panel_type)
+  if (product.kind === 'piece') throw new EstimateError(`${product.name} can't be added to walls yet.`)
+  const [sw, sh] = catalog.usableSize(wall.sheet_width, wall.sheet_height)
+  if (product.kind === 'custom') {
+    if (!product.limits) throw new EstimateError(`${product.name}: no size limits in the catalogue.`)
+    const { minWidth, maxWidth, maxHeight } = product.limits
     let widths: number[]
     if (method === 'Equal Division') {
       const n = Math.ceil(wall.width / maxWidth)
-      if (wall.width / n < 75) {
+      if (wall.width / n < minWidth) {
         throw new EstimateError(
-          `${wall.panel_type}: equal division creates a panel narrower than 75 mm. Use Continuous Layout or adjust the wall width.`,
+          `${wall.panel_type}: equal division creates a panel narrower than ${minWidth} mm. Use Continuous Layout or adjust the wall width.`,
         )
       }
       const [q, r] = divmod(wall.width, n)
@@ -34,9 +37,9 @@ export function wallLayout(wall: Wall, method: string): [number[], number[], num
       const [n, rem] = divmod(wall.width, maxWidth)
       widths = Array<number>(n).fill(maxWidth)
       if (rem) {
-        if (rem < 75 && widths.length) {
-          widths[widths.length - 1] -= 75 - rem
-          widths.push(75)
+        if (rem < minWidth && widths.length) {
+          widths[widths.length - 1] -= minWidth - rem
+          widths.push(minWidth)
         } else {
           widths.push(rem)
         }
@@ -45,7 +48,7 @@ export function wallLayout(wall: Wall, method: string): [number[], number[], num
     const heights: number[] = []
     let remaining = wall.height
     while (remaining > 0) {
-      const h = Math.min(2700, remaining)
+      const h = Math.min(maxHeight, remaining)
       heights.push(h)
       remaining -= h
     }
@@ -188,8 +191,8 @@ export interface PanelLayout {
 }
 
 /** The wall's bays and rows, and every panel piece left after cutting out the openings. */
-export function wallPanelLayoutDetails(wall: Wall, method: string): PanelLayout {
-  const [widths, heights] = wallLayout(wall, method)
+export function wallPanelLayoutDetails(wall: Wall, method: string, catalog: Catalog): PanelLayout {
+  const [widths, heights] = wallLayout(wall, method, catalog)
   const deductions = validateDeductions(wall, wall.deductions ?? [])
   const openings: Rect[] = deductions.map((d) => [d.left, d.bottom, d.width, d.height])
   const pieceRects: PieceRect[] = []

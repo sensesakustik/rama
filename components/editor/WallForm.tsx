@@ -1,7 +1,6 @@
 'use client'
 
 import { useId, useRef, useState, type FormEvent } from 'react'
-import { SIZE_LABELS, TYPES } from '@/lib/engine/catalog.ts'
 import {
   applyProductRules,
   blankWallForm,
@@ -18,6 +17,7 @@ import { EstimateError, type ProjectDoc } from '@/lib/engine/types.ts'
 import { Button } from '@/components/ui/button'
 import { Field, Segmented, Select, TextInput } from '@/components/ui/field'
 import { Notice } from '@/components/ui/notice'
+import { useCatalog } from './catalog-context'
 
 const YES_NO = [
   { value: 'Yes', label: 'Yes' },
@@ -50,7 +50,10 @@ export default function WallForm({
   const refInput = useRef<HTMLInputElement>(null)
   const [error, setError] = useState<string | null>(null)
   const editing = editingIndex !== null
-  const rules = productRules(values.panel_type, values.size)
+  const catalog = useCatalog()
+  const rules = productRules(catalog, values.panel_type, values.size)
+  const categories = [...new Set(catalog.wallProducts.map((p) => p.category))]
+  const knownProduct = catalog.wallProducts.some((p) => p.name === values.panel_type)
   const colorOptions = projectColorOptions(doc)
   const fabricOptions = Object.keys(doc.fabric_master).sort((a, b) => casefold(a).localeCompare(casefold(b)))
   const sticky = { method: doc.current_method, reuse: doc.reuse }
@@ -58,13 +61,13 @@ export default function WallForm({
   function set<K extends keyof WallFormValues>(key: K, value: WallFormValues[K]) {
     setError(null)
     const next = { ...values, [key]: value }
-    onValues(key === 'panel_type' || key === 'fabric' ? applyProductRules(next, sticky, editing) : next)
+    onValues(key === 'panel_type' || key === 'fabric' ? applyProductRules(catalog, next, sticky, editing) : next)
   }
 
   function submit(e: FormEvent) {
     e.preventDefault()
     try {
-      let next = saveWall(doc, values, editingIndex)
+      let next = saveWall(catalog, doc, values, editingIndex)
       if (!editing) {
         next = {
           ...next,
@@ -74,7 +77,7 @@ export default function WallForm({
       }
       const ref = values.reference.trim()
       onSaved(next, editing ? `Saved changes to ${ref}.` : `Added ${ref}. Enter the next wall.`)
-      if (editing) onValues(blankWallForm(next, values.floor, values.room))
+      if (editing) onValues(blankWallForm(catalog, next, values.floor, values.room))
       else onValues({ ...values, reference: '', width: '', height: '' })
       refInput.current?.focus()
     } catch (err) {
@@ -177,8 +180,15 @@ export default function WallForm({
         <Field label="Product">
           {(id) => (
             <Select id={id} value={values.panel_type} onChange={(e) => set('panel_type', e.target.value)}>
-              {TYPES.map((t) => (
-                <option key={t}>{t}</option>
+              {!knownProduct && <option value={values.panel_type}>{values.panel_type} (not in catalogue)</option>}
+              {categories.map((category) => (
+                <optgroup key={category} label={category}>
+                  {catalog.wallProducts
+                    .filter((p) => p.category === category)
+                    .map((p) => (
+                      <option key={p.name}>{p.name}</option>
+                    ))}
+                </optgroup>
               ))}
             </Select>
           )}
@@ -219,7 +229,10 @@ export default function WallForm({
             <Field label="Raw sheet size (mm)">
               {(id) => (
                 <Select id={id} value={values.size} onChange={(e) => set('size', e.target.value)}>
-                  {SIZE_LABELS.map((s) => (
+                  {!rules.sizes.includes(values.size) && (
+                    <option value={values.size}>{values.size} (not offered for this product)</option>
+                  )}
+                  {rules.sizes.map((s) => (
                     <option key={s}>{s}</option>
                   ))}
                 </Select>
@@ -310,7 +323,9 @@ export default function WallForm({
             )}
           </Field>
         )}
-        <p className="bg-senses-gray-50 px-3 py-2 text-xs text-senses-gray-700">{productHint(values.panel_type)}</p>
+        <p className="bg-senses-gray-50 px-3 py-2 text-xs text-senses-gray-700">
+          {productHint(catalog, values.panel_type)}
+        </p>
       </div>
 
       {error && <Notice tone="error">{error}</Notice>}
@@ -319,7 +334,7 @@ export default function WallForm({
           {editing ? 'Save wall' : 'Add wall'}
         </Button>
         {!editing && (
-          <Button variant="secondary" onClick={() => onValues(blankWallForm(doc, values.floor, values.room))}>
+          <Button variant="secondary" onClick={() => onValues(blankWallForm(catalog, doc, values.floor, values.room))}>
             Clear
           </Button>
         )}

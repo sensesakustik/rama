@@ -1,7 +1,7 @@
 // The shape every saved project must have. Checked on every save and import, because a server
 // action can be called with any data, not only what the app's forms send.
 import { z } from 'zod'
-import { LAYOUT_METHODS, MAX_RAW_WIDTH, TYPES } from './engine/catalog.ts'
+import { LAYOUT_METHODS, MAX_RAW_WIDTH } from './engine/catalog.ts'
 import type { ProjectDoc } from './engine/types.ts'
 
 const text = (max: number) => z.string().max(max)
@@ -15,7 +15,8 @@ const wall = z.object({
   reference: name(),
   width: size,
   height: size,
-  panel_type: z.enum(TYPES),
+  // Checked against the product catalogue by checkProject().
+  panel_type: name(100),
   color: text(200),
   sheet_width: z.number().int().positive().max(MAX_RAW_WIDTH),
   sheet_height: z.number().int().positive().max(20_000),

@@ -1,14 +1,7 @@
 import 'server-only'
 
 import ExcelJS from 'exceljs'
-import {
-  CARA_TYPES,
-  CUSTOM_PRODUCTS,
-  FABRIC_PANEL,
-  MAX_RAW_WIDTH,
-  TYPES,
-  customProductSize,
-} from '../engine/catalog.ts'
+import { MAX_RAW_WIDTH, customProductSize, fabricDisplay, type Catalog } from '../engine/catalog.ts'
 import { validateDeductions, wholeMm } from '../engine/layout.ts'
 import { casefold, strip } from '../engine/py.ts'
 import { EstimateError, type ColorlineMapping, type Deduction, type ProjectDoc, type Wall } from '../engine/types.ts'
@@ -72,7 +65,7 @@ export interface ImportedProject {
   preview: { floors: number; rooms: number; walls: number; deductions: number }
 }
 
-export async function importExcel(buffer: ArrayBuffer): Promise<ImportedProject> {
+export async function importExcel(buffer: ArrayBuffer, catalog: Catalog): Promise<ImportedProject> {
   const wb = new ExcelJS.Workbook()
   try {
     await wb.xlsx.load(buffer)
@@ -134,9 +127,14 @@ export async function importExcel(buffer: ArrayBuffer): Promise<ImportedProject>
         `Walls row ${rn}: floor, room, wall reference, panel type, color and method are required.`,
       )
     }
-    const ptype = String(ptypeRaw)
-    if (!(TYPES as readonly string[]).includes(ptype))
-      throw new EstimateError(`Walls row ${rn}: unsupported panel type '${ptype}'.`)
+    // Older names (e.g. "Plain Panel") are read as the catalogue's product.
+    const product = catalog.find(strip(String(ptypeRaw)))
+    if (!product) throw new EstimateError(`Walls row ${rn}: unsupported panel type '${String(ptypeRaw)}'.`)
+    if (product.kind === 'piece')
+      throw new EstimateError(`Walls row ${rn}: ${product.name} can't be added to walls yet.`)
+    const ptype = product.name
+    const cara = product.kind === 'cara'
+    const custom = product.kind === 'custom'
     let method = String(methodRaw)
     if (method !== 'Equal Division' && method !== 'Continuous Layout')
       throw new EstimateError(`Walls row ${rn}: invalid installation method.`)
@@ -158,11 +156,11 @@ export async function importExcel(buffer: ArrayBuffer): Promise<ImportedProject>
       throw new EstimateError(`Walls row ${rn}: Fabric Layer must be Yes or No.`)
     }
     let hasFabric = ['yes', 'y', 'true', '1'].includes(flag)
-    if (CUSTOM_PRODUCTS.has(ptype) || ptype === FABRIC_PANEL) hasFabric = true
+    if (catalog.needsFabric(ptype)) hasFabric = true
     if (hasFabric && !strip(text(fabricName)))
       throw new EstimateError(`Walls row ${rn}: fabric name is required when Fabric Layer is Yes.`)
-    if (CARA_TYPES.has(ptype)) method = 'Continuous Layout'
-    if (CUSTOM_PRODUCTS.has(ptype)) [sw, sh] = customProductSize(ptype)
+    if (cara) method = 'Continuous Layout'
+    if (custom) [sw, sh] = customProductSize(product)
     keys.add(key)
     const col = strip(String(color))
     walls.push({
@@ -176,7 +174,7 @@ export async function importExcel(buffer: ArrayBuffer): Promise<ImportedProject>
       room: strip(String(room)),
       floor: strip(String(floor)),
       method,
-      reuse_enabled: !CARA_TYPES.has(ptype) && !CUSTOM_PRODUCTS.has(ptype),
+      reuse_enabled: !cara && !custom,
       deductions: [],
       has_fabric: hasFabric,
       fabric_name: strip(text(fabricName)),
@@ -232,7 +230,7 @@ export async function importExcel(buffer: ArrayBuffer): Promise<ImportedProject>
   // Each distinct colour becomes a Colorline Master entry (IMP-01, IMP-02…) so the walls stay editable.
   const mappings: ColorlineMapping[] = []
   const byColor = new Map<string, ColorlineMapping>()
-  for (const colorName of new Set(walls.filter((w) => !CUSTOM_PRODUCTS.has(w.panel_type)).map((w) => w.color))) {
+  for (const colorName of new Set(walls.filter((w) => !catalog.isCustom(w.panel_type)).map((w) => w.color))) {
     const record = {
       drawing_code: `IMP-${String(mappings.length + 1).padStart(2, '0')}`,
       thickness: '9',
@@ -244,7 +242,7 @@ export async function importExcel(buffer: ArrayBuffer): Promise<ImportedProject>
     byColor.set(casefold(colorName), record)
   }
   for (const w of walls) {
-    if (CUSTOM_PRODUCTS.has(w.panel_type)) continue
+    if (catalog.isCustom(w.panel_type)) continue
     const mapped = byColor.get(casefold(w.project_color || w.color))
     if (mapped) {
       w.drawing_color_code = mapped.drawing_code
@@ -280,8 +278,22 @@ export async function importExcel(buffer: ArrayBuffer): Promise<ImportedProject>
   }
 }
 
+function listNames(products: readonly { name: string }[]): string {
+  const names = products.map((p) => p.name)
+  return names.length > 1
+    ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`
+    : (names[0] ?? 'Made-to-size products')
+}
+
 /** A blank workbook with the sheets and headers the import expects, plus an example row. */
-export async function buildImportTemplate(): Promise<Buffer> {
+export async function buildImportTemplate(catalog: Catalog): Promise<Buffer> {
+  const products = catalog.wallProducts
+  const sheetProduct = products.find((p) => p.kind === 'sheet' && !p.fabricRequired) ?? products[0]
+  const fabricProduct = products.find((p) => p.kind === 'sheet' && p.fabricRequired) ?? sheetProduct
+  const [category, headings] = Object.entries(catalog.fabrics)[0] ?? ['A+', { Soho: ['100'] }]
+  const [heading, codes] = Object.entries(headings)[0] ?? ['Soho', ['100']]
+  const exampleFabric = fabricDisplay(category, heading, codes[0] ?? '100')
+  const firstSize = (p: typeof sheetProduct) => [p?.sizes[0]?.width ?? 1220, p?.sizes[0]?.height ?? 2740]
   const wb = new ExcelJS.Workbook()
   wb.creator = 'RAMA'
   const head = (ws: ExcelJS.Worksheet, headers: string[], widths: number[]) => {
@@ -310,10 +322,9 @@ export async function buildImportTemplate(): Promise<Buffer> {
     'W1',
     4800,
     2700,
-    'Plain Panel',
+    sheetProduct?.name ?? '',
     'Ivory',
-    1220,
-    2740,
+    ...firstSize(sheetProduct),
     'Equal Division',
     'No',
     '',
@@ -325,18 +336,21 @@ export async function buildImportTemplate(): Promise<Buffer> {
     'W2',
     3000,
     2700,
-    'Fabric Panel',
+    fabricProduct?.name ?? '',
     'Grey',
-    1220,
-    2740,
+    ...firstSize(fabricProduct),
     'Equal Division',
     'Yes',
-    'A+ | Soho | 100',
+    exampleFabric,
     '',
   ])
-  // Lists, so people pick valid values in Excel.
+  // Lists, so people pick valid values in Excel. Products sit on a hidden sheet: an inline list is
+  // limited to 255 characters.
+  const lists = wb.addWorksheet('Lists', { state: 'hidden' })
+  products.forEach((p, i) => (lists.getCell(i + 1, 1).value = p.name))
+  const productRange = `Lists!$A$1:$A$${Math.max(products.length, 1)}`
   for (let r = 2; r <= 1000; r++) {
-    walls.getCell(r, 6).dataValidation = { type: 'list', allowBlank: true, formulae: [`"${TYPES.join(',')}"`] }
+    walls.getCell(r, 6).dataValidation = { type: 'list', allowBlank: true, formulae: [productRange] }
     walls.getCell(r, 10).dataValidation = {
       type: 'list',
       allowBlank: true,
@@ -351,15 +365,15 @@ export async function buildImportTemplate(): Promise<Buffer> {
 
   const fab = wb.addWorksheet('Fabric Master')
   head(fab, FABRIC_HEADERS, [36, 18])
-  fab.addRow(['A+ | Soho | 100', 1500])
+  fab.addRow([exampleFabric, 1500])
 
   const notes = wb.addWorksheet('How to fill this in')
   notes.getColumn(1).width = 110
   ;[
     'RAMA import template. Keep the sheet names and the header rows exactly as they are.',
     'Walls: one row per wall. All sizes are whole millimetres. Raw sheet width cannot exceed 1220 mm.',
-    `Panel Type must be one of: ${TYPES.join(', ')}.`,
-    'Arcstick A/B and Plush ignore the raw sheet size and always need a fabric. Cara designs are always laid continuously.',
+    `Panel Type must be one of: ${products.map((p) => p.name).join(', ')}.`,
+    `${listNames(products.filter((p) => p.kind === 'custom'))} are made to size: they ignore the raw sheet size and always need a fabric. Cara designs are always laid continuously.`,
     'Fabric Layer: Yes or No. Fabric Name must match a row in the Fabric Master sheet.',
     'Deductions: openings such as doors and windows. Distances are from the wall’s left and bottom edges; use 0 at an edge.',
     'Every colour becomes a drawing code (IMP-01, IMP-02…) with 9 mm thickness. Change them under Colours & fabrics after importing.',

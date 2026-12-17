@@ -119,22 +119,22 @@ model Member {
 }
 
 model Project {
-  id          String    @id @default(cuid())
+  id          String     @id @default(cuid())
   name        String
-  location    String    @default("")
+  location    String     @default("")
   /// Floors, rooms, walls and the colour/fabric masters (lib/project-schema.ts), in the desktop app's file format.
   doc         Json
   /// Counts saves; a save based on an older version is refused, so two people can't overwrite each other.
-  version     Int       @default(1)
-  wallCount   Int       @default(0)
-  createdAt   DateTime  @default(now())
-  updatedAt   DateTime  @updatedAt
+  version     Int        @default(1)
+  wallCount   Int        @default(0)
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
   /// Set when deleted. Kept for a while so a mistake can be undone from the database.
   deletedAt   DateTime?
   createdById String
-  createdBy   Member    @relation("ProjectCreatedBy", fields: [createdById], references: [id])
+  createdBy   Member     @relation("ProjectCreatedBy", fields: [createdById], references: [id])
   updatedById String
-  updatedBy   Member    @relation("ProjectUpdatedBy", fields: [updatedById], references: [id])
+  updatedBy   Member     @relation("ProjectUpdatedBy", fields: [updatedById], references: [id])
   activity    Activity[]
 
   @@index([deletedAt, updatedAt])
@@ -155,4 +155,93 @@ model Activity {
 
   @@index([createdAt])
   @@index([projectId, createdAt])
+}
+
+// ─── Catalogue ───────────────────────────────────────────────────────────────
+// The client's Product & Finish Master: the products RAMA estimates and the colours and fabrics they
+// come in. First loaded from that Excel file by a migration (scripts/catalog/master-to-sql.mjs).
+
+/// How RAMA lays out and buys a product.
+enum ProductKind {
+  SHEET /// cut from a raw sheet; offcuts can be reused
+  CARA /// Cara design modules: always Continuous Layout, offcuts never reused
+  CUSTOM /// made to size within width/height limits, always fabric-wrapped, no raw sheet
+  PIECE /// counted pieces in fixed sizes (Plush shapes); listed only, not estimated yet
+}
+
+model CatalogProduct {
+  id              String               @id @default(cuid())
+  name            String               @unique
+  /// The client's Category column, e.g. "Colorline", "Felt", "Cara", "Plush".
+  category        String
+  kind            ProductKind
+  sortOrder       Int
+  thicknessesMm   Int[]
+  /// Material the sheets are bought as in the Purchase Forecast; empty when none are bought.
+  material        String?
+  /// Always fabric-wrapped, even when the wall form says no fabric.
+  fabricRequired  Boolean              @default(false)
+  /// Fabric allowance on each side of a wrapped piece.
+  fabricWrapMm    Int                  @default(60)
+  /// CUSTOM only: the size range of one made-to-size piece.
+  minWidthMm      Int?
+  maxWidthMm      Int?
+  minHeightMm     Int?
+  maxHeightMm     Int?
+  /// The wall form also offers a size typed in by hand ("Custom" in the master file).
+  allowCustomSize Boolean              @default(false)
+  /// Older names that mean this product, e.g. "Plain Panel" in desktop project files.
+  aliases         String[]             @default([])
+  /// Rules RAMA assumed that the client's file doesn't state. Empty once confirmed.
+  assumptions     String               @default("")
+  active          Boolean              @default(true)
+  sizes           CatalogProductSize[]
+  createdAt       DateTime             @default(now())
+  updatedAt       DateTime             @updatedAt
+
+  @@index([active, sortOrder])
+}
+
+/// A size a product comes in. For sheets, the usable size is what's left after trimming the edges.
+model CatalogProductSize {
+  id             String         @id @default(cuid())
+  productId      String
+  product        CatalogProduct @relation(fields: [productId], references: [id], onDelete: Cascade)
+  sortOrder      Int
+  widthMm        Int
+  heightMm       Int
+  usableWidthMm  Int
+  usableHeightMm Int
+  /// As the client writes it, e.g. "1220 x 2740" or "600 mm dia".
+  label          String
+
+  @@unique([productId, widthMm, heightMm])
+}
+
+/// One sheet of the master file, e.g. "Colorline", "Wood", "Fabrics", "Felt 1.2".
+model CatalogFinishGroup {
+  id        String          @id @default(cuid())
+  name      String          @unique
+  sortOrder Int
+  /// Offered as a Senses colour in the Colorline Master.
+  forColour Boolean
+  /// Offered as a fabric in the Fabric Master.
+  forFabric Boolean
+  finishes  CatalogFinish[]
+}
+
+model CatalogFinish {
+  id        String             @id @default(cuid())
+  groupId   String
+  group     CatalogFinishGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  /// "Standard", "Project Series", or the fabric category ("A+", "A", … "E").
+  series    String
+  /// Fabric heading, e.g. "Brooklyn S"; empty for colours.
+  heading   String             @default("")
+  code      String
+  sortOrder Int
+  active    Boolean            @default(true)
+
+  @@unique([groupId, series, heading, code])
+  @@index([groupId, sortOrder])
 }

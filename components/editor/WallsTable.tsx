@@ -1,11 +1,12 @@
 'use client'
 
-import { CARA_TYPES, CUSTOM_PRODUCTS, SQFT_DIVISOR } from '@/lib/engine/catalog.ts'
+import { SQFT_DIVISOR } from '@/lib/engine/catalog.ts'
 import { wallIdentity } from '@/lib/engine/layout.ts'
 import { casefold, fixed } from '@/lib/engine/py.ts'
 import type { ProjectDoc } from '@/lib/engine/types.ts'
 import type { WallResult } from '@/lib/estimate-service'
 import { Button } from '@/components/ui/button'
+import { useCatalog } from './catalog-context'
 
 function estimateText(result: WallResult | undefined, custom: boolean) {
   if (!result) return '—'
@@ -43,6 +44,7 @@ export default function WallsTable({
   onMove: (index: number, delta: number) => void
   onPreview: (index: number) => void
 }) {
+  const catalog = useCatalog()
   const q = casefold(filter.trim())
   let gross = 0
   let net = 0
@@ -116,8 +118,8 @@ export default function WallsTable({
           </thead>
           <tbody className="divide-y divide-senses-gray-100">
             {rows.map(({ w, index }) => {
-              const custom = CUSTOM_PRODUCTS.has(w.panel_type)
-              const reuse = w.reuse_enabled && !CARA_TYPES.has(w.panel_type) && !custom
+              const custom = catalog.isCustom(w.panel_type)
+              const reuse = w.reuse_enabled && !catalog.isCara(w.panel_type) && !custom
               const dedArea = w.deductions.reduce((s, d) => s + d.width * d.height, 0)
               const id = wallIdentity(w)
               const highlight =

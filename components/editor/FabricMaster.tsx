@@ -1,22 +1,16 @@
 'use client'
 
 import { useId, useMemo, useState, type FormEvent } from 'react'
-import { FABRIC_CATALOG, fabricDisplay, parseFabricName } from '@/lib/engine/catalog.ts'
+import { fabricDisplay, parseFabricName } from '@/lib/engine/catalog.ts'
 import { removeFabric, upsertFabric, type FabricFormValues } from '@/lib/engine/editor.ts'
 import { EstimateError, type ProjectDoc } from '@/lib/engine/types.ts'
 import { Button } from '@/components/ui/button'
 import { Field, Select, TextInput, inputClass, labelClass } from '@/components/ui/field'
 import { Notice } from '@/components/ui/notice'
-
-type Catalog = Record<string, Record<string, readonly string[]>>
-const CATALOG = FABRIC_CATALOG as unknown as Catalog
-const CATEGORIES = Object.keys(CATALOG)
-const ALL_FABRICS = CATEGORIES.flatMap((c) =>
-  Object.entries(CATALOG[c]).flatMap(([h, items]) => items.map((i) => fabricDisplay(c, h, i))),
-)
+import { useCatalog } from './catalog-context'
 
 const BLANK: FabricFormValues = {
-  category: 'A+',
+  category: '',
   heading: '',
   item: '',
   roll_width: '',
@@ -35,12 +29,22 @@ export default function FabricMaster({
   onChange: (doc: ProjectDoc) => void
 }) {
   const uid = useId()
-  const [form, setForm] = useState<FabricFormValues>(BLANK)
+  const catalog = useCatalog()
+  const fabrics = catalog.fabrics
+  const categories = useMemo(() => Object.keys(fabrics), [fabrics])
+  const allFabrics = useMemo(
+    () =>
+      categories.flatMap((c) =>
+        Object.entries(fabrics[c]).flatMap(([h, items]) => items.map((i) => fabricDisplay(c, h, i))),
+      ),
+    [fabrics, categories],
+  )
+  const [form, setForm] = useState<FabricFormValues>(() => ({ ...BLANK, category: categories[0] ?? '' }))
   const [search, setSearch] = useState('')
   const [status, setStatus] = useState<{ tone: 'error' | 'success'; text: string } | null>(null)
 
-  const headings = Object.keys(CATALOG[form.category] ?? {})
-  const items = CATALOG[form.category]?.[form.heading] ?? []
+  const headings = Object.keys(fabrics[form.category] ?? {})
+  const items = fabrics[form.category]?.[form.heading] ?? []
   const names = useMemo(() => Object.keys(doc.fabric_master), [doc.fabric_master])
   const meta = (name: string) => doc.fabric_color_mappings.find((m) => m.fabric_name === name)
   const usage = (name: string) => doc.walls.filter((w) => w.has_fabric && w.fabric_name === name).length
@@ -52,7 +56,7 @@ export default function FabricMaster({
 
   function pickFromSearch(value: string) {
     setSearch(value)
-    if (!ALL_FABRICS.includes(value)) return
+    if (!allFabrics.includes(value)) return
     const p = parseFabricName(value)
     update({ category: p.category, heading: p.heading, item: p.item })
   }
@@ -128,7 +132,7 @@ export default function FabricMaster({
               className={`${inputClass} sm:max-w-md`}
             />
             <datalist id={`${uid}-all`}>
-              {ALL_FABRICS.map((f) => (
+              {allFabrics.map((f) => (
                 <option key={f} value={f} />
               ))}
             </datalist>
@@ -141,7 +145,7 @@ export default function FabricMaster({
                   value={form.category}
                   onChange={(e) => update({ category: e.target.value, heading: '', item: '' })}
                 >
-                  {CATEGORIES.map((c) => (
+                  {categories.map((c) => (
                     <option key={c}>{c}</option>
                   ))}
                 </Select>

@@ -3,7 +3,7 @@
 // desktop app (v1.34); dictionary insertion order is kept with Map so results come out in the same order.
 import 'server-only'
 
-import { CARA_TYPES, CUSTOM_PRODUCTS, SQFT_DIVISOR } from './catalog.ts'
+import { SQFT_DIVISOR, type Catalog } from './catalog.ts'
 import { calculateFabricLayout, type FabricDetail, type FabricSummary } from './fabric.ts'
 import { wallIdentity, wallPanelLayoutDetails } from './layout.ts'
 import { guillotineSplitRects, packWithTraceDetailed, type Placement, type SheetLayout } from './packing.ts'
@@ -106,7 +106,8 @@ const colorOf = (w: Wall) => strip(w.color || w.project_color || '')
 
 export function calculateEstimate(
   walls: readonly Wall[],
-  fabricMaster: Readonly<Record<string, number>> = {},
+  fabricMaster: Readonly<Record<string, number>>,
+  catalog: Catalog,
 ): Estimate {
   const rows: EstimateRow[] = []
   const groups = new Map<string, SheetGroup>()
@@ -149,12 +150,13 @@ export function calculateEstimate(
   }
 
   for (const wall of walls) {
-    const method = CARA_TYPES.has(wall.panel_type) ? 'Continuous Layout' : wall.method
-    const reuseEnabled = wall.reuse_enabled && !CARA_TYPES.has(wall.panel_type) && !CUSTOM_PRODUCTS.has(wall.panel_type)
-    const { widths, heights, pieceRects, pieceSizes, deductions } = wallPanelLayoutDetails(wall, method)
+    const cara = catalog.isCara(wall.panel_type)
+    const customProduct = catalog.isCustom(wall.panel_type)
+    const method = cara ? 'Continuous Layout' : wall.method
+    const reuseEnabled = wall.reuse_enabled && !cara && !customProduct
+    const { widths, heights, pieceRects, pieceSizes, deductions } = wallPanelLayoutDetails(wall, method, catalog)
     const sw = wall.sheet_width
     const sh = wall.sheet_height
-    const customProduct = CUSTOM_PRODUCTS.has(wall.panel_type)
     const grossArea = (wall.width * wall.height) / SQFT_DIVISOR
     const deductionArea = deductions.reduce((sum, d) => sum + d.width * d.height, 0) / SQFT_DIVISOR
     const laidArea = grossArea - deductionArea
@@ -374,6 +376,7 @@ export function calculateEstimate(
   const { summaries, details } = calculateFabricLayout(
     rows.map((r) => ({ wall: r.wall, pieceSizes: r.piece_sizes })),
     fabricMaster,
+    catalog,
   )
   return {
     rows,

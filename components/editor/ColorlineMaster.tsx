@@ -1,12 +1,13 @@
 'use client'
 
 import { useId, useState, type FormEvent } from 'react'
-import { ALL_COLORLINES, removeColorline, upsertColorline, type ColorlineFormValues } from '@/lib/engine/editor.ts'
+import { removeColorline, upsertColorline, type ColorlineFormValues } from '@/lib/engine/editor.ts'
 import { casefold } from '@/lib/engine/py.ts'
 import { EstimateError, type ProjectDoc } from '@/lib/engine/types.ts'
 import { Button } from '@/components/ui/button'
 import { Field, TextInput } from '@/components/ui/field'
 import { Notice } from '@/components/ui/notice'
+import { useCatalog } from './catalog-context'
 
 const BLANK: ColorlineFormValues = { drawing_code: '', thickness: '', project_color: '', colorline_name: '' }
 
@@ -21,17 +22,19 @@ export default function ColorlineMaster({
   onChange: (doc: ProjectDoc) => void
 }) {
   const uid = useId()
+  const catalog = useCatalog()
   const [form, setForm] = useState<ColorlineFormValues>(BLANK)
   const [status, setStatus] = useState<{ tone: 'error' | 'success'; text: string } | null>(null)
 
   const usage = (code: string) => doc.walls.filter((w) => casefold(w.drawing_color_code) === casefold(code)).length
   const existing = doc.colorline_mappings.find((m) => casefold(m.drawing_code) === casefold(form.drawing_code.trim()))
-  const series = ALL_COLORLINES.find((c) => casefold(c.name) === casefold(form.colorline_name.trim()))?.series
+  const match = catalog.colours.find((c) => casefold(c.name) === casefold(form.colorline_name.trim()))
+  const series = match && (match.series === match.group ? match.group : `${match.group} · ${match.series}`)
 
   function submit(e: FormEvent) {
     e.preventDefault()
     try {
-      const { doc: next, record, updated } = upsertColorline(doc, form)
+      const { doc: next, record, updated } = upsertColorline(catalog, doc, form)
       onChange(next)
       const walls = usage(record.drawing_code)
       setStatus({
@@ -114,9 +117,9 @@ export default function ColorlineMaster({
                   onChange={set('colorline_name')}
                 />
                 <datalist id={`${uid}-colours`}>
-                  {ALL_COLORLINES.map((c) => (
-                    <option key={`${c.series}-${c.name}`} value={c.name}>
-                      {c.series}
+                  {catalog.colours.map((c) => (
+                    <option key={`${c.group}-${c.series}-${c.name}`} value={c.name}>
+                      {c.series === c.group ? c.group : `${c.group} · ${c.series}`}
                     </option>
                   ))}
                 </datalist>

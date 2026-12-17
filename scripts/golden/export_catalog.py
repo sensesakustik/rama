@@ -1,4 +1,4 @@
-"""Write lib/engine/catalog-data.ts from the desktop app's product, colour and fabric catalogues."""
+"""Write tests/golden/desktop-catalog-data.ts from the desktop app's product, colour and fabric catalogues."""
 import json
 import os
 import sys
@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from load_rama import load_rama
 
 rama = load_rama()
-out = os.path.join(os.path.dirname(__file__), "..", "..", "lib", "engine", "catalog-data.ts")
+out = os.path.join(os.path.dirname(__file__), "..", "..", "tests", "golden", "desktop-catalog-data.ts")
 data = {
     "TYPES": rama.TYPES,
     "CARA_TYPES": sorted(rama.CARA_TYPES, key=rama.TYPES.index),

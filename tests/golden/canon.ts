@@ -1,8 +1,10 @@
 // The comparable shape of an estimate, matching scripts/golden/run_python.py.
+import { makeCatalog } from '../../lib/engine/catalog.ts'
 import { calculateEstimate } from '../../lib/engine/estimate.ts'
 import { sortedBy } from '../../lib/engine/py.ts'
 import { buildSalesAndPurchaseRows } from '../../lib/engine/sales.ts'
 import type { ColorlineMapping, FabricColorMapping, Wall } from '../../lib/engine/types.ts'
+import { DESKTOP_CATALOG } from './desktop-catalog.ts'
 
 export interface Fixture {
   walls: Wall[]
@@ -11,14 +13,17 @@ export interface Fixture {
   fabric_color_mappings: FabricColorMapping[]
 }
 
+const catalog = makeCatalog(DESKTOP_CATALOG)
+
 export function canon(fx: Fixture) {
   try {
-    const est = calculateEstimate(fx.walls, fx.fabric_master)
+    const est = calculateEstimate(fx.walls, fx.fabric_master, catalog)
     const { salesRows, purchaseRows } = buildSalesAndPurchaseRows(
       est.rows,
       est.fabric_summary,
       fx.colorline_mappings,
       fx.fabric_color_mappings,
+      catalog,
     )
     return {
       rows: est.rows.map((r) => ({

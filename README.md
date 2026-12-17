@@ -65,7 +65,7 @@ Do this with a Google Workspace admin account. It's free.
 ```bash
 npm run typecheck
 npm run lint
-npm test          # calculation engine vs the desktop app (64 projects)
+npm test          # calculation engine vs the desktop app (64 projects), plus catalogue rules
 npm run build
 ```
 
@@ -84,13 +84,30 @@ Re-create the expected results when the Python app changes:
 
 ```bash
 export RAMA_PY="/path/to/RAMA_v1.34_dummy_login.py"
-py -I scripts/golden/export_catalog.py   # catalogue → lib/engine/catalog-data.ts
+py -I scripts/golden/export_catalog.py   # desktop catalogue → tests/golden/desktop-catalog-data.ts
 py -I scripts/golden/make_fixtures.py    # test projects → tests/golden/fixtures/
 py -I scripts/golden/run_python.py       # desktop results → tests/golden/expected/
 npm test
 ```
 
 `node --conditions=react-server tests/golden/diff.ts random-01.json` prints the first differences for one project when a test fails.
+
+The golden tests run on the desktop app's own catalogue (`tests/golden/desktop-catalog.ts`), not the database catalogue. So they check the calculations, whatever products the client sells.
+
+## Product catalogue
+
+Products, sizes, thicknesses, colours and fabrics come from the database, not the code. They live in four tables: `CatalogProduct`, `CatalogProductSize`, `CatalogFinishGroup` and `CatalogFinish`. The migration `20261217090000_catalogue` loads them from the client's Product & Finish Master (`data/product-finish-master.xlsx`).
+
+The master file lists what is sold, but not how RAMA should lay it out or buy it. The rules come from `scripts/catalog/master-to-sql.mjs`:
+
+- **Kind:** `SHEET` (cut from raw sheets, offcuts reused), `CARA` (always continuous, no reuse), `CUSTOM` (made to size, always fabric-wrapped) or `PIECE` (listed only, not on walls yet).
+- **Usable size** of each sheet, and the **purchase material**.
+- **Fabric wrap** per side, and the size **limits** of made-to-size products.
+- **Older names**, so desktop files with Plain Panel or Arcstick A/B still open.
+
+Every rule the file doesn't state is written to the product's `assumptions` column for the client to confirm.
+
+To rebuild the seed SQL from an updated master file, run `node scripts/catalog/master-to-sql.mjs data/product-finish-master.xlsx > seed.sql`. Once the catalogue editor exists, Super Admins change the catalogue there instead.
 
 ## Deploying
 
@@ -126,6 +143,7 @@ The site sends `noindex` headers and `robots.txt` blocks all crawlers.
 | Path                        | What                                                                                     |
 | --------------------------- | ---------------------------------------------------------------------------------------- |
 | `lib/engine/`               | The calculations: layout, packing, fabric, estimate, sales, editing rules, desktop file format |
+| `lib/catalog.ts`            | Loads the product catalogue from the database (`lib/engine/catalog.ts` has its lookups)  |
 | `lib/estimate-service.ts`   | Runs an estimate and shapes it for the screens                                           |
 | `lib/export/`, `lib/import/` | Excel and PDF exports, Excel import and template                                        |
 | `lib/auth.ts`, `lib/session.ts` | Google sign-in, the access check on every request, roles                             |

@@ -2,17 +2,15 @@
 // keeping the Colorline and Fabric masters in step with the walls that use them. No packing or
 // pricing logic here, so the browser runs these as you type; the server checks the result again on save.
 
+import { CUSTOM_SIZE, MAX_RAW_WIDTH, customProductSize, fabricDisplay, sizeLabel, type Catalog } from './catalog.ts'
 import {
-  CARA_TYPES,
-  COLORLINE_CATALOG,
-  CUSTOM_PRODUCTS,
-  FABRIC_PANEL,
-  MAX_RAW_WIDTH,
-  SIZE_LABELS,
-  customProductSize,
-  fabricDisplay,
-} from './catalog.ts'
-import { findProjectColorMapping, validateDeductions, wallLayout, wholeMm } from './layout.ts'
+  effectiveMethod,
+  findProjectColorMapping,
+  validateDeductions,
+  wallIdentity,
+  wallLayout,
+  wholeMm,
+} from './layout.ts'
 import { casefold, sortedBy, strip } from './py.ts'
 import {
   EstimateError,
@@ -58,45 +56,46 @@ export interface WallFormValues {
 }
 
 /** Which fields the wall form shows and allows for the chosen product. */
-export function productRules(panelType: string, size: string) {
-  const custom = CUSTOM_PRODUCTS.has(panelType)
-  const cara = CARA_TYPES.has(panelType)
-  const fabricPanel = panelType === FABRIC_PANEL
+export function productRules(catalog: Catalog, panelType: string, size: string) {
+  const custom = catalog.isCustom(panelType)
+  const cara = catalog.isCara(panelType)
+  const fabricLocked = catalog.needsFabric(panelType)
   return {
     custom,
     cara,
-    fabricPanel,
+    sizes: catalog.sizeLabels(panelType),
     showColorAndSize: !custom,
-    showCustomSize: !custom && size === 'Custom',
+    showCustomSize: !custom && size === CUSTOM_SIZE,
     methodLocked: cara,
     reuseLocked: cara || custom,
-    fabricLocked: custom || fabricPanel,
+    fabricLocked,
   }
 }
 
 /** The short explanation under the wall form for the chosen product. */
-export function productHint(panelType: string): string {
-  if (CARA_TYPES.has(panelType))
-    return `${panelType}: Cara designs always use Continuous Layout with offcut reuse disabled.`
-  if (panelType === 'Arcstick A') {
-    return 'Arcstick A: Custom slats (max 200 mm wide × 2700 mm high, min 75 mm bay, 30 mm fabric wrap per side).'
+export function productHint(catalog: Catalog, panelType: string): string {
+  const p = catalog.find(panelType)
+  if (!p) return `'${panelType}' is not in the product catalogue. Pick another product.`
+  if (p.kind === 'cara') return `${p.name}: Cara designs always use Continuous Layout with offcut reuse disabled.`
+  if (p.kind === 'custom' && p.limits) {
+    const { minWidth, maxWidth, maxHeight } = p.limits
+    return `${p.name}: made to size, ${minWidth}–${maxWidth} mm wide and up to ${maxHeight} mm high per piece, with ${p.fabricWrap} mm fabric wrap per side.`
   }
-  if (panelType === 'Arcstick B' || panelType === 'Plush') {
-    return `${panelType}: Custom panels (max 1200 mm wide × 2700 mm high, min 75 mm bay, 60 mm fabric wrap per side).`
-  }
-  if (panelType === FABRIC_PANEL)
-    return 'Fabric Panel: Uses raw acoustic sheet + mandatory fabric wrap (60 mm per side).'
+  if (p.fabricRequired) return `${p.name}: raw acoustic sheet with a fabric wrap of ${p.fabricWrap} mm per side.`
   return 'Offcuts are reused only between walls with the same product, colour, thickness and raw sheet size.'
 }
 
 /** Applies the product's fixed choices (Cara: continuous, no reuse; custom: fabric, no reuse…). */
 export function applyProductRules(
+  catalog: Catalog,
   values: WallFormValues,
   sticky: { method: LayoutMethod; reuse: 'Yes' | 'No' },
   editing: boolean,
 ): WallFormValues {
-  const rules = productRules(values.panel_type, values.size)
+  const rules = productRules(catalog, values.panel_type, values.size)
   const next = { ...values }
+  // Each product has its own sizes: keep the chosen one if this product has it too.
+  if (rules.sizes.length && !rules.sizes.includes(next.size)) next.size = rules.sizes[0]
   if (rules.cara) {
     next.method = 'Continuous Layout'
     next.reuse = 'No'
@@ -112,16 +111,22 @@ export function applyProductRules(
   return next
 }
 
-export function blankWallForm(doc: ProjectDoc, floor = 'Ground Floor', room = 'Room 1'): WallFormValues {
+export function blankWallForm(
+  catalog: Catalog,
+  doc: ProjectDoc,
+  floor = 'Ground Floor',
+  room = 'Room 1',
+): WallFormValues {
+  const first = catalog.wallProducts[0]?.name ?? ''
   return {
     floor,
     room,
     reference: '',
     width: '',
     height: '',
-    panel_type: 'Plain Panel',
+    panel_type: first,
     color: '',
-    size: SIZE_LABELS[0],
+    size: catalog.sizeLabels(first)[0] ?? CUSTOM_SIZE,
     custom_width: '1200',
     custom_height: '2700',
     method: doc.current_method,
@@ -132,22 +137,23 @@ export function blankWallForm(doc: ProjectDoc, floor = 'Ground Floor', room = 'R
 }
 
 /** Fills the form from a saved wall, for editing. */
-export function wallToForm(wall: Wall, doc: ProjectDoc): WallFormValues {
-  const custom = CUSTOM_PRODUCTS.has(wall.panel_type)
+export function wallToForm(catalog: Catalog, wall: Wall, doc: ProjectDoc): WallFormValues {
+  const custom = catalog.isCustom(wall.panel_type)
+  const sizes = catalog.sizeLabels(wall.panel_type)
   const mapping = doc.colorline_mappings.find(
     (m) => casefold(String(m.drawing_code ?? '')) === casefold(String(wall.drawing_color_code || '')),
   )
-  const sizeLabel = `${wall.sheet_width} x ${wall.sheet_height}`
-  const standard = SIZE_LABELS.includes(sizeLabel)
+  const label = sizeLabel(wall.sheet_width, wall.sheet_height)
+  const standard = sizes.includes(label)
   return {
     floor: wall.floor,
     room: wall.room,
     reference: wall.reference,
     width: String(wall.width),
     height: String(wall.height),
-    panel_type: wall.panel_type,
+    panel_type: catalog.find(wall.panel_type)?.name ?? wall.panel_type,
     color: custom ? '' : mapping ? colorOption(mapping) : wall.project_color || wall.color,
-    size: custom ? SIZE_LABELS[0] : standard ? sizeLabel : 'Custom',
+    size: custom ? (sizes[0] ?? CUSTOM_SIZE) : standard ? label : CUSTOM_SIZE,
     custom_width: custom || standard ? '1200' : String(wall.sheet_width),
     custom_height: custom || standard ? '2700' : String(wall.sheet_height),
     method: (wall.method === 'Continuous Layout' ? 'Continuous Layout' : 'Equal Division') as LayoutMethod,
@@ -167,10 +173,12 @@ export function projectColorOptions(doc: ProjectDoc): string[] {
   return sortedBy(options, (o) => casefold(o))
 }
 
-function selectedSize(values: WallFormValues): [number, number] {
+function selectedSize(catalog: Catalog, values: WallFormValues): [number, number] {
+  const sizes = catalog.sizeLabels(values.panel_type)
+  if (!sizes.includes(values.size)) throw new EstimateError(`Pick one of the sizes ${values.panel_type} comes in.`)
   let sw: number
   let sh: number
-  if (values.size === 'Custom') {
+  if (values.size === CUSTOM_SIZE) {
     const w = strip(values.custom_width)
     const h = strip(values.custom_height)
     if (!/^[+-]?\d+$/.test(w) || !/^[+-]?\d+$/.test(h)) {
@@ -190,7 +198,12 @@ function selectedSize(values: WallFormValues): [number, number] {
  * Builds a wall from the form, with the desktop app's checks, and returns the updated project.
  * `editingIndex` is the wall being edited, or null to add a new one. Throws EstimateError.
  */
-export function saveWall(doc: ProjectDoc, values: WallFormValues, editingIndex: number | null): ProjectDoc {
+export function saveWall(
+  catalog: Catalog,
+  doc: ProjectDoc,
+  values: WallFormValues,
+  editingIndex: number | null,
+): ProjectDoc {
   const ref = strip(values.reference)
   const projectColor = strip(values.color)
   const width = wholeMm(values.width, 'Width')
@@ -201,8 +214,11 @@ export function saveWall(doc: ProjectDoc, values: WallFormValues, editingIndex: 
   if (!ref) throw new EstimateError('Enter a wall reference.')
   if (width <= 0 || height <= 0) throw new EstimateError('Wall width and height must be positive.')
 
-  const panelType = values.panel_type
-  const custom = CUSTOM_PRODUCTS.has(panelType)
+  const product = catalog.product(values.panel_type)
+  if (product.kind === 'piece') throw new EstimateError(`${product.name} can't be added to walls yet.`)
+  const panelType = product.name
+  const custom = product.kind === 'custom'
+  const cara = product.kind === 'cara'
   let mapping: ColorlineMapping | null = null
   if (!custom) {
     if (!projectColor)
@@ -222,10 +238,10 @@ export function saveWall(doc: ProjectDoc, values: WallFormValues, editingIndex: 
     }
   })
 
-  const [sw, sh] = custom ? customProductSize(panelType) : selectedSize(values)
-  const method = CARA_TYPES.has(panelType) ? 'Continuous Layout' : values.method
-  const reuseEnabled = values.reuse === 'Yes' && !CARA_TYPES.has(panelType) && !custom
-  const hasFabric = values.fabric === 'Yes' || custom || panelType === FABRIC_PANEL
+  const [sw, sh] = custom ? customProductSize(product) : selectedSize(catalog, values)
+  const method = cara ? 'Continuous Layout' : values.method
+  const reuseEnabled = values.reuse === 'Yes' && !cara && !custom
+  const hasFabric = values.fabric === 'Yes' || catalog.needsFabric(panelType)
   const fabricName = hasFabric ? strip(values.fabric_name) : ''
   if (hasFabric && (!fabricName || !Object.prototype.hasOwnProperty.call(doc.fabric_master, fabricName))) {
     throw new EstimateError(
@@ -256,7 +272,7 @@ export function saveWall(doc: ProjectDoc, values: WallFormValues, editingIndex: 
   }
   // Check the openings and the panel division against the new size straight away.
   validateDeductions(wall, wall.deductions)
-  wallLayout(wall, method)
+  wallLayout(wall, method, catalog)
 
   const floors = doc.floors.some((f) => casefold(f.name) === casefold(floor))
     ? doc.floors
@@ -340,11 +356,6 @@ export function readDeduction(values: DeductionFormValues): Deduction {
 
 // ─── Colorline Master ────────────────────────────────────────────────────────
 
-/** Every Senses colour, with its series. */
-export const ALL_COLORLINES: readonly { series: string; name: string }[] = Object.entries(COLORLINE_CATALOG).flatMap(
-  ([series, names]) => names.map((name) => ({ series, name })),
-)
-
 export interface ColorlineFormValues {
   drawing_code: string
   thickness: string
@@ -357,6 +368,7 @@ export interface ColorlineFormValues {
  * wall that uses the code. Throws EstimateError.
  */
 export function upsertColorline(
+  catalog: Catalog,
   doc: ProjectDoc,
   values: ColorlineFormValues,
 ): { doc: ProjectDoc; record: ColorlineMapping; updated: boolean } {
@@ -367,7 +379,7 @@ export function upsertColorline(
   if (!c || !t || !pc) throw new EstimateError('Drawing code, thickness and project colour are required.')
   if (!/^[+-]?(\d+\.?\d*|\.\d+)$/.test(t) || Number(t) <= 0)
     throw new EstimateError('Enter a positive thickness in mm.')
-  const match = typed ? ALL_COLORLINES.find((x) => casefold(x.name) === casefold(typed)) : undefined
+  const match = typed ? catalog.colours.find((x) => casefold(x.name) === casefold(typed)) : undefined
   if (typed && !match) throw new EstimateError('Pick a Senses colour from the suggestions, or leave it empty.')
   const sn = match ? match.name : ''
   const record: ColorlineMapping = {
@@ -451,17 +463,35 @@ export function removeFabric(doc: ProjectDoc, name: string): ProjectDoc {
 
 // ─── Whole-project check ─────────────────────────────────────────────────────
 
+/**
+ * Renames walls that use an older product name to the catalogue's name, e.g. "Plain Panel" → "Solid
+ * Panel", so projects from the desktop app keep working. Unknown names are left for checkProject.
+ */
+export function withCatalogNames(catalog: Catalog, doc: ProjectDoc): ProjectDoc {
+  let changed = false
+  const walls = doc.walls.map((w) => {
+    const name = catalog.find(w.panel_type)?.name
+    if (!name || name === w.panel_type) return w
+    changed = true
+    return { ...w, panel_type: name }
+  })
+  return changed ? { ...doc, walls } : doc
+}
+
 /** The checks a project must pass before it's saved: unique wall references, valid openings and sizes. */
-export function checkProject(doc: ProjectDoc): string | null {
+export function checkProject(catalog: Catalog, doc: ProjectDoc): string | null {
   const seen = new Set<string>()
   for (const w of doc.walls) {
+    const product = catalog.find(w.panel_type)
+    if (!product) return `${wallIdentity(w)}: '${w.panel_type}' is not in the product catalogue.`
+    if (product.kind === 'piece') return `${wallIdentity(w)}: ${product.name} can't be added to walls yet.`
     const key = [w.floor, w.room, w.reference].map((s) => casefold(strip(s))).join('\u0000')
     if (seen.has(key))
       return `${w.floor} / ${w.room} / ${w.reference}: this wall reference is used twice in the same room.`
     seen.add(key)
     try {
       validateDeductions(w, w.deductions)
-      wallLayout(w, CARA_TYPES.has(w.panel_type) ? 'Continuous Layout' : w.method)
+      wallLayout(w, effectiveMethod(w, catalog), catalog)
     } catch (err) {
       if (err instanceof EstimateError) return `${w.floor} / ${w.room} / ${w.reference}: ${err.message}`
       throw err

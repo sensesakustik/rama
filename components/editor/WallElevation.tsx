@@ -1,14 +1,15 @@
 'use client'
 
-import { CARA_TYPES, SQFT_DIVISOR } from '@/lib/engine/catalog.ts'
-import { wallPanelLayoutDetails, type PanelLayout } from '@/lib/engine/layout.ts'
+import { SQFT_DIVISOR, type Catalog } from '@/lib/engine/catalog.ts'
+import { effectiveMethod, wallPanelLayoutDetails, type PanelLayout } from '@/lib/engine/layout.ts'
 import { fixed } from '@/lib/engine/py.ts'
 import { EstimateError, type Wall } from '@/lib/engine/types.ts'
+import { useCatalog } from './catalog-context'
 
-export function wallLayoutOrError(wall: Wall): { method: string; layout: PanelLayout } | { error: string } {
-  const method = CARA_TYPES.has(wall.panel_type) ? 'Continuous Layout' : wall.method
+function wallLayoutOrError(wall: Wall, catalog: Catalog): { method: string; layout: PanelLayout } | { error: string } {
+  const method = effectiveMethod(wall, catalog)
   try {
-    return { method, layout: wallPanelLayoutDetails(wall, method) }
+    return { method, layout: wallPanelLayoutDetails(wall, method, catalog) }
   } catch (err) {
     if (err instanceof EstimateError) return { error: err.message }
     throw err
@@ -17,7 +18,7 @@ export function wallLayoutOrError(wall: Wall): { method: string; layout: PanelLa
 
 /** Elevation of a wall: panel pieces after openings, bay and row lines, openings on top. Same picture as the desktop app. */
 export default function WallElevation({ wall, className = '' }: { wall: Wall; className?: string }) {
-  const result = wallLayoutOrError(wall)
+  const result = wallLayoutOrError(wall, useCatalog())
   if ('error' in result) {
     return (
       <p role="alert" className="bg-danger-bg px-3 py-6 text-center text-sm text-danger">

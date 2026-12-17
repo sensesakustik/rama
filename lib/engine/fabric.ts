@@ -2,6 +2,7 @@
 // same fabric, colour and roll width are nested on the roll. Port of the RAMA desktop app (v1.34).
 import 'server-only'
 
+import type { Catalog } from './catalog.ts'
 import { wallIdentity } from './layout.ts'
 import { packRollGuillotine, type RollPiece, type RollPlacement, type SplitMode } from './packing.ts'
 import { casefold, sortedBy, strip } from './py.ts'
@@ -33,14 +34,10 @@ export interface FabricDetail {
   unused_width: number
 }
 
-/** Fabric wrap per side: Arcstick A slats are thin, so they need less. */
-export function fabricWrap(panelType: string): number {
-  return panelType === 'Arcstick A' ? 30 : 60
-}
-
 export function calculateFabricLayout(
   rows: readonly { wall: Wall; pieceSizes: [number, number][] }[],
   fabricMaster: Readonly<Record<string, number>>,
+  catalog: Catalog,
 ): { summaries: FabricSummary[]; details: FabricDetail[] } {
   const grouped = new Map<string, RollPiece[]>()
   for (const row of rows) {
@@ -54,7 +51,8 @@ export function calculateFabricLayout(
     }
     const rollWidth = Math.trunc(Number(fabricMaster[name]))
     const key = JSON.stringify([casefold(name), casefold(color), rollWidth])
-    const buffer = fabricWrap(wall.panel_type)
+    // Fabric wrap per side, from the catalogue (thin Arcstick slats need less).
+    const buffer = catalog.product(wall.panel_type).fabricWrap
     for (const [pw, ph] of row.pieceSizes) {
       const cutW = pw + 2 * buffer
       const cutH = ph + 2 * buffer

@@ -20,6 +20,7 @@ import DeductionsDialog from './DeductionsDialog'
 import WallElevation from './WallElevation'
 import WallForm from './WallForm'
 import WallsTable from './WallsTable'
+import { useCatalog } from './catalog-context'
 
 export default function WallsTab({
   doc,
@@ -34,8 +35,9 @@ export default function WallsTab({
   onChange: (doc: ProjectDoc) => void
   onOpenMasters: () => void
 }) {
+  const catalog = useCatalog()
   const [form, setForm] = useState<WallFormValues>(() =>
-    blankWallForm(doc, doc.walls.at(-1)?.floor, doc.walls.at(-1)?.room),
+    blankWallForm(catalog, doc, doc.walls.at(-1)?.floor, doc.walls.at(-1)?.room),
   )
   const [editingIndex, setEditingIndex] = useState<number | null>(null)
   const [previewIndex, setPreviewIndex] = useState<number | null>(doc.walls.length ? 0 : null)
@@ -57,14 +59,14 @@ export default function WallsTab({
   function edit(index: number) {
     setEditingIndex(index)
     setPreviewIndex(index)
-    setForm(wallToForm(doc.walls[index], doc))
+    setForm(wallToForm(catalog, doc.walls[index], doc))
     setMessage(null)
     document.getElementById('wall-form')?.scrollIntoView({ block: 'start', behavior: 'smooth' })
   }
 
   function cancelEdit() {
     setEditingIndex(null)
-    setForm(blankWallForm(doc, form.floor, form.room))
+    setForm(blankWallForm(catalog, doc, form.floor, form.room))
   }
 
   function move(index: number, delta: number) {

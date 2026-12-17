@@ -5,7 +5,8 @@ import { logActivity } from '@/lib/activity'
 import { runAction, type ActionResult } from '@/lib/action-result'
 import { prisma } from '@/lib/db'
 import { fromDesktopFile } from '@/lib/engine/desktop-file.ts'
-import { checkProject, emptyDoc } from '@/lib/engine/editor.ts'
+import { getCatalog } from '@/lib/catalog'
+import { checkProject, emptyDoc, withCatalogNames } from '@/lib/engine/editor.ts'
 import type { ProjectDoc } from '@/lib/engine/types.ts'
 import { estimateOutcome, type EstimateOutcome } from '@/lib/estimate-service'
 import { importExcel } from '@/lib/import/excel'
@@ -61,7 +62,7 @@ export async function saveProject(input: {
     } catch (err) {
       return { ok: false, error: (err as Error).message }
     }
-    const problem = checkProject(doc)
+    const problem = checkProject(await getCatalog(), doc)
     if (problem) return { ok: false, error: problem }
 
     // Only saves made on top of the latest version go through, so nobody overwrites someone else's work.
@@ -113,7 +114,7 @@ export async function calculateProject(doc: ProjectDoc): Promise<ActionResult<{ 
     } catch (err) {
       return { ok: false, error: (err as Error).message }
     }
-    return { ok: true, outcome: estimateOutcome(parsed) }
+    return { ok: true, outcome: estimateOutcome(parsed, await getCatalog()) }
   })
 }
 
@@ -178,7 +179,7 @@ export async function previewImport(formData: FormData): Promise<ActionResult<Im
     if (!(file instanceof File) || file.size === 0) return { ok: false, error: 'Choose a file to import.' }
     const lower = file.name.toLowerCase()
     if (lower.endsWith('.xlsx')) {
-      const imported = await importExcel(await file.arrayBuffer())
+      const imported = await importExcel(await file.arrayBuffer(), await getCatalog())
       return { ok: true, ...imported }
     }
     if (lower.endsWith('.json')) {
@@ -196,9 +197,11 @@ export async function previewImport(formData: FormData): Promise<ActionResult<Im
       }
       const parsed = projectDocSchema.safeParse(converted.doc)
       if (!parsed.success) return { ok: false, error: `This project file has a problem. ${firstIssue(parsed.error)}` }
-      const problem = checkProject(parsed.data)
+      // Desktop files use older product names, e.g. "Plain Panel" for Solid Panel.
+      const catalog = await getCatalog()
+      const doc = withCatalogNames(catalog, parsed.data)
+      const problem = checkProject(catalog, doc)
       if (problem) return { ok: false, error: problem }
-      const doc = parsed.data
       return {
         ok: true,
         name: converted.name,
@@ -231,7 +234,7 @@ export async function createImportedProject(input: {
     } catch (err) {
       return { ok: false, error: (err as Error).message }
     }
-    const problem = checkProject(doc)
+    const problem = checkProject(await getCatalog(), doc)
     if (problem) return { ok: false, error: problem }
     const project = await prisma.project.create({
       data: {

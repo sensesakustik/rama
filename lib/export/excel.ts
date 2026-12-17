@@ -1,7 +1,7 @@
 import 'server-only'
 
 import ExcelJS from 'exceljs'
-import { CUSTOM_PRODUCTS } from '../engine/catalog.ts'
+import type { Catalog } from '../engine/catalog.ts'
 import { pyRound, sortedBy, fixed } from '../engine/py.ts'
 import type { ProjectDoc } from '../engine/types.ts'
 import type { Calculation } from '../estimate-service.ts'
@@ -153,6 +153,7 @@ export async function buildExcel(
   project: { name: string; location: string },
   doc: ProjectDoc,
   calc: Calculation,
+  catalog: Catalog,
   now = new Date(),
 ): Promise<Buffer> {
   const { estimate, salesRows, purchaseRows } = calc
@@ -200,7 +201,7 @@ export async function buildExcel(
     const w = r.wall
     const fm = fabricMapping.get(w.fabric_name)
     const projectColor = w.project_color || fm?.project_color || w.color
-    const custom = CUSTOM_PRODUCTS.has(w.panel_type)
+    const custom = catalog.isCustom(w.panel_type)
     return [
       w.floor,
       w.room,

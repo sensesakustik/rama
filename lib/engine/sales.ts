@@ -2,7 +2,7 @@
 // Port of build_sales_and_purchase_rows() in the RAMA desktop app (v1.34).
 import 'server-only'
 
-import { CUSTOM_PRODUCTS, FABRIC_PANEL, SQFT_TO_SQM, SQM_DIVISOR } from './catalog.ts'
+import { SQFT_TO_SQM, SQM_DIVISOR, type Catalog } from './catalog.ts'
 import type { EstimateRow } from './estimate.ts'
 import type { FabricSummary } from './fabric.ts'
 import { casefold, pyRound, sortedBy, strip } from './py.ts'
@@ -17,8 +17,9 @@ export type PurchaseRow = [number, string, string, string, string, string, strin
 export function buildSalesAndPurchaseRows(
   rows: readonly EstimateRow[],
   fabricSummary: readonly FabricSummary[],
-  colorlineMappings: readonly ColorlineMapping[] = [],
-  fabricColorMappings: readonly FabricColorMapping[] = [],
+  colorlineMappings: readonly ColorlineMapping[],
+  fabricColorMappings: readonly FabricColorMapping[],
+  catalog: Catalog,
 ): { salesRows: SalesRow[]; purchaseRows: PurchaseRow[] } {
   const mappingByCode = new Map<string, ColorlineMapping>()
   for (const m of colorlineMappings) {
@@ -36,11 +37,12 @@ export function buildSalesAndPurchaseRows(
   const lineToPool = new Map<string, string>()
   for (const r of rows) {
     const w = r.wall
-    const custom = CUSTOM_PRODUCTS.has(w.panel_type)
+    const product = catalog.product(w.panel_type)
+    const custom = product.kind === 'custom'
     const fm = fabricMapping.get(w.fabric_name) ?? {}
     const code = w.drawing_color_code || fm.drawing_code || ''
     const size = custom ? 'Custom' : `${w.sheet_width} x ${w.sheet_height}`
-    const thick = w.thickness || (custom ? '35mm' : '')
+    const thick = w.thickness || (custom && product.thicknesses.length ? `${product.thicknesses[0]}mm` : '')
     const lineKey: Key = [w.panel_type, code, size, thick]
     const lineId = JSON.stringify(lineKey)
     const poolColor = casefold(strip(w.color || w.project_color || ''))
@@ -76,11 +78,13 @@ export function buildSalesAndPurchaseRows(
   }
   for (const r of rows) {
     const w = r.wall
-    if (CUSTOM_PRODUCTS.has(w.panel_type) || w.panel_type === FABRIC_PANEL) continue
+    // Products without a sheet material (made to size, fabric panels) buy no sheets.
+    const material = catalog.product(w.panel_type).material
+    if (!material) continue
     const fm = mappingByCode.get(casefold(String(w.drawing_color_code || ''))) ?? null
     addReq(
       [
-        'Colorline',
+        material,
         w.project_color || w.color,
         w.colorline_name || fm?.colorline_name || '',
         `${w.sheet_width} x ${w.sheet_height}`,

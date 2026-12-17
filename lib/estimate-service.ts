@@ -1,6 +1,6 @@
 import 'server-only'
 
-import { CUSTOM_PRODUCTS, SQFT_TO_SQM } from './engine/catalog.ts'
+import { SQFT_TO_SQM, type Catalog } from './engine/catalog.ts'
 import { calculateEstimate, type Estimate, type ReuseLogEntry } from './engine/estimate.ts'
 import type { FabricDetail, FabricSummary } from './engine/fabric.ts'
 import type { SheetLayout } from './engine/packing.ts'
@@ -15,14 +15,15 @@ export interface Calculation {
 }
 
 /** Runs the full estimate. Throws EstimateError with a message for the user. */
-export function calculate(doc: ProjectDoc): Calculation {
+export function calculate(doc: ProjectDoc, catalog: Catalog): Calculation {
   if (!doc.walls.length) throw new EstimateError('Add at least one wall.')
-  const estimate = calculateEstimate(doc.walls, doc.fabric_master)
+  const estimate = calculateEstimate(doc.walls, doc.fabric_master, catalog)
   const { salesRows, purchaseRows } = buildSalesAndPurchaseRows(
     estimate.rows,
     estimate.fabric_summary,
     doc.colorline_mappings,
     doc.fabric_color_mappings,
+    catalog,
   )
   return { estimate, salesRows, purchaseRows }
 }
@@ -79,10 +80,10 @@ export interface EstimateView {
 
 export type EstimateOutcome = { ok: true; view: EstimateView } | { ok: false; error: string }
 
-export function toView({ estimate, salesRows, purchaseRows }: Calculation): EstimateView {
+export function toView({ estimate, salesRows, purchaseRows }: Calculation, catalog: Catalog): EstimateView {
   const { rows, groups, total_sheets: sheets, total_raw_area: raw, total_laid_area: laid } = estimate
   const nonCustomPieces = rows
-    .filter((r) => !CUSTOM_PRODUCTS.has(r.wall.panel_type))
+    .filter((r) => !catalog.isCustom(r.wall.panel_type))
     .reduce((s, r) => s + r.panel_count, 0)
   const reusedPieces = rows.reduce((s, r) => s + r.reuse_count, 0)
 
@@ -122,7 +123,7 @@ export function toView({ estimate, salesRows, purchaseRows }: Calculation): Esti
       identity: r.identity,
       method: r.method,
       reuse_enabled: r.reuse_enabled,
-      custom: CUSTOM_PRODUCTS.has(r.wall.panel_type),
+      custom: catalog.isCustom(r.wall.panel_type),
       widths: r.widths,
       heights: r.heights,
       panel_count: r.panel_count,
@@ -141,9 +142,9 @@ export function toView({ estimate, salesRows, purchaseRows }: Calculation): Esti
 }
 
 /** Calculates and shapes for the screens; a problem with the project comes back as a message. */
-export function estimateOutcome(doc: ProjectDoc): EstimateOutcome {
+export function estimateOutcome(doc: ProjectDoc, catalog: Catalog): EstimateOutcome {
   try {
-    return { ok: true, view: toView(calculate(doc)) }
+    return { ok: true, view: toView(calculate(doc, catalog), catalog) }
   } catch (err) {
     if (err instanceof EstimateError) return { ok: false, error: err.message }
     throw err
